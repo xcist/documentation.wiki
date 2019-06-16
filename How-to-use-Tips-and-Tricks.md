@@ -1,4 +1,4 @@
-**How to add a new tip or trick**
+### How to add a new tip or trick
 
 1. Create a new Wiki page with a meaningful name, write the content, and save it. Note that Wiki pages can be written in a choice of syntaxes - this page is written in [Markdown](https://help.github.com/en/articles/about-writing-and-formatting-on-github), which is very simple and easy to learn.
 
