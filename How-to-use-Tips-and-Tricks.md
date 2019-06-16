@@ -6,6 +6,6 @@
 
 2. Your page will be searchable by name. So if that's all you need, you're done.
 
-3. If this is an important page that should be easy for others to find (by topic), edit the main [Tips and Tricks](https://github.com/xcist/documentation/wiki/Tips-and-Tricks) page: add a topic or use one that's already there, and add a reference to your new page.
+3. If this is an important page that should be easy for others to find (by topic), edit the main [Tips and Tricks](Tips-and-Tricks) page: add a topic or use one that's already there, and add a reference to your new page.
 
 **That's all!**
