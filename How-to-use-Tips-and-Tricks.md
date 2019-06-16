@@ -2,7 +2,7 @@
 
 1. Create a new Wiki page with a meaningful name, write the content, and save it. Note that Wiki pages can be written in a choice of syntaxes - this page is written in [Markdown](https://help.github.com/en/articles/about-writing-and-formatting-on-github), which is very simple and easy to learn.
 
-*Note: your file name can contain spaces.
+    *Note: your file name can contain spaces.*
 
 2. Your page will be searchable by name. So if that's all you need, you're done.
 
