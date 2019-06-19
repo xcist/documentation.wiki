@@ -18,10 +18,10 @@ Here's what worked for me (Paul FitzGerald). Thanks for advice from Brion Sarach
 
 *A more comprehensive installation* One alternative is to install Anaconda, which includes Python and a large number of common packages and tools. Compared to the *al la carte* option, Anaconda is easier to set up but takes a while (hands off) and results in a lot of stuff installed (i.e. GB on your disk). 
 For a straightforward installation, [installing Anaconda](https://www.anaconda.com/distribution/) seems like a good choice.
-I'm not sure of the differences between the 2.7 and 3.7 versions. I installed [Anaconda version 3.7 for Windows](https://repo.anaconda.com/archive/Anaconda3-2019.03-Windows-x86_64.exe).
+I'm not sure of the differences between the 2.7 and 3.7 versions. I installed [Anaconda version 3.7 for Windows](https://repo.anaconda.com/archive/Anaconda3-2019.03-Windows-x86_64.exe). Here's [Anaconda version 3.7 for Linux](https://repo.anaconda.com/archive/Anaconda3-2019.03-Linux-x86_64.sh).
 
 *Even more comprehensive installation (for developers)* Anaconda comes with several IDEs. Another IDE, PyCharm, is quite popular.
-I installed a new [version of PyCharm that works specifically with Anaconda](https://www.jetbrains.com/pycharm/promo/anaconda/); here is the [version for Windows](https://www.jetbrains.com/pycharm/download/download-thanks.html?code=PCC&platform=windowsAnaconda).
+I installed a new [version of PyCharm that works specifically with Anaconda](https://www.jetbrains.com/pycharm/promo/anaconda/); here is the [version for Windows](https://www.jetbrains.com/pycharm/download/download-thanks.html?code=PCC&platform=windowsAnaconda) and here is the [version for Linux](https://www.jetbrains.com/pycharm/download/download-thanks.html?platform=linuxAnaconda&code=PCC).
 
 Then, run Pycharm.
 
