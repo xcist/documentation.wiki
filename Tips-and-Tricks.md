@@ -2,7 +2,7 @@
 - [How to use "Tips and Tricks"](How-to-use-Tips-and-Tricks)
 
 **Python (versions, installation, etc.)**
-- [Python tip](Meaningful-Name-Here)
+- [Installing Python](Installing-Python)
 
 **Simulation**
 - [Simulation tip](Meaningful-Name-Here)
