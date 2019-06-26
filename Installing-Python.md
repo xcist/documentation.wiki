@@ -1,3 +1,11 @@
+# Setting up from scratch.
+Although there are many ways to set up a Python development environment, here is one way which we believe may be relatively low effort and error-proof:
+
+## Install Anaconda
+Follow the instructions for [downloading and installing Anaconda](https://docs.anaconda.com/anaconda/install/).
+
+# Original Text
+
 At a minimum, you will need:
 
 1. The Python language itself.
