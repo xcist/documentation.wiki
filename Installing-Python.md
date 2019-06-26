@@ -2,7 +2,10 @@
 Although there are many ways to set up a Python development environment, here is one way which we believe may be relatively low effort and error-proof.  We recommend using Python 3.  These instructions were written for Python 3.7, but may work for later versions as well.
 
 ## Install Anaconda
-Follow the instructions for [downloading and installing Anaconda](https://docs.anaconda.com/anaconda/install/).  Follow the instructions and download Anaconda for Python 3.7.  Make sure you choose your appropriate platform (e.g. Windows, Mac, etc.).
+Follow the instructions for [downloading and installing Anaconda](https://docs.anaconda.com/anaconda/install/).  Follow the instructions and download Anaconda for Python 3.7.  
+* Make sure you choose your appropriate platform (e.g. Windows, Mac, etc.).
+* Accept defaults including installing for "Just Me" and not adding Anaconda to your PATH, but registering Anaconda as your default Python.
+* Note the instructions not to install in a path that includes spaces in the name. 
 
 # Original Text
 
