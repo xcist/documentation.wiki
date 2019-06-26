@@ -7,6 +7,19 @@ Follow the instructions for [downloading and installing Anaconda](https://docs.a
 * Accept defaults including installing for "Just Me" and not adding Anaconda to your PATH, but registering Anaconda as your default Python.
 * Note the instructions not to install in a path that includes spaces in the name. 
 
+The installation of Anaconda may take 10-30 minutes depending on the speed of you computer.
+
+## Install PyCharm for Anaconda
+Follow the instructions [downloading and installing PyCharm for Anaconda](https://www.jetbrains.com/pycharm/promo/anaconda/), getting the free Community Edition.
+
+We suggest these options:
+* Create Desktop Shortcut
+* Update context menu
+* Create Associations -- yes unless you also have another Python environment on the same computer
+* Update PATH variable
+
+
+
 # Original Text
 
 At a minimum, you will need:
