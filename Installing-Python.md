@@ -18,7 +18,21 @@ We suggest these options:
 * Create Associations -- yes unless you also have another Python environment on the same computer
 * Update PATH variable
 
+Restart your computer after installing PyCharm.
 
+## Try Running PyCharm
+
+Double click on the PyCharm icon on your desktop.  If asked about importing settings, choose "Do not import settings" unless you know that you have previous settings that you want to use.  You will then be given some options, starting with the coloring scheme.  
+
+PyCharm may then fail to get the list of available plugins online.  We will fix that later. 
+
+Skip the installation of Miniconda.
+
+Click on "Start using PyCharm."  When the "Welcome to PyCharm" dialog is shown, click on "Create New Project."
+
+Give a name to your project such as "PyCharmTest".
+
+D:\Users\200002952\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Anaconda3 (64-bit)
 
 # Original Text
 
