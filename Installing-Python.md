@@ -4,21 +4,24 @@ Although there are many ways to set up a Python development environment, here is
 ## Install Anaconda
 Follow the instructions for [downloading and installing Anaconda](https://docs.anaconda.com/anaconda/install/).  Follow the instructions and download Anaconda for Python 3.7.  
 * Make sure you choose your appropriate platform (e.g. Windows, Mac, etc.).
-* Accept defaults including installing for "Just Me" and not adding Anaconda to your PATH, but registering Anaconda as your default Python.
-* If this is your first and only installation of Python, you probably want to add Anaconda to your PATH.  If you have another Python installation that you are also using, you may not want to do this.
-* Note the instructions not to install in a path that includes spaces in the name. 
-* To simplify finding specific files later, install in a simple location such as C:\anaconda3 (for Windows) rather than the default longer path.
+* Select installing for "Just Me."
+* To simplify finding specific files later, install in a simple location such as C:\anaconda3 (for Windows) rather than the default longer path.  Note the instructions not to install in a path that includes spaces in the name. 
+* Accept the installation defaults (not adding Anaconda to your PATH, but registering Anaconda as your default Python).
 
 The installation of Anaconda may take 10-30 minutes depending on the speed of you computer.
 
-## Install PyCharm for Anaconda
-Follow the instructions [downloading and installing PyCharm for Anaconda](https://www.jetbrains.com/pycharm/promo/anaconda/), getting the free Community Edition.
+## Install PyCharm
+NOTE:  For now we are NOT using PyCharm for Anaconda, which is slightly more complicated to set up.
+Follow the instructions [downloading and installing PyCharm](https://www.jetbrains.com/pycharm/), getting the free Community Edition.
 
-We suggest these options:
+We suggest selecting all options:
 * Create Desktop Shortcut
 * Update context menu
 * Create Associations -- yes unless you also have another Python environment on the same computer
 * Update PATH variable
+
+## Install PyCharm for Anaconda
+Follow the instructions [downloading and installing PyCharm for Anaconda](https://www.jetbrains.com/pycharm/promo/anaconda/), getting the free Community Edition.
 
 Restart your computer after installing PyCharm.
 
