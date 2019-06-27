@@ -5,6 +5,7 @@ Although there are many ways to set up a Python development environment, here is
 Follow the instructions for [downloading and installing Anaconda](https://docs.anaconda.com/anaconda/install/).  Follow the instructions and download Anaconda for Python 3.7.  
 * Make sure you choose your appropriate platform (e.g. Windows, Mac, etc.).
 * Accept defaults including installing for "Just Me" and not adding Anaconda to your PATH, but registering Anaconda as your default Python.
+* If this is your first and only installation of Python, you probably want to add Anaconda to your PATH.  If you have another Python installation that you are also using, you may not want to do this.
 * Note the instructions not to install in a path that includes spaces in the name. 
 * To simplify finding specific files later, install in a simple location such as C:\anaconda3 (for Windows) rather than the default longer path.
 
@@ -21,6 +22,13 @@ We suggest these options:
 
 Restart your computer after installing PyCharm.
 
+## Set Up Your Python Environment
+
+On Windows, start the application Anaconda Powershell Prompt.  (May be different on Mac and Linux?)  At the prompt, type:
+
+conda create -n xcist python=3.7
+
+
 ## Try Running PyCharm
 
 Double click on the PyCharm icon on your desktop.  If asked about importing settings, choose "Do not import settings" unless you know that you have previous settings that you want to use.  You will then be given some options, starting with the coloring scheme.  
@@ -32,6 +40,12 @@ Skip the installation of Miniconda.
 Click on "Start using PyCharm."  When the "Welcome to PyCharm" dialog is shown, click on "Create New Project."
 
 Give a name to your project such as "PyCharmTest".
+
+Expand the "Project Interpreter" section.  Under Conda executable, navigate to something like C:\anaconda3\python.exe (depending on where you installed Anaconda).
+
+Click on "Make available to all projects.
+
+Click on Create.
 
 D:\Users\200002952\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Anaconda3 (64-bit)
 
