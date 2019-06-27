@@ -20,17 +20,6 @@ We suggest selecting all options:
 * Create Associations -- yes unless you also have another Python environment on the same computer
 * Update PATH variable
 
-## Install PyCharm for Anaconda
-Follow the instructions [downloading and installing PyCharm for Anaconda](https://www.jetbrains.com/pycharm/promo/anaconda/), getting the free Community Edition.
-
-Restart your computer after installing PyCharm.
-
-## Set Up Your Python Environment
-
-On Windows, start the application Anaconda Powershell Prompt.  (May be different on Mac and Linux?)  At the prompt, type:
-
-conda create -n xcist python=3.7
-
 
 ## Try Running PyCharm
 
@@ -51,6 +40,20 @@ Click on "Make available to all projects.
 Click on Create.
 
 D:\Users\200002952\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Anaconda3 (64-bit)
+
+## Install PyCharm for Anaconda
+Follow the instructions [downloading and installing PyCharm for Anaconda](https://www.jetbrains.com/pycharm/promo/anaconda/), getting the free Community Edition.
+
+Restart your computer after installing PyCharm.
+
+## Set Up Your Python Environment
+
+On Windows, start the application Anaconda Powershell Prompt.  (May be different on Mac and Linux?)  At the prompt, type:
+
+conda create -n xcist python=3.7
+
+
+
 
 # Original Text
 
