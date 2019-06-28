@@ -8,7 +8,7 @@ Follow the instructions for [downloading and installing Anaconda](https://docs.a
 * To simplify finding specific files later, install in a simple location such as C:\anaconda3 (for Windows) rather than the default longer path.  Note the instructions not to install in a path that includes spaces in the name. 
 * Accept the installation defaults (not adding Anaconda to your PATH, but registering Anaconda as your default Python).
 
-The installation of Anaconda may take 10-30 minutes depending on the speed of you computer.
+The installation of Anaconda may take 10-30 minutes depending on the speed of your computer.
 
 ## Install PyCharm
 NOTE:  For now we are NOT using PyCharm for Anaconda, which is slightly more complicated to set up.
