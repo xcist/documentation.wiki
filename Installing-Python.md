@@ -20,7 +20,6 @@ We suggest selecting all options:
 * Create Associations -- yes unless you also have another Python environment on the same computer
 * Update PATH variable
 
-
 ## Try Running PyCharm
 
 Double click on the PyCharm icon on your desktop.  If asked about importing settings, choose "Do not import settings" unless you know that you have previous settings that you want to use.  You will then be given some options, starting with the coloring scheme.  
@@ -33,13 +32,11 @@ Click on "Start using PyCharm."  When the "Welcome to PyCharm" dialog is shown, 
 
 Give a name to your project such as "PyCharmTest".
 
-Expand the "Project Interpreter" section.  Under Conda executable, navigate to something like C:\anaconda3\python.exe (depending on where you installed Anaconda).
+Expand the "Project Interpreter" section.  Click on "New environment using" and select Virtualenv, and then navigate to select the "Base interpreter" which should be python.exe under your Anaconda installation.
 
-Click on "Make available to all projects.
+Click on "Interit global site-packages" and "Make available to all projects".
 
 Click on Create.
-
-D:\Users\200002952\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Anaconda3 (64-bit)
 
 ## Install PyCharm for Anaconda
 Follow the instructions [downloading and installing PyCharm for Anaconda](https://www.jetbrains.com/pycharm/promo/anaconda/), getting the free Community Edition.
