@@ -27,7 +27,7 @@ Double click on the PyCharm icon on your desktop.  If asked about importing sett
 
 PyCharm may then fail to get the list of available plugins online.  We will fix that later. 
 
-On the Featured tools page, click the button to Install Miniconda.
+On the Featured tools page, click the button to Install Miniconda.  (Optional?  Not using this yet.)
 
 Click on "Start using PyCharm."  
 
@@ -52,7 +52,7 @@ In the New Project dialog:
 
 Create a new Location for your project by editing the provided path.
 
-Expand the Project Interpreter section.  The dialog may be filled out with defaults, but in case it is not, please make these choices:
+Expand the Project Interpreter section.  The dialog may be filled out with these defaults:
 * Select the radio button for "New environment using" and choose "Conda."
 * Location should be filled in automatically.
 * Python version should be filled in, but in case it is not, choose "3.7".
@@ -60,17 +60,11 @@ Expand the Project Interpreter section.  The dialog may be filled out with defau
 
 Check the box to "Make available to all projects."
 
-Click "Create.
+Click "Create."
 
 You may periodically get dialogs about "Untrusted Server's Certificate."  Just click on "Accept."  (A solution to this is being sought."
 
 You may get 
-
-## Set Up Your Python Environment
-
-On Windows, start the application Anaconda Powershell Prompt.  (May be different on Mac and Linux?)  At the prompt, type:
-
-conda create -n xcist python=3.7
 
 
 
