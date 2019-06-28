@@ -19,19 +19,37 @@ We suggest selecting all options:
 * Create Associations -- yes unless you also have another Python environment on the same computer
 * Update PATH variable
 
-## Try Running PyCharm
+Reboot your computer after installing PyCharm.
+
+## Run PyCharm
 
 Double click on the PyCharm icon on your desktop.  If asked about importing settings, choose "Do not import settings" unless you know that you have previous settings that you want to use.  You will then be given some options, starting with the coloring scheme.  
 
-Reboot your computer after installing PyCharm.
-
-
-
 PyCharm may then fail to get the list of available plugins online.  We will fix that later. 
 
-Skip the installation of Miniconda.
+Skip the installation of Miniconda.  (TODO:  Determine later whether this is useful.)
 
-Click on "Start using PyCharm."  When the "Welcome to PyCharm" dialog is shown, click on "Create New Project."
+Click on "Start using PyCharm."  
+
+When the "Welcome to PyCharm" dialog is shown, click on Configure -> Settings.
+
+On the "Settings for New Projects" dialog, expand the System Settings section, then click on HTTP Proxy.  
+
+In the HTTP Proxy dialog, select "Manual proxy configuration."  Then enter these settings:
+* HTTP
+* Host name: proxy.research.ge.com
+* Port number: 8080
+* No proxy for: localhost,127.0.0.1,.ge.com
+* Proxy authentication:  leave unchecked
+
+Click OK on the Settings dialog.
+
+Back on the "Welcome to Pycharm" dialog, click on "Create New Project."
+
+In the New Project dialog:
+* Create a new Location for your project by editing the provided path.
+* Expand the Project Interpreter section.
+
 
 Give a name to your project such as "PyCharmTest".
 
