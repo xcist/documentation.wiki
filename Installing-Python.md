@@ -59,7 +59,7 @@ Click "Create."
 
 PyCharm should start with your new project.
 
-Under "Project" on the left panel, write-click on your project, choose New -> Python File.  Give the file a name.  (You don't need to add .py.  This is added automatically.
+Under "Project" on the left panel, write-click on your project, choose New -> Python File.  Give the file a name.  (You don't need to add .py.  This is added automatically.)
 
 Click on Add Configuration...  near the top right.  In the pop-up dialog, click the + near the top left, then Python.
 
