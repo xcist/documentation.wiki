@@ -10,8 +10,8 @@ Follow the instructions for [downloading and installing Anaconda](https://docs.a
 
 The installation of Anaconda may take 10-30 minutes depending on the speed of your computer.
 
-## Install PyCharm for Anaconda
-Follow the instructions [downloading and installing PyCharm for Anaconda](https://www.jetbrains.com/pycharm/promo/anaconda/), getting the free Community Edition.
+## Install PyCharm
+Follow the instructions for [downloading and installing PyCharm](https://www.jetbrains.com/pycharm/download/), getting the free Community Edition.  NOTE:  We will not use PyCharm for Anaconda for the time being.  It seems to have some issues running with corporate firewalls.
 
 We suggest selecting all options:
 * Create Desktop Shortcut
