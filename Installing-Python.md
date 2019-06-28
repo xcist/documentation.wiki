@@ -19,7 +19,7 @@ Reboot your computer after installing PyCharm.
 
 ## Run PyCharm
 
-Double click on the PyCharm icon on your desktop.  If you are asked about importing settings, choose "Do not import settings" unless you know that you have previous settings that you want to use.  You will then be given some options, starting with the coloring scheme.  
+Double click on the PyCharm icon on your desktop.  If you are asked about importing settings, choose "Do not import settings" unless you know that you have previous settings that you want to use.  You will then be asked for your preferred color scheme.  
 
 PyCharm may then fail to get the list of available plugins online.  We will fix that later. 
 
@@ -51,13 +51,31 @@ Create a new Location for your project by editing the provided path.
 Expand the Project Interpreter section.  The dialog may be filled out with these defaults:
 * Select the radio button for "New environment using" and choose "Virtualenv".
 * Location should be filled in automatically.
-* Base interpreter should be python.exe in the folder where you installed Anaconda.
+* Base interpreter should also be filled in automatically for where you have installed python.exe.
 
-Check the box to "Make available to all projects."
+Check the boxes to "Inherit global site-packages" and "Make available to all projects."
 
 Click "Create."
 
-You may get an HTTP error.  We will fix for this below.
+PyCharm should start with your new project.
+
+Under "Project" on the left panel, write-click on your project, choose New -> Python File.  Give the file a name.  (You don't need to add .py.  This is added automatically.
+
+Click on Add Configuration...  near the top right.  In the pop-up dialog, click the + near the top left, then Python.
+
+Give a Name to your configuration.  Set the Script Path to the Python file you created above.  The Python interpreter should already be filled in.  Click OK.
+
+The green arrow ("play button") near the top left should now run your Python file.  Enter any Python code.
+
+If you are trying to include a Python package that is not loaded, you will need to install it.  For example, you may need to install numpy:
+* Under the File menu, select Settings.  In the Settings dialog, expand the "Project:<name>" section and click on Project Interpreter.
+* You will see a list of Python packages which initially may include only pip and setuptools.
+* Click the + on the right to add a package.  The Available Packages dialog displays.
+* Find the package you need (e.g. numpy) in the list by scrolling or by typing its name in the search bar.
+* Click the Install Package button.
+* You can close the Available Packages dialog.
+* There may be a short delay while the requested package is loaded.  It should soon appear on the list of packages.
+* Click OK on the settings dialog.
 
 ---------------------------
 
@@ -69,9 +87,6 @@ Follow the instructions for [downloading and installing Anaconda](https://docs.a
 * Accept the installation defaults (not adding Anaconda to your PATH, but registering Anaconda as your default Python).
 
 The installation of Anaconda may take 10-30 minutes depending on the speed of your computer.
-
-
-
 
 # Original Text
 
