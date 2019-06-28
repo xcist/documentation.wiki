@@ -42,7 +42,7 @@ Click OK on the Settings dialog.
 
 Back on the "Welcome to Pycharm" dialog, click on "Create New Project."
 
-* You may periodically get dialogs about "Untrusted Server's Certificate."  Just click on "Accept."  (A solution to this is being sought." *
+_You may periodically get dialogs about "Untrusted Server's Certificate."  Just click on "Accept."  (A solution to this is being sought.)_
 
 In the New Project dialog:
 
