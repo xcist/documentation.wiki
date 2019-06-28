@@ -27,7 +27,7 @@ Double click on the PyCharm icon on your desktop.  If asked about importing sett
 
 PyCharm may then fail to get the list of available plugins online.  We will fix that later. 
 
-Skip the installation of Miniconda.  (TODO:  Determine later whether this is useful.)
+On the Featured tools page, click the button to Install Miniconda.
 
 Click on "Start using PyCharm."  
 
@@ -36,28 +36,35 @@ When the "Welcome to PyCharm" dialog is shown, click on Configure -> Settings.
 On the "Settings for New Projects" dialog, expand the System Settings section, then click on HTTP Proxy.  
 
 In the HTTP Proxy dialog, select "Manual proxy configuration."  Then enter these settings:
-* HTTP
+* HTTP (radio button)
 * Host name: proxy.research.ge.com
 * Port number: 8080
 * No proxy for: localhost,127.0.0.1,.ge.com
 * Proxy authentication:  leave unchecked
+
+**Restart PyCharm.**  This is not documented, but it seems necessary for the proxy settings to take effect.
 
 Click OK on the Settings dialog.
 
 Back on the "Welcome to Pycharm" dialog, click on "Create New Project."
 
 In the New Project dialog:
-* Create a new Location for your project by editing the provided path.
-* Expand the Project Interpreter section.
 
+Create a new Location for your project by editing the provided path.
 
-Give a name to your project such as "PyCharmTest".
+Expand the Project Interpreter section.  The dialog may be filled out with defaults, but in case it is not, please make these choices:
+* Select the radio button for "New environment using" and choose "Conda."
+* Location should be filled in automatically.
+* Python version should be filled in, but in case it is not, choose "3.7".
+* Conda executable should be filled in with a path ending in "conda.exe" in the path where you installed Miniconda.
 
-Expand the "Project Interpreter" section.  Click on "New environment using" and select Virtualenv, and then navigate to select the "Base interpreter" which should be python.exe under your Anaconda installation.
+Check the box to "Make available to all projects."
 
-Click on "Interit global site-packages" and "Make available to all projects".
+Click "Create.
 
-Click on Create.
+You may periodically get dialogs about "Untrusted Server's Certificate."  Just click on "Accept."  (A solution to this is being sought."
+
+You may get 
 
 ## Set Up Your Python Environment
 
