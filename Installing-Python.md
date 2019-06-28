@@ -12,7 +12,7 @@ Follow the instructions for [downloading and installing PyCharm](https://www.jet
 We suggest selecting all options:
 * Create Desktop Shortcut
 * Update context menu
-* Create Associations -- yes unless you also have another Python environment on the same computer
+* Create Associations -- unless you also have another Python environment on the same computer
 * Update PATH variable
 
 Reboot your computer after installing PyCharm.
