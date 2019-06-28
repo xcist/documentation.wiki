@@ -1,14 +1,10 @@
 # Setting up from scratch.
 Although there are many ways to set up a Python development environment, here is one way which we believe may be relatively low effort and error-proof.  We recommend using Python 3.  These instructions were written for Python 3.7, but may work for later versions as well.
 
-## Install Anaconda
-Follow the instructions for [downloading and installing Anaconda](https://docs.anaconda.com/anaconda/install/).  Follow the instructions and download Anaconda for Python 3.7.  
-* Make sure you choose your appropriate platform (e.g. Windows, Mac, etc.).
-* Select installing for "Just Me."
-* To simplify finding specific files later, install in a simple location such as C:\anaconda3 (for Windows) rather than the default longer path.  Note the instructions not to install in a path that includes spaces in the name. 
-* Accept the installation defaults (not adding Anaconda to your PATH, but registering Anaconda as your default Python).
+## Install Python
+Follow the instructions for [downloading and installing Python](https://www.python.org/downloads/).  We recommend using Python 3.7 or one of its 3.7.x maintenance releases.  
 
-The installation of Anaconda may take 10-30 minutes depending on the speed of your computer.
+Click the box to "Add Python 3.7 to PATH."  Install with the default options rather than the custom installation.
 
 ## Install PyCharm
 Follow the instructions for [downloading and installing PyCharm](https://www.jetbrains.com/pycharm/download/), getting the free Community Edition.  NOTE:  We will not use PyCharm for Anaconda for the time being.  It seems to have some issues running with corporate firewalls.
@@ -23,17 +19,15 @@ Reboot your computer after installing PyCharm.
 
 ## Run PyCharm
 
-Double click on the PyCharm icon on your desktop.  If asked about importing settings, choose "Do not import settings" unless you know that you have previous settings that you want to use.  You will then be given some options, starting with the coloring scheme.  
+Double click on the PyCharm icon on your desktop.  If you are asked about importing settings, choose "Do not import settings" unless you know that you have previous settings that you want to use.  You will then be given some options, starting with the coloring scheme.  
 
 PyCharm may then fail to get the list of available plugins online.  We will fix that later. 
-
-On the Featured tools page, click the button to Install Miniconda.  (Optional?  Not using this yet.)
 
 Click on "Start using PyCharm."  
 
 When the "Welcome to PyCharm" dialog is shown, click on Configure -> Settings.
 
-On the "Settings for New Projects" dialog, expand the System Settings section, then click on HTTP Proxy.  
+On the "Settings for New Projects" dialog, expand the Appearance & Behavior section, then the System Settings section, then click on HTTP Proxy.  
 
 In the HTTP Proxy dialog, select "Manual proxy configuration."  Then enter these settings:
 * HTTP (radio button)
@@ -42,29 +36,39 @@ In the HTTP Proxy dialog, select "Manual proxy configuration."  Then enter these
 * No proxy for: localhost,127.0.0.1,.ge.com
 * Proxy authentication:  leave unchecked
 
-**Restart PyCharm.**  This is not documented, but it seems necessary for the proxy settings to take effect.
-
 Click OK on the Settings dialog.
 
+**Restart PyCharm.**  This is not documented, but it seems necessary for the proxy settings to take effect.
+
 Back on the "Welcome to Pycharm" dialog, click on "Create New Project."
+
+* You may periodically get dialogs about "Untrusted Server's Certificate."  Just click on "Accept."  (A solution to this is being sought." *
 
 In the New Project dialog:
 
 Create a new Location for your project by editing the provided path.
 
 Expand the Project Interpreter section.  The dialog may be filled out with these defaults:
-* Select the radio button for "New environment using" and choose "Conda."
+* Select the radio button for "New environment using" and choose "Virtualenv".
 * Location should be filled in automatically.
-* Python version should be filled in, but in case it is not, choose "3.7".
-* Conda executable should be filled in with a path ending in "conda.exe" in the path where you installed Miniconda.
+* Base interpreter should be python.exe in the folder where you installed Anaconda.
 
 Check the box to "Make available to all projects."
 
 Click "Create."
 
-You may periodically get dialogs about "Untrusted Server's Certificate."  Just click on "Accept."  (A solution to this is being sought."
+You may get an HTTP error.  We will fix for this below.
 
-You may get 
+---------------------------
+
+## Install Anaconda (SAVE IN CASE WE SWITCH TO THIS).
+Follow the instructions for [downloading and installing Anaconda](https://docs.anaconda.com/anaconda/install/).  Follow the instructions and download Anaconda for Python 3.7.  
+* Make sure you choose your appropriate platform (e.g. Windows, Mac, etc.).
+* Select installing for "Just Me."
+* To simplify finding specific files later, install in a simple location such as C:\anaconda3 (for Windows) rather than the default longer path.  Note the instructions not to install in a path that includes spaces in the name. 
+* Accept the installation defaults (not adding Anaconda to your PATH, but registering Anaconda as your default Python).
+
+The installation of Anaconda may take 10-30 minutes depending on the speed of your computer.
 
 
 
