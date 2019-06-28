@@ -10,9 +10,8 @@ Follow the instructions for [downloading and installing Anaconda](https://docs.a
 
 The installation of Anaconda may take 10-30 minutes depending on the speed of your computer.
 
-## Install PyCharm
-NOTE:  For now we are NOT using PyCharm for Anaconda, which is slightly more complicated to set up.
-Follow the instructions [downloading and installing PyCharm](https://www.jetbrains.com/pycharm/), getting the free Community Edition.
+## Install PyCharm for Anaconda
+Follow the instructions [downloading and installing PyCharm for Anaconda](https://www.jetbrains.com/pycharm/promo/anaconda/), getting the free Community Edition.
 
 We suggest selecting all options:
 * Create Desktop Shortcut
@@ -23,6 +22,10 @@ We suggest selecting all options:
 ## Try Running PyCharm
 
 Double click on the PyCharm icon on your desktop.  If asked about importing settings, choose "Do not import settings" unless you know that you have previous settings that you want to use.  You will then be given some options, starting with the coloring scheme.  
+
+Reboot your computer after installing PyCharm.
+
+
 
 PyCharm may then fail to get the list of available plugins online.  We will fix that later. 
 
@@ -37,11 +40,6 @@ Expand the "Project Interpreter" section.  Click on "New environment using" and 
 Click on "Interit global site-packages" and "Make available to all projects".
 
 Click on Create.
-
-## Install PyCharm for Anaconda
-Follow the instructions [downloading and installing PyCharm for Anaconda](https://www.jetbrains.com/pycharm/promo/anaconda/), getting the free Community Edition.
-
-Restart your computer after installing PyCharm.
 
 ## Set Up Your Python Environment
 
