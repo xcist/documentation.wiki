@@ -38,7 +38,18 @@ The CatSim libary files must be at the same level as the Python code, rather tha
 
 ## Single file vs. single folder
 
-By default, PyInstaller generates a **single folder** which contains an executable along with its dependencies.  PyInstallaer also has an option for generating a **single file** executable which contains compressed copies of its dependencies actually within that file.  In early experiments (i.e. attempting to build an executable of the GetMu function), we can successfully using PyInstaller to generate the **single folder** output format.  Unfortunately the **single file** format results in an executable that freezes and does not complete execution.  We have not yet determined what causes this issue.
+By default, PyInstaller generates a **single folder** which contains an executable along with its dependencies.  PyInstaller also has an option for generating a **single file** executable which contains compressed copies of its dependencies within that file.  There are tradeoffs between the **single folder** and **single file** approaches.
+
+Benefits of **single folder**:
+- Runs faster than **single file**.
+- Easier to update.  Often a code change will only require updating the executable file while the dependencies are the same.
+- Easier to debug issues.
+
+Benefits of **single file**:
+- Simpler for users.
+- Less vulnerable to users accidentally breaking the application by moving or deleting one of the files.
+
+In early experiments (i.e. attempting to build an executable of the GetMu function), we have successfully used PyInstaller to generate the **single folder** output format.  Unfortunately the **single file** format results in an executable that freezes and does not complete execution.  We have not yet determined what causes this issue.
 
 ## Unknown hardware / OS dependency
 
