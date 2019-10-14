@@ -23,7 +23,7 @@ We have successfully demonstrated that:
 # Limitations
 ## Use of ctypes
 
-PyInstaller attempts to automatically trace dependent files in a Python application and package them up into a convenient executable.  However, there are some [limitations when PyInstaller searches for dependencies in a Python application which uses ctypes](https://pyinstaller.readthedocs.io/en/stable/feature-notes.html), which XCIST does.
+PyInstaller attempts to automatically trace dependent files in a Python application and create a convenient distribution package or single executable file.  However, there are some [limitations when PyInstaller searches for dependencies in a Python application which uses ctypes](https://pyinstaller.readthedocs.io/en/stable/feature-notes.html), which XCIST does.
 - Included compiled libraries must be referenced by bare filenames (e.g. no leading paths).
 - Included libraries must be represented by literal strings, not variables.
 
@@ -66,3 +66,7 @@ Our early experiments with PyInstaller showed that PyInstaller would give errors
 ## Applications having a GUI
 
 We have not yet experimented with packaging a Python application having a GUI using PyInstaller.
+
+## Licensing of dependent libraries
+
+We need to determine that we can redistribute the libraries that XCIST uses.  If there are any restrictions, we will need to create a strategy for distributing XCIST without those libraries and instructing users on how they can obtain the needed libraries and build the integrated package.
