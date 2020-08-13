@@ -12,6 +12,13 @@ pyinstaller --add-data="materials;materials" run_getMu.py
 ```
 The --add-data argument copies the material data files into the compiled package.
 
+# Cautions
+
+PyInstaller has its own algorithms to trace Python dependencies to determine what needs to be packaged.  In our experience, the generated package
+may not be correct if the developer has multiple versions of Python installed on the same machine.  We have found the safest approach is to ensure
+that only one version of Python is installed.  It may also be possible to have multiple Python virtual environments and to work within the scope of
+one of those environments, but we have not tried that.
+
 # Retired Risks
 
 We have successfully demonstrated that:
@@ -46,10 +53,11 @@ Benefits of **single folder**:
 - Easier to debug issues.
 
 Benefits of **single file**:
-- Simpler for users.
+- Simpler for users.  There may be many files in the "single folder" that should not be touched by the user, so the result may seem cluttered.
 - Less vulnerable to users accidentally breaking the application by moving or deleting one of the files.
 
-In early experiments (i.e. attempting to build an executable of the GetMu function), we have successfully used PyInstaller to generate the **single folder** output format.  Unfortunately the **single file** format results in an executable that freezes and does not complete execution.  We have not yet determined what causes this issue.
+Note the point above under **Cautions** about having only a single version of Python installed.  In our experience, the **single file** option
+often does not work otherwise.
 
 ## Unknown hardware / OS dependency
 
