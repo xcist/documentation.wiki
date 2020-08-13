@@ -77,9 +77,9 @@ We have successfully demonstrated that:
 
 # Limitations
 
-## Use of __import__(*variable*)
+## Use of \_\_import\_\_(*variable*)
 
-PyInstaller dependency tracking is not able to traverse imports performed in this way.  The **XCIST** code does this in *feval()* in *CommonTools.py*.
+PyInstaller dependency tracking is not able to traverse imports performed in this way.  **XCIST** does this in *feval()* in *CommonTools.py*.
 
 We get around this in two ways:
 - The PyInstaller command line argument *--add-data=".;."* copies all Python files into the executable whether or not PyInstaller can determine that they are needed.  (Note that this depends on all Python files being in the root level directory.  Having Python files in a subdirectory resulted in other PyInstaller issues.) 
