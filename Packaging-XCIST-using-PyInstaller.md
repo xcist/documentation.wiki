@@ -48,6 +48,18 @@ that, what the root directory is (so it is no longer a secret).
 - The absolute path rather than relative path to the *xcist* folder is added to *sys.path*, using the root directory determined above.
 - The absolute path to the configuration file *default.cfg* is specified, again using the root directory determined above.
 
+Note this code fragment:
+```
+if hasattr(sys, '_MEIPASS'):
+    # Running in a package created by PyInstaller.
+    print("Running from PyInstaller package.")
+    root_dir = sys._MEIPASS
+else:
+    # Not running in a PyInstaller package.
+    print("Not running from PyInstaller package.")
+    root_dir =os.getcwd()
+```
+
 The PyInstaller executable is then successfully created using the command:
 ```
 pyinstaller --add-data=".;." --add-data="xcist;xcist" --hidden-import="scipy.interpolate" --onefile sample_axial_scan.py
