@@ -29,16 +29,23 @@ To successfully build a PyInstaller executable, the following changes have been 
 - All Python files have been moved from the *xcist* subfolder to the root level.
 - All Python files have been moved from the *examples* subfolder to the root level.
 - All compiled libraries have been moved from the *xcist/lib* subfolder to the root level.
-- In *run_GetMu.py*, added the absolute path rather than relative path to the *xcist* folder.
+- In *run_GetMu.py*, added to *sys.path* the absolute path rather than relative path to the *xcist* folder.  Also *xcist* is now a sub-folder rather than a "peer" folder.
 - In *CommonTools.py*:
     - Modified *myPath.main* variable in *get_path()* to be up one level.
     - Modified *load_C_lib()* to load binaries at the top level using literal file names (not variables).  See note below on *ctypes*.
 
 The PyInstaller executable is then successfully created using the command:
-
 ```
 pyinstaller --add-data="xcist;xcist" --onefile run_GetMu.py
 ```
+After PyInstaller has successfully run, the executable will be in the *dist* subfolder.
+
+To run the other example, *sample_axial_scan.py*, these changes were required:
+- The absolute path rather than relative path to the *xcist* folder is added to *sys.path*, same as for *run_GetMu.py*.
+- The path to *default.cfg* is also different, and is set as the absolute rather than relative path.
+
+Note that only one executable at a time can be generated.  To switch between generating the executable for *run_GetMu.py* vs. *sample_axial_scan.py*, run the *clean.sh* script below.  That deletes the executable, so it should first be copied elsewhere.
+
 
 ## Install Version
 
@@ -85,6 +92,7 @@ Benefits of **single folder**:
 - Runs faster than **single file**.
 - Easier to update.  Often a code change will only require updating the executable file while the dependencies are the same.
 - Easier to debug issues.
+- The **single file** expands all the files that would be in the **single folder** package in a hidden location.  If the executable runs normally, the hidden files are cleaned up.  However, if there is a failure in the execution of the executable, the hidden files may be left behind, invisibly taking up space on the disk.
 
 Benefits of **single file**:
 - Simpler for users.  There may be many files in the "single folder" that should not be touched by the user, so the result may seem cluttered.
