@@ -34,7 +34,24 @@ To successfully build a PyInstaller executable, the following changes have been 
     - Modified *myPath.main* variable in *get_path()* to be up one level.
     - Modified *load_C_lib()* to load binaries at the top level using literal file names (not variables).  See note below on *ctypes*.
 
+The PyInstaller executable is then successfully created using the command:
+
+```
+pyinstaller --add-data="xcist;xcist" --onefile run_GetMu.py
+```
+
 ## Install Version
+
+## clean.sh
+
+For convenience in development, a file called *clean.sh* was added that contains:
+```
+#!/usr/bin/bash
+rm -rf build
+rm -rf dist
+rm *.spec
+```
+This file cleans up the artifacts generated from PyInstaller, including the executable itself.
 
 # Retired Risks
 
