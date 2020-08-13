@@ -19,6 +19,23 @@ may not be correct if the developer has multiple versions of Python installed on
 that only one version of Python is installed.  It may also be possible to have multiple Python virtual environments and to work within the scope of
 one of those environments, but we have not tried that.
 
+# File / Folder Organization
+
+There are two alternative implementations:  *portable* and *install*.
+
+## Portable Version
+
+To successfully build a PyInstaller executable, the following changes have been made:
+- All Python files have been moved from the *xcist* subfolder to the root level.
+- All Python files have been moved from the *examples* subfolder to the root level.
+- All compiled libraries have been moved from the *xcist/lib* subfolder to the root level.
+- In *run_GetMu.py*, added the absolute path rather than relative path to the *xcist* folder.
+- In *CommonTools.py*:
+    - Modified *myPath.main* variable in *get_path()* to be up one level.
+    - Modified *load_C_lib()* to load binaries at the top level using literal file names (not variables).  See note below on *ctypes*.
+
+## Install Version
+
 # Retired Risks
 
 We have successfully demonstrated that:
