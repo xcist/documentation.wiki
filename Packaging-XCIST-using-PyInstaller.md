@@ -45,6 +45,12 @@ To run the other example, *sample_axial_scan.py*, these changes were required:
 - The absolute path rather than relative path to the *xcist* folder is added to *sys.path*, same as for *run_GetMu.py*.
 - The path to *default.cfg* is also different, and is set as the absolute rather than relative path.
 
+The PyInstaller executable is then successfully created using the command:
+```
+pyinstaller --add-data=".;." --add-data="xcist;xcist" --hidden-import="scipy.interpolate" --onefile sample_axial_scan.py
+```
+After PyInstaller has successfully run, the executable will be in the *dist* subfolder.
+
 Note that only one executable at a time can be generated.  To switch between generating the executable for *run_GetMu.py* vs. *sample_axial_scan.py*, run the *clean.sh* script below.  That deletes the executable, so it should first be copied elsewhere.
 
 
