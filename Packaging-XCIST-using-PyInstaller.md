@@ -31,12 +31,13 @@ To successfully build a PyInstaller executable, the following changes have been 
 - All compiled libraries have been moved from the *xcist/lib* subfolder to the root level.
 - In *run_GetMu.py*, added to *sys.path* the absolute path rather than relative path to the *xcist* folder.  Also *xcist* is now a sub-folder rather than a "peer" folder.
 - In *CommonTools.py*:
+    - Commented out import of *numpy.matlib*, which sometimes gives errors.  (Is this used anywhere?)
     - Modified *myPath.main* variable in *get_path()* to be up one level.
     - Modified *load_C_lib()* to load binaries at the top level using literal file names (not variables).  See note below on *ctypes*.
 
 The PyInstaller executable is then successfully created using the command:
 ```
-pyinstaller --add-data="xcist;xcist" --onefile run_GetMu.py
+pyinstaller --add-data=".;." --add-data="xcist;xcist" --onefile run_GetMu.py
 ```
 After PyInstaller has successfully run, the executable will be in the *dist* subfolder.
 
