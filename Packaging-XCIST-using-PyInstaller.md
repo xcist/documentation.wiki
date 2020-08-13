@@ -41,9 +41,12 @@ pyinstaller --add-data=".;." --add-data="xcist;xcist" --onefile run_GetMu.py
 ```
 After PyInstaller has successfully run, the executable will be in the *dist* subfolder.
 
-To run the other example, *sample_axial_scan.py*, these changes were required:
-- The absolute path rather than relative path to the *xcist* folder is added to *sys.path*, as was done for *run_GetMu.py*.
-- The absolute rather than relative path to *default.cfg* is specified.
+To run the other example, *sample_axial_scan.py*, the following changes were required.  This is probably more representative of most
+XCIST applications.  If the PyInstaller "onefile" option is used, the root directory is in a "secret" location chosen by PyInstaller.
+- Code was added to sample_axial_scan.py to determine whether or not the application is running within a PyInstaller package, and based on
+that, what the root directory is (so it is no longer a secret).
+- The absolute path rather than relative path to the *xcist* folder is added to *sys.path*, using the root directory determined above.
+- The absolute path to the configuration file *default.cfg* is specified, again using the root directory determined above.
 
 The PyInstaller executable is then successfully created using the command:
 ```
