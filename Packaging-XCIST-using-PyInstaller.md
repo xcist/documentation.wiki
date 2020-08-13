@@ -76,6 +76,15 @@ We have successfully demonstrated that:
 - PyInstaller can package required data files.
 
 # Limitations
+
+## Use of __import__(*variable*)
+
+PyInstaller dependency tracking is not able to traverse imports performed in this way.  The **XCIST** code does this in *feval()* in *CommonTools.py*.
+
+We get around this in two ways:
+- The PyInstaller command line argument *--add-data=".;."* copies all Python files into the executable whether or not PyInstaller can determine that they are needed.  (Note that this depends on all Python files being in the root level directory.  Having Python files in a subdirectory resulted in other PyInstaller issues.) 
+- PyInstaller command line arguments such as *--hidden-import="scipy.interpolate"* forces needed Python libraries to be included in the executable whether or not PyInstaller can determine that they are needed.
+
 ## Use of ctypes
 
 PyInstaller attempts to automatically trace dependent files in a Python application and create a convenient distribution package or single executable file.  However, there are some [limitations when PyInstaller searches for dependencies in a Python application which uses ctypes](https://pyinstaller.readthedocs.io/en/stable/feature-notes.html), which XCIST does.
@@ -96,7 +105,7 @@ The CatSim libary files must be at the same level as the Python code, rather tha
 By default, PyInstaller generates a **single folder** which contains an executable along with its dependencies.  PyInstaller also has an option for generating a **single file** executable which contains compressed copies of its dependencies within that file.  There are tradeoffs between the **single folder** and **single file** approaches.
 
 Benefits of **single folder**:
-- Runs faster than **single file**.
+- Runs faster than **single file** because **single file** has many dependent files compressed within, and these need to be expanded before running.
 - Easier to update.  Often a code change will only require updating the executable file while the dependencies are the same.
 - Easier to debug issues.
 - The **single file** expands all the files that would be in the **single folder** package in a hidden location.  If the executable runs normally, the hidden files are cleaned up.  However, if there is a failure in the execution of the executable, the hidden files may be left behind, invisibly taking up space on the disk.
