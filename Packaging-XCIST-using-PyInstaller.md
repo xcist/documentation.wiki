@@ -31,7 +31,6 @@ To successfully build a PyInstaller executable, the following changes have been 
 - All compiled libraries have been moved from the *xcist/lib* subfolder to the root level.
 - In *run_GetMu.py*, added to *sys.path* the absolute path rather than relative path to the *xcist* folder.  Also *xcist* is now a sub-folder rather than a "peer" folder.
 - In *CommonTools.py*:
-    - Commented out import of *numpy.matlib*, which sometimes gives errors.  (Is this used anywhere?)
     - Modified *myPath.main* variable in *get_path()* to be up one level.
     - Modified *load_C_lib()* to load binaries at the top level using literal file names (not variables).  See note below on *ctypes*.
 
@@ -46,7 +45,7 @@ After PyInstaller has successfully run, the executable will be in the *run_GetMu
 The --console argument allows the executable to be launched by double-clicking.
 
 To run the other example, *sample_axial_scan.py*, the following changes were required.  This is probably more representative of most
-XCIST applications.  If the PyInstaller "onefile" option is used, the root directory is in a "secret" location chosen by PyInstaller.
+XCIST applications.  If the PyInstaller "--onefile" option is used, the root directory is in a "secret" location chosen by PyInstaller.
 - Code was added to sample_axial_scan.py to determine whether or not the application is running within a PyInstaller package, and based on
 that, what the root directory is (so it is no longer a secret).
 - The absolute path rather than relative path to the *xcist* folder is added to *sys.path*, using the root directory determined above.
