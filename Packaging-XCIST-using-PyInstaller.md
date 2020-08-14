@@ -125,7 +125,7 @@ The CatSim libary files must be at the same level as the Python code, rather tha
 By default, PyInstaller generates a **single folder** which contains an executable along with its dependencies.  PyInstaller also has an option for generating a **single file** executable which contains compressed copies of its dependencies within that file.  There are tradeoffs between the **single folder** and **single file** approaches.
 
 Benefits of **single folder**:
-- Runs faster than **single file** because **single file** has many dependent files compressed within, and these need to be expanded before running.
+- Runs faster than **single file** because **single file** has many dependent files compressed within, and these need to be expanded before running.  As an example, running **sample_axial_scan** from the single packaged file takes about 30 seconds to start up.
 - Easier to update.  Often a code change will only require updating the executable file while the dependencies are the same.
 - Easier to debug issues.
 - The **single file** expands all the files that would be in the **single folder** package in a hidden location.  If the executable runs normally, the hidden files are cleaned up.  However, if there is a failure in the execution of the executable, the hidden files may be left behind, invisibly taking up space on the disk.
