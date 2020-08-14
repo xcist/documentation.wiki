@@ -19,6 +19,17 @@ may not be correct if the developer has multiple versions of Python installed on
 that only one version of Python is installed.  It may also be possible to have multiple Python virtual environments and to work within the scope of
 one of those environments, but we have not tried that.
 
+Troubleshooting PyInstaller builds is tricky.  There are usually not clear error messages.  When things are not configured properly the
+application typically just freezes.  The complication is that there are multiple directories involved, some in "hidden" locations, and
+paths need need to be correct.  When PyInstaller builds a "onefile" executable, that file is expanded into a directory that has a path something like:
+```
+C:\Users\user\AppData\Local\Temp\_MEIxxxxx (where the x's are digits)
+```
+When we work with a Python package that is built using pip, the files for that package have a path something like:
+```
+C:\Users\user\AppData\Local\Programs\Python\Python37\Lib\site-packages\xcist
+```
+
 # File / Folder Organization
 
 There are two alternative implementations:  *portable* and *install*.
@@ -78,7 +89,7 @@ Steps to reorganize the code to work in PyInstaller:
 - Modified setup.py to include the *.dll and *.so binary files from the xcist folder.
 - Modified CommonTools.py as was done for the Portable Version to find the correct path when running in a PyInstaller package.
 
-run_GetMu.py is build into an executable using this command:
+run_GetMu.py is built into an executable using this command:
 ```
 pyinstaller --add-data="../xcist;xcist" --distpath=run_GetMu --onefile --console run_GetMu.py
 ```
