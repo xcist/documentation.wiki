@@ -74,8 +74,14 @@ After PyInstaller has successfully run, the executable will be in the *sample_ax
 ## Install Version
 
 Steps to reorganize the code to work in PyInstaller:
-- Moved all compiled binaries from lib folder to examples folder, because the dll must be loaded without a path name.
-- Modified load_C_lib() in CommonTools.py as was done for the Portable Version.
+- Moved all compiled binaries from lib folder to xcist folder, because the binaries must be loaded into ctypes without a path name, and the loading occurs in CommonTools.py, which is in the xcist folder.
+- Modified setup.py to include the *.dll and *.so binary files from the xcist folder.
+- Modified CommonTools.py as was done for the Portable Version to find the correct path when running in a PyInstaller package.
+
+run_GetMu.py is build into an executable using this command:
+```
+pyinstaller --add-data="../xcist;xcist" --distpath=run_GetMu --onefile --console run_GetMu.py
+```
 
 ## clean.sh
 
