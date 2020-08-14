@@ -37,9 +37,11 @@ To successfully build a PyInstaller executable, the following changes have been 
 
 The PyInstaller executable is then successfully created using the command:
 ```
-pyinstaller --add-data=".;." --add-data="xcist;xcist" --onefile run_GetMu.py
+pyinstaller --add-data=".;." --add-data="xcist;xcist" --distpath=run_GetMu --onefile --console run_GetMu.py
 ```
-After PyInstaller has successfully run, the executable will be in the *dist* subfolder.
+After PyInstaller has successfully run, the executable will be in the *run_GetMu* subfolder, or whatever argument is given to --distpath.
+
+The --console argument allows the executable to be launched by double-clicking.
 
 To run the other example, *sample_axial_scan.py*, the following changes were required.  This is probably more representative of most
 XCIST applications.  If the PyInstaller "onefile" option is used, the root directory is in a "secret" location chosen by PyInstaller.
@@ -62,9 +64,9 @@ else:
 
 The PyInstaller executable is then successfully created using the command:
 ```
-pyinstaller --add-data=".;." --add-data="xcist;xcist" --hidden-import="scipy.interpolate" --onefile sample_axial_scan.py
+pyinstaller --add-data=".;." --add-data="xcist;xcist" --hidden-import="scipy.interpolate" --distpath=sample_axial_scan --onefile --console sample_axial_scan.py
 ```
-After PyInstaller has successfully run, the executable will be in the *dist* subfolder.
+After PyInstaller has successfully run, the executable will be in the *sample_axial_scan* subfolder, or whatever argument is given to --distpath.
 
 Note that only one executable at a time can be generated.  To switch between generating the executable for *run_GetMu.py* vs. *sample_axial_scan.py*, run the *clean.sh* script below.  That deletes the executable, so it should first be copied elsewhere.
 
@@ -141,6 +143,8 @@ We have successfully run GetMu and the compiled CatSim library, and packaged it 
 ## Compatibility with newest numpy
 
 Our early experiments with PyInstaller showed that PyInstaller would give errors when attempting to load the newest version of numpy, but that the prior version of numpy worked fine.  We need to revisit whether this gets fixed in new releases of PyInstaller.
+
+**Update 8/14/20:** The newest numpy is working now.  The fix was either due to an update to numpy or PyInstaller, or the error may have been caused by having multiple Python versions installed.
 
 # Unknowns
 
