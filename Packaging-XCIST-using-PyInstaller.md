@@ -29,6 +29,7 @@ When we work with a Python package that is built using pip, the files for that p
 ```
 C:\Users\user\AppData\Local\Programs\Python\Python37\Lib\site-packages\xcist
 ```
+It is simpler to work with the *portable* code base rather than the *install* base, because that involves one hidden folder instead of two.
 
 # File / Folder Organization
 
@@ -93,6 +94,8 @@ run_GetMu.py is built into an executable using this command:
 ```
 pyinstaller --add-data="../xcist;xcist" --distpath=run_GetMu --onefile --console run_GetMu.py
 ```
+**As of 8/14/20 this is not working without errors.  It was possible to get this to work if the binary files are kept at the top level, outside the installed package, although one could question the value of the installed package approach if it does not include all needed files.**
+
 
 ## clean.sh
 
