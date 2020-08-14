@@ -73,6 +73,10 @@ After PyInstaller has successfully run, the executable will be in the *sample_ax
 
 ## Install Version
 
+Steps to reorganize the code to work in PyInstaller:
+- Moved all compiled binaries from lib folder to examples folder, because the dll must be loaded without a path name.
+- Modified load_C_lib() in CommonTools.py as was done for the Portable Version.
+
 ## clean.sh
 
 For convenience in development, a file called *clean.sh* was added that contains:
