@@ -39,6 +39,8 @@ The PyInstaller executable is then successfully created using the command:
 ```
 pyinstaller --add-data=".;." --add-data="xcist;xcist" --distpath=run_GetMu --onefile --console run_GetMu.py
 ```
+For convenience the above command has been put in the shell script **package_run_GetMu.sh**.
+
 After PyInstaller has successfully run, the executable will be in the *run_GetMu* subfolder, or whatever argument is given to --distpath.
 
 The --console argument allows the executable to be launched by double-clicking.
@@ -66,6 +68,8 @@ The PyInstaller executable is then successfully created using the command:
 ```
 pyinstaller --add-data=".;." --add-data="xcist;xcist" --hidden-import="scipy.interpolate" --distpath=sample_axial_scan --onefile --console sample_axial_scan.py
 ```
+For convenience the above command has been put in the shell script **package_sample_axial_scan.sh**.
+
 After PyInstaller has successfully run, the executable will be in the *sample_axial_scan* subfolder, or whatever argument is given to --distpath.
 
 ## Install Version
