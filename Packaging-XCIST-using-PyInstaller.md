@@ -68,9 +68,6 @@ pyinstaller --add-data=".;." --add-data="xcist;xcist" --hidden-import="scipy.int
 ```
 After PyInstaller has successfully run, the executable will be in the *sample_axial_scan* subfolder, or whatever argument is given to --distpath.
 
-Note that only one executable at a time can be generated.  To switch between generating the executable for *run_GetMu.py* vs. *sample_axial_scan.py*, run the *clean.sh* script below.  That deletes the executable, so it should first be copied elsewhere.
-
-
 ## Install Version
 
 ## clean.sh
@@ -80,6 +77,8 @@ For convenience in development, a file called *clean.sh* was added that contains
 #!/usr/bin/bash
 rm -rf build
 rm -rf dist
+rm -rf run_GetMu
+rm -rf sample_axial_scan
 rm *.spec
 ```
 This file cleans up the artifacts generated from PyInstaller, including the executable itself.
