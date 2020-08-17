@@ -1,0 +1,5 @@
+Version Alpha 1.0
+
+Features:
+* Simulation model for GE LightSpeed VCT.
+* Support voxelized phantom.
