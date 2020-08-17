@@ -15,10 +15,13 @@ The X-ray-based Cancer Imaging Simulation Toolkit (XCIST) is an open-access X-ra
 
 ### How to install XCIST
 Download
+
 Supported OS
+
 
 ### How to use XCIST
 Run executable
+
 
 ### How to run a simulation
 Define your experiment using Python script
@@ -38,12 +41,15 @@ xcist my.exp
 Manage your simulation configuration
 
 
+
 ### The software license
 
 
 ### About us
 PI
+
 Developers
+
 
 
 ### Contacts
