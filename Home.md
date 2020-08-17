@@ -1,4 +1,4 @@
-## Welcome to the XCIST documentation wiki!
+## Welcome to the XCIST wiki!
 
 * [What XCIST is](https://github.com/xcist/documentation/wiki/Home/_edit#what-xcist-is)
 * [How to install XCIST](https://github.com/xcist/documentation/wiki/Home/_edit#how-to-install-xcist)
