@@ -21,7 +21,16 @@ Supported OS
 Run executable
 
 ### How to run a simulation
-Define your experiment
+Define your experiment using Python script
+'''
+cfg = source_cfg("../xcist/cfg/default.cfg")
+ct = xc.CatSim(cfg)
+ct.recon()
+'''
+Run a CT simulation
+'''
+xcist my.exp
+'''
 
 Manage your simulation configuration
 
