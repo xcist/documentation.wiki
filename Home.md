@@ -1,7 +1,6 @@
 ## Welcome to the XCIST wiki!
-
-* [What XCIST is](https://github.com/xcist/documentation/wiki/Home/_edit#what-xcist-is)
-* [How to install XCIST](https://github.com/xcist/documentation/wiki/Home/_edit#how-to-install-xcist)
+* [What XCIST is](https://github.com/xcist/documentation/wiki#what-xcist-is)
+* [How to install XCIST](https://github.com/xcist/documentation/wiki#how-to-install-xcist)
 * [How to use XCIST](https://github.com/xcist/documentation/wiki/Home/_edit#how-to-use-xcist)
 * [How to run a simulation](https://github.com/xcist/documentation/wiki/Home/_edit#how-to-run-a-simulation)
 * [The software license](https://github.com/xcist/documentation/wiki/Home/_edit#the-software-license)
