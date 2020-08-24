@@ -21,21 +21,27 @@ You can download the software via git:
 git clone https://github.com/xcist/code.git
 ```
 Or, you can download the software as a [zip file](https://github.com/xcist/code/archive/master.zip) 
-### Python Environment
+
+**You may skip the Python environment setup and XCIST installation if you only use the executable version.**
+### Python Environment Setup
 Anaconda Python Distribution,
 Individual free version download: https://www.anaconda.com/products/individual
-
 ### Installation
-
-
 Supported OS: Windows 64-bit, Linux 64-bit
-
-
+In Anaconda command window, navigating to the XCIST directory and typing:
+```
+pip install .
+```
+If you don't have administrator rights on the account, you can try:
+```
+pip install . --user
+```
 ## How to use XCIST
-Run executable
-
-
-## How to run a simulation
+Run executable or in a Python command window, type
+```
+Python your_experiment.py
+```
+## How to define a CT simulation
 Define your experiment using Python script
 
 ```
@@ -55,18 +61,21 @@ Manage your simulation configuration
 
 
 ## The software license
-
+??
 
 ## About us
-PI
+PI: Bruno De Man, GE Research
 
-Developers
-
+Developers:
+* Mingye Wu, Paul Fitzgerald, Brion Sarachan, GE Research
+* Hengyong Yu, Yongshun Xu, UMass Lowell
+* Paul Segars, Ehsan Samei, Duke University
+* Web Stayman, Johns Hopkins University
 
 
 ## Contacts
-
+Bruno De Man, deman@ge.com
 
 
 ## How to reference XCIST
-
+???
