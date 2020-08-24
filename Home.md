@@ -16,13 +16,10 @@ The X-ray-based Cancer Imaging Simulation Toolkit (XCIST) is an open-access X-ra
 
 ### How to install XCIST
 You can download the software via git:
-'''
+```
 git clone https://github.com/xcist/code.git
-'''
-or download the software as a zip file
-Via git
-
-Download the zip file
+```
+Or, you can download the software as a [zip file](https://github.com/xcist/code/archive/master.zip) 
 
 
 Supported OS
