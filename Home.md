@@ -65,4 +65,4 @@ The file my_experiment.py defines the scans you want to simulate. It has two par
 
 For more details, please see:
 * [Configuration parameter definitions](https://github.com/xcist/documentation/wiki/Configuration-parameter-definitions)
-* [Define your experiment using a Python script](https://github.com/xcist/documentation/wiki/Define-a-simulation-experiment)
+* [Define a simulation experiment](https://github.com/xcist/documentation/wiki/Define-a-simulation-experiment)
