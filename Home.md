@@ -55,8 +55,8 @@ The file my_experiment.py defines the CT scans you want to simulate. It has two 
 2. Calling the functions that run the scan simulations.
 
 For more details, please refer:
-* Configuration parameter definitions
-* Define your experiment using Python script
+* [Configuration parameter definitions](https://github.com/xcist/documentation/wiki/Configuration-parameter-definitions)
+* [Define your experiment using Python script](https://github.com/xcist/documentation/wiki/Define-a-simulation-experiment)
 
 ## The software license
 ??
