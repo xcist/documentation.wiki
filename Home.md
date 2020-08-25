@@ -18,21 +18,23 @@ CatSimPy is the simulation software under XCIST. It is the Python version of Cat
 
 XCIST represents an important first step toward the creation of a virtual platform from which to conduct imaging trials efficiently and realistically, accelerating development and clinical translation of new cancer imaging technologies. As a foundation, XCIST is designed to incorporate fundamental capabilities that apply to all X-ray based modalities and will include key models to allow researchers to immediately begin simulating X-ray/CT images. It will also enable researchers to develop their own models of CT, X-ray and mammographic systems utilizing the underlying capabilities of XCIST.
 
+
 ## How to install XCIST
 ### Download XCIST
-You can download the software via git:
+You may download the software via git:
 ```
 git clone https://github.com/xcist/code.git
 ```
-Or, you can download the software as a [zip file](https://github.com/xcist/code/archive/master.zip) 
+Or, you may download the software as a [zip file](https://github.com/xcist/code/archive/master.zip) 
+
 
 **You may skip the Python environment setup and XCIST installation if you only use the executable version.**
 ### Python Environment Setup
-Anaconda Python Distribution,
-Individual free version download: https://www.anaconda.com/products/individual
+Install Anaconda Python Distribution, you may download the individual free version [here](https://www.anaconda.com/products/individual)
+
 ### Installation
-Supported OS: Windows 64-bit, Linux 64-bit
-In Anaconda command window, navigating to the XCIST directory and typing:
+Supported OS: Windows 7/10 64-bit, Linux 64-bit
+In Anaconda command window, navigate to the XCIST directory and typing:
 ```
 pip install .
 ```
@@ -40,12 +42,14 @@ If you don't have administrator rights on the account, you can try:
 ```
 pip install . --user
 ```
+
 ## How to use XCIST
 Run executable or in a Python command window, type
 ```
 Python your_experiment.py
 ```
-## How to define a CT simulation
+
+## How to run a CT simulation
 Define your experiment using Python script
 
 ```
@@ -60,10 +64,6 @@ Run a CT simulation
 xcist my.exp
 ```
 
-Manage your simulation configuration
-
-
-
 ## The software license
 ??
 
@@ -71,10 +71,10 @@ Manage your simulation configuration
 PI: Bruno De Man, GE Research
 
 Developers:
-* Mingye Wu, Paul Fitzgerald, Brion Sarachan, GE Research
-* Hengyong Yu, Yongshun Xu, UMass Lowell
-* Paul Segars, Ehsan Samei, Duke University
-* Web Stayman, Johns Hopkins University
+* Simulation software: Mingye Wu, Paul Fitzgerald, Brion Sarachan, GE Research
+* Reconstruction software: Hengyong Yu, Yongshun Xu, UMass Lowell
+* Digital phantom: Paul Segars, Ehsan Samei, Duke University
+* Mammo model: Web Stayman, Johns Hopkins University
 
 
 ## Contacts
