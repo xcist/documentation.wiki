@@ -28,7 +28,9 @@ git clone https://github.com/xcist/code.git
 
 _You can skip the Python environment setup and XCIST installation if you only use the executable version._
 ### Python Environment Setup
-Install Anaconda Python Distribution, you may download the individual free version [here](https://www.anaconda.com/products/individual)
+Minimum needs: Python Distribution, such as Anaconda, you can download Anaconda individual free version [here](https://www.anaconda.com/products/individual)
+
+Advanced: Python development environment, installation refers [here](https://github.com/xcist/documentation/wiki/Installing-Python)
 
 ### Installation
 Supported OS: Windows 7/10 64-bit, Linux 64-bit.
