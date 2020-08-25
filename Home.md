@@ -26,16 +26,16 @@ git clone https://github.com/xcist/code.git
 ```
    
 
-_You can skip the Python environment setup and XCIST installation if you only use the executable version._
+_You can skip the Python environment setup and CatSim installation if you only use the executable version._
 ### Python Environment Setup
 Minimum needs: Python Distribution, such as Anaconda, you can download Anaconda individual free version [here](https://www.anaconda.com/products/individual)
 
 Advanced: Python development environment, installation refers [here](https://github.com/xcist/documentation/wiki/Installing-Python)
 
-### Installation
+### CatSim Installation
 Supported OS: Windows 7/10 64-bit, Linux 64-bit.
 
-In Anaconda command window, navigate to the XCIST directory and typing:
+In Anaconda command window, navigate to the CatSim directory and typing:
 ```
 pip install .
 ```
