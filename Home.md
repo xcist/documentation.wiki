@@ -31,9 +31,9 @@ git clone https://github.com/xcist/code.git
 
 ### Python environment setup _(not required if you only use the executable version)_
 
-**Minimum needs:** A Python distribution, such as Anaconda; you can download the Anaconda individual free version [here](https://www.anaconda.com/products/individual).
+**Minimum needs:** A Python distribution; guidance [here](https://github.com/xcist/documentation/wiki/Installing-Python).
 
-**Advanced:** A Python development environment; installation guidance [here](https://github.com/xcist/documentation/wiki/Installing-Python).
+**Advanced:** A Python development environment; guidance also [here](https://github.com/xcist/documentation/wiki/Installing-Python).
 
 ### CatSim installation _(not required if you only use the executable version)_
 
