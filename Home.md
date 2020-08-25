@@ -1,7 +1,7 @@
 ## Welcome to the XCIST wiki!
 * [What XCIST is, what CatSim is](https://github.com/xcist/documentation/wiki#what-xcist-is-what-catsim-is)
 * [Software release note](Release-Note)
-* [How to install XCIST](https://github.com/xcist/documentation/wiki#how-to-install-xcist)
+* [How to install CatSim](https://github.com/xcist/documentation/wiki#how-to-install-catsim)
 * [How to run a CT simulation](https://github.com/xcist/documentation/wiki#how-to-run-a-ct-simulation)
 * [The software license](https://github.com/xcist/documentation/wiki#the-software-license)
 * [About us](https://github.com/xcist/documentation/wiki#about-us)
@@ -18,8 +18,8 @@ CatSim is the simulation software under XCIST. It is the Python version of CatSi
 XCIST represents an important first step toward the creation of a virtual platform from which to conduct imaging trials efficiently and realistically, accelerating development and clinical translation of new cancer imaging technologies. As a foundation, XCIST is designed to incorporate fundamental capabilities that apply to all X-ray based modalities and will include key models to allow researchers to immediately begin simulating X-ray/CT images. It will also enable researchers to develop their own models of CT, X-ray and mammographic systems utilizing the underlying capabilities of XCIST.
 
 
-## How to install XCIST
-### Download XCIST
+## How to install CatSim
+### Download CatSim
 You can download the software via git, or you can download the software as a [zip file](https://github.com/xcist/code/archive/master.zip) 
 ```
 git clone https://github.com/xcist/code.git
