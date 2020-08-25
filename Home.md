@@ -44,7 +44,7 @@ pip install . --user
 ```
 
 ## How to run a CT simulation
-The simulation software CatSimPy was developed on Python (3.0 and up), you may run the executable or in a Python command window, type
+The simulation software CatSimPy was developed on Python (3.0 and up), you can run the executable or in a Python command window, type
 ```
 Python my_experiment.py
 ```
