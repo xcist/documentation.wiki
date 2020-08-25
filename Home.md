@@ -5,7 +5,7 @@
 * [How to run a CT simulation](https://github.com/xcist/documentation/wiki#how-to-run-a-ct-simulation)
 * [The software license](https://github.com/xcist/code/blob/master/LICENSE)
 * [About us](https://xcist.github.io/documentation/Developers.html)
-* [Publications and citing (https://xcist.github.io/documentation/Publications-about-XCIST-and-citing-XCIST.htmlt)
+* [Publications and citing](https://xcist.github.io/documentation/Publications-about-XCIST-and-citing-XCIST.htmlt)
 
 ***
 
