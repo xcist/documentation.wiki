@@ -20,12 +20,11 @@ XCIST represents an important first step toward the creation of a virtual platfo
 
 ## How to install XCIST
 ### Download XCIST
-You can download the software via git:
+You can download the software via git, or you can download the software as a [zip file](https://github.com/xcist/code/archive/master.zip) 
 ```
 git clone https://github.com/xcist/code.git
 ```
-Or, you can download the software as a [zip file](https://github.com/xcist/code/archive/master.zip) 
-
+   
 
 _You can skip the Python environment setup and XCIST installation if you only use the executable version._
 ### Python Environment Setup
