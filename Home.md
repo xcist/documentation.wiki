@@ -2,8 +2,7 @@
 * [What XCIST is, what CatSimPy is](https://github.com/xcist/documentation/wiki#what-xcist-is-what-catsimpy-is)
 * [Software release note](Release-Note)
 * [How to install XCIST](https://github.com/xcist/documentation/wiki#how-to-install-xcist)
-* [How to use XCIST](https://github.com/xcist/documentation/wiki#how-to-use-xcist)
-* [How to run a simulation](https://github.com/xcist/documentation/wiki#how-to-run-a-simulation)
+* [How to run a CT simulation](https://github.com/xcist/documentation/wiki#how-to-run-a-ct-simulation)
 * [The software license](https://github.com/xcist/documentation/wiki#the-software-license)
 * [About us](https://github.com/xcist/documentation/wiki#about-us)
 * [Contacts](https://github.com/xcist/documentation/wiki#contacts)
@@ -42,26 +41,19 @@ If you don't have administrator rights on the account, you can try:
 pip install . --user
 ```
 
-## How to use XCIST
-Run executable or in a Python command window, type
+## How to run a CT simulation
+The simulation software CatSimPy was developed on Python (3.0 and up), you may run the executable or in a Python command window, type
 ```
 Python your_experiment.py
 ```
 
-## How to run a CT simulation
-Define your experiment using Python script
+The file your_experiment.py defines the CT scans you want to simulate. It has two parts:
+1. Souring the configuration parameters that define the CT system, scan protocols, phantom, and so forth.
+2. Calling the functions that run the scan simulations.
 
-```
-cfg = source_cfg("../xcist/cfg/default.cfg")
-ct = xc.CatSim(cfg)
-ct.recon()
-```
-
-Run a CT simulation
-
-```
-xcist my.exp
-```
+For more details, please refer:
+* Configuration parameter definitions
+* Define your experiment using Python script
 
 ## The software license
 ??
