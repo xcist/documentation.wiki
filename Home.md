@@ -52,6 +52,7 @@ pip install . --user
 To run the executable, type (in a Windows command window):
 ```
 WhatDoIType
+```
 
 Or to run the installed Python version, type (in a Python command window):
 ```
