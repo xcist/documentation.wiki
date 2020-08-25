@@ -32,7 +32,8 @@ _You can skip the Python environment setup and XCIST installation if you only us
 Install Anaconda Python Distribution, you may download the individual free version [here](https://www.anaconda.com/products/individual)
 
 ### Installation
-Supported OS: Windows 7/10 64-bit, Linux 64-bit
+Supported OS: Windows 7/10 64-bit, Linux 64-bit.
+
 In Anaconda command window, navigate to the XCIST directory and typing:
 ```
 pip install .
@@ -45,10 +46,10 @@ pip install . --user
 ## How to run a CT simulation
 The simulation software CatSimPy was developed on Python (3.0 and up), you may run the executable or in a Python command window, type
 ```
-Python your_experiment.py
+Python my_experiment.py
 ```
 
-The file your_experiment.py defines the CT scans you want to simulate. It has two parts:
+The file my_experiment.py defines the CT scans you want to simulate. It has two parts:
 1. Souring the configuration parameters that define the CT system, scan protocols, phantom, and so forth.
 2. Calling the functions that run the scan simulations.
 
