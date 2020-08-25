@@ -19,20 +19,25 @@ XCIST represents an important first step toward the creation of a virtual platfo
 
 ## How to install CatSim
 ### Download CatSim
-You can download the software via git, or you can download the software as a zipped executable [zip file](https://github.com/xcist/code/archive/master.zip) 
+
+You can download the software as a zipped executable [zip file](https://github.com/xcist/code/archive/master.zip)
+
+or you can download the software as Python code and associated data files, via git:
 ```
 git clone https://github.com/xcist/code.git
 ```
    
+**_You can skip the Python environment setup and CatSim installation if you only use the executable version._**
 
-_You can skip the Python environment setup and CatSim installation if you only use the executable version._
 ### Python Environment Setup
-Minimum needs: A Python distribution, such as Anaconda; you can download the Anaconda individual free version [here](https://www.anaconda.com/products/individual)
 
-Advanced: A Python development environment; installation guidance [here](https://github.com/xcist/documentation/wiki/Installing-Python)
+Minimum needs: A Python distribution, such as Anaconda; you can download the Anaconda individual free version [here](https://www.anaconda.com/products/individual).
+
+Advanced: A Python development environment; installation guidance [here](https://github.com/xcist/documentation/wiki/Installing-Python).
 
 ### CatSim Installation
-Supported OS: Windows 7/10 64-bit, Linux 64-bit.
+
+Supported OS: Windows 7 and Windows 10 64-bit; Linux 64-bit.
 
 In an Anaconda command window, navigate to the CatSim directory and type:
 ```
@@ -44,11 +49,11 @@ pip install . --user
 ```
 
 ## How to run a simulation
-To run the executable, type (in a Windows command window)
+To run the executable, type (in a Windows command window):
 ```
 WhatDoIType
 
-Or to run the installed Python version, type (in a Python command window)
+Or to run the installed Python version, type (in a Python command window):
 ```
 Python my_experiment.py
 ```
