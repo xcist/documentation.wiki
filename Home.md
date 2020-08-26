@@ -27,9 +27,9 @@ or you can download the software as Python code and associated data files, via g
 git clone https://github.com/xcist/code.git
 ```
    
-**_You can skip the Python environment setup and CatSim installation if you only use the executable version._**
+**_You can skip the Python setup and CatSim installation if you only use the executable version._**
 
-### Python environment setup _(not required if you only use the executable version)_
+### Python setup _(not required if you only use the executable version)_
 
 **Minimum needs:** A Python distribution; guidance [here](https://github.com/xcist/documentation/wiki/Installing-Python).
 
@@ -39,7 +39,7 @@ git clone https://github.com/xcist/code.git
 
 Supported OS: Windows 7 and Windows 10 64-bit; Linux 64-bit.
 
-In an Anaconda command window, navigate to the CatSim directory and type:
+In a Python command window, navigate to the CatSim directory and type:
 ```
 pip install .
 ```
