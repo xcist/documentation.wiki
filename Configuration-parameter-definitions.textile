@@ -49,7 +49,7 @@ cfg.detector.rowCount = cfg.detector.rowsPerMod
 
 cfg.detector.material = "lumex"
 cfg.detector.depth = 2.8
-# cfg.detector.prefilter = ['al', 0.1]
+cfg.detector.prefilter = ['al', 0.1]
 
 cfg.detection.eNoise = 0
 cfg.detection.gain = 17.3691
