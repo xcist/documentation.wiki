@@ -1,6 +1,6 @@
 ### How to add a new tip or trick
 
-1. Create a new Wiki page with a meaningful name, write the content, and save it. (Be sure you're logged in, then click "New Page", above right.) Note that Wiki pages can be written in a choice of syntaxes - this page is written in [Markdown](https://help.github.com/en/articles/about-writing-and-formatting-on-github), which is very simple and easy to learn.
+1. Be sure you're logged in, then click "New Page", above right. Choose a meaningful name, write the content, and save it. Note that Wiki pages can be written in a choice of syntaxes - this page is written in [Markdown](https://help.github.com/en/articles/about-writing-and-formatting-on-github), which is very simple and easy to learn.
 
     *Note: your file name can contain spaces.*
 
