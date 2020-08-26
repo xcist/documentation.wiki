@@ -1,8 +1,11 @@
 The simulation is defined in a Python script, which is the input to the executable or a Python file.
-Step 1: Sourcing the configuration files.
+
+Step 1: Define parameters that are specified in configuration files.
 ```
-cfg = source_cfg("../xcist/cfg/default.cfg")  # 
-cfg = source_cfg("../xcist/cfg/VCT.cfg") # the CT geometry definitions
+
+cfg = source_cfg("../xcist/cfg/default.cfg") # Set all parameters to default values.
+
+cfg = source_cfg("../xcist/cfg/VCT.cfg")     # Over-ride some defaults to specify a VCT system.
 ```
 You can change parameters here:
 ```
