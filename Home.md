@@ -51,7 +51,7 @@ pip install . --user
 ## How to run a simulation
 To run the executable, type (in a Windows command window):
 ```
-WhatDoIType
+xcist.exe my_experiment.py
 ```
 
 Or to run the installed Python version, type (in a Python command window):
