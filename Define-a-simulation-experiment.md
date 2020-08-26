@@ -8,7 +8,7 @@ The script should contain the following elements.
 cfg = source_cfg("../xcist/cfg/default.cfg") # Set all parameters to default values.
 cfg = source_cfg("../xcist/cfg/VCT.cfg")     # Over-ride some defaults to specify a VCT system.
 ```
-**Step 2:** Over-ride predefined parameters directly from within the script. For example,
+**Step 2:** Per user requirements, over-ride selected predefined parameters directly from within the script. For example,
 
 ```
 cfg.protocol.mA = 200
