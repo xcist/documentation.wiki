@@ -1,24 +1,28 @@
-The simulation is defined in a Python script, which is the input to the executable or a Python file.
+The simulation is defined in a Python script, which is the primary input to CatSim, whether running the executable or running from within Python.
+Sample scripts are included in the release; users can revise to create their own.
+The script should contain the following elements.
 
-Step 1: Define parameters that are specified in configuration files.
+**Step 1:** Define parameters that are specified in configuration files. These are assigned to the "cfg" variable.
+
 ```
-
 cfg = source_cfg("../xcist/cfg/default.cfg") # Set all parameters to default values.
-
 cfg = source_cfg("../xcist/cfg/VCT.cfg")     # Over-ride some defaults to specify a VCT system.
 ```
-You can change parameters here:
+**Step 2:** Over-ride other parameters directly from within the script. For example,
+
 ```
 cfg.protocol.mA = 200
 cfg.protocol.enableQuantumNoise = 1
 ```
 
-Step 2: Define the scan approaches
-You can run a complete scan simulation, i.e. calibration and phantom scans, using the following script:
+**Step 3:** Run the desired scans, and assign the result to a variable (in these examples, named "ct").
+
+You can run a complete scan simulation, i.e. calibration and phantom scans, using the following command:
 ```
 ct = xc.CatSim(cfg)
 ```
-You can run a single scan step, such as calibration scans:
+
+Or, you can run single scan steps, such as calibration scans:
 ```
 ct = xc.CatSim()
 ct.air_scan(cfg)
