@@ -2,13 +2,13 @@ The simulation is defined in a Python script, which is the primary input to CatS
 Sample scripts are included in the release; users can revise to create their own.
 The script should contain the following elements.
 
-**Step 1:** Define parameters that are specified in configuration files. These are assigned to the "cfg" variable.
+**Step 1:** Define parameters that are specified in configuration files distributed with CatSim. These are assigned to the "cfg" variable.
 
 ```
 cfg = source_cfg("../xcist/cfg/default.cfg") # Set all parameters to default values.
 cfg = source_cfg("../xcist/cfg/VCT.cfg")     # Over-ride some defaults to specify a VCT system.
 ```
-**Step 2:** Over-ride other parameters directly from within the script. For example,
+**Step 2:** Over-ride predefined parameters directly from within the script. For example,
 
 ```
 cfg.protocol.mA = 200
