@@ -3,6 +3,7 @@
 
 **Python (versions, installation, etc.)**
 - [Installing Python](Installing-Python)
+- [Python tip](Meaningful-Name-Here)
 
 **Simulation**
 - [Simulation tip](Meaningful-Name-Here)
