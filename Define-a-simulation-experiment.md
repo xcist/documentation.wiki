@@ -8,7 +8,7 @@ The script should contain the following elements.
 cfg = source_cfg("../xcist/cfg/default.cfg") # Set all parameters to default values.
 cfg = source_cfg("../xcist/cfg/VCT.cfg")     # Over-ride some defaults to specify a VCT system.
 ```
-**Step 2:** Per user requirements, over-ride selected predefined parameters directly from within the script. For example,
+**Step 2:** _Per user requirements,_ over-ride selected predefined parameters directly from within the script. _For example,_
 
 ```
 cfg.protocol.mA = 200
@@ -17,7 +17,7 @@ cfg.protocol.enableQuantumNoise = 1
 
 **Step 3:** Run the desired scans, and assign the result to a variable (in these examples, named "ct").
 
-You can run a complete scan simulation, i.e. calibration and phantom scans, using the following command:
+You can run a complete scan simulation, i.e. calibration and phantom scans:
 ```
 ct = xc.CatSim(cfg)
 ```
