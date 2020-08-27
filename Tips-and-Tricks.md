@@ -3,6 +3,7 @@
 
 **Python (versions, installation, etc.)**
 - [Installing Python](Installing-Python)
+- [Packaging-XCIST-using-PyInstaller](Packaging-XCIST-using-PyInstaller)
 - [Python tip](Meaningful-Name-Here)
 
 **Simulation**
