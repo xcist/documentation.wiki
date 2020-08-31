@@ -15,8 +15,8 @@ protocol.startAngle = 0		                # relative to vertical y-axis (n degree
 protocol.tableSpeed = 0		                # speed of table translation along positive z-axis (in mm/sec)
 protocol.startZ = 0		                    # start z-position of table
 protocol.tiltAngle = 0		                # gantry tilt angle towards negative z-axis (in degrees)
-protocol.wobbleDistance = 0.0		        #
-protocol.focalspotOffset = [0, 0, 0];		#
+protocol.wobbleDistance = 0.0		        # focalspot wobble distance
+protocol.focalspotOffset = [0, 0, 0]		# focalspot position offset
 
 # X-ray tube technique and filtration
 protocol.mA = 200		                    # tube current (in mA)
