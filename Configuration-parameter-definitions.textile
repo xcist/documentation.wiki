@@ -1,4 +1,4 @@
-cfg.resultsBaseName = "VCT_test"
+cfg.resultsBaseName = "XCIST_simulation"	# Base name of simulation results
 protocol.scanTypes = [1, 1, 1]              # flags for airscan, offset scan, phantom scan
 
 #*  Table and gantry
