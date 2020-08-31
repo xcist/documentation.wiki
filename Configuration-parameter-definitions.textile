@@ -1,7 +1,7 @@
 cfg.resultsBaseName = "XCIST_simulation"	# Base name of simulation results
 protocol.scanTypes = [1, 1, 1]              # flags for airscan, offset scan, phantom scan
 
-#*  Table and gantry
+*  Table and gantry
 protocol.scanTrajectory = "Gantry_Helical"	# name of the function that defines the scanning trajectory and model
 protocol.viewsPerRotation = 1000		    # total numbers of view per rotation
 protocol.viewCount = 1000                   # total number of views in scan
