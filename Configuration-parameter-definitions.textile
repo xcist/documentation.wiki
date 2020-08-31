@@ -1,4 +1,4 @@
-protocol.resultsBaseName = "VCT_test"
+cfg.resultsBaseName = "VCT_test"
 protocol.scanTypes = [1, 1, 1]              # flags for airscan, offset scan, phantom scan
 
 #*  Table and gantry
