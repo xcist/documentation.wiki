@@ -1,98 +1,107 @@
-cfg.sim.reCalcDet = 0
-cfg.sim.reCalcSrc = 0
-cfg.sim.reCalcRayAngle = 0
-cfg.sim.reCalcSpec = 0
-cfg.sim.reCalcFilt = 0
-cfg.sim.reCalcFlux = 0
-cfg.sim.reCalcPht = 0
-cfg.sim.reCalcDet = 0
-cfg.sim.reCalcDet = 0
+protocol.resultsBaseName = "VCT_test"
+protocol.scanTypes = [1, 1, 1]              # flags for airscan, offset scan, phantom scan
 
-cfg.sim.resultsBaseName = "VCT_test"
-cfg.sim.dutyRatio = 1
-cfg.sim.scanType = [1, 0, 0]  # flags for airscan, offset scan, phantom scan
+# Table and gantry
+protocol.scanTrajectory = "Gantry_Helical"	# name of the function that defines the scanning trajectory and model
+protocol.viewsPerRotation = 1000		    # total numbers of view per rotation
+protocol.viewCount = 1000                   # total number of views in scan
+protocol.startViewId = 0		            # index of the first view in the scan
+protocol.stopViewId = protocol.startViewId+protocol.viewCount-1 # index of the last view in the scan
+protocol.airViewCount = 1		            # number of views averaged for air scan
+protocol.offsetViewCount = 1		        # number of views averaged for offset scan
+protocol.rotationTime = 1.0		            # gantry rotation period (in seconds)
+protocol.rotationDirection = 1		        # gantry rotation direction (1=CW, -1 CCW, seen from table foot-end)
+protocol.startAngle = 0		                # relative to vertical y-axis (n degrees)
+protocol.tableSpeed = 0		                # speed of table translation along positive z-axis (in mm/sec)
+protocol.startZ = 0		                    # start z-position of table
+protocol.tiltAngle = 0		                # gantry tilt angle towards negative z-axis (in degrees)
+protocol.wobbleDistance = 0.0		        #
+protocol.focalspotOffset = [0, 0, 0];		#
 
-cfg.callback.detector = "Detector_ThirdgenCurved"
-cfg.callback.source = "Source_Uniform"
-cfg.callback.ray_angle = "Detector_RayAngles_2D"
-cfg.callback.spectrum = "Spectrum"
-cfg.callback.filter = "Xray_Filter"
-cfg.callback.flux = "Detection_Flux"
-cfg.callback.phantom = "Phantom_Voxelized"
-cfg.callback.gantry = "Gantry_Helical"
-cfg.callback.projector = "C_Projector_Voxelized"
-cfg.callback.scatter = ""
-cfg.callback.detection = "Detection_EI"
-cfg.callback.output = "WriteRawView"
+# X-ray tube technique and filtration
+protocol.mA = 200		                    # tube current (in mA)
+protocol.spectrumCallback = "Spectrum"		# name of function that reads and models the X-ray spectrum
+protocol.spectrumFilename = "tungsten_tar7_120_filt.dat" # name of the spectrum file
+protocol.spectrumScaling = 1		        # scaling factor such that spectrum is in photons / mA / s / mm^2 at 1000 mm
+protocol.bowtie = "medium"                  # name of the bowtie file (or [])
+protocol.filterCallback = "Xray_Filter"     # name of function to compute additional filtration
+protocol.flatFilter = ['al',0.1]            # additional filtration - materials and thicknesses (in mm)
+protocol.dutyRatio = 1.0                    # tube ON time fraction (for pulsed tubes)
 
-cfg.callback.prefilter = "Detection_prefilter"
-cfg.callback.crosstalk = ""
-cfg.callback.lag = ""
-cfg.callback.crosstalk_opt = ""
-cfg.callback.DAS = "Detection_DAS"
+# Scanner geometry
+scanner.detectorCallback = "Detector_ThirdgenCurved" # name of function that defines the detector shape and model
+scanner.sid = 540.0                         # source-to-iso distance (in mm)
+scanner.sdd = 950.0                         # source-to-detector distance (in mm)
+scanner.detectorColsPerMod = 1              # number of detector columns per module
+scanner.detectorRowsPerMod = 16             # number of detector rows per module
+scanner.detectorColOffset = 0.0             # detector column offset relative to centered position (in detector columns)
+scanner.detectorRowOffset = 0.0             # detector row offset relative to centered position (in detector rows)
+scanner.detectorColSize = 1.0               # detector column pitch or size (in mm)
+scanner.detectorRowSize = 1.0               # detector row pitch or size (in mm)
+scanner.detectorColCount = 900              # total number of detector columns
+scanner.detectorRowCount = scanner.detectorRowsPerMod     # total number of detector rows
+scanner.detectorPrefilter = ['al', 0.1, 'water', 2]
 
-cfg.phantom.filename = 'BIG.json'
-cfg.phantom.positionOffset = [0, 0, 0]
+# X-ray tube
+scanner.focalspotCallback = "Source_Uniform" # name of function that defines the focal spot shape and model
+scanner.targetAngle = 7.0                   # target angle relative to scanner XY-plane (in degrees)
+scanner.focalspotWidth = 1.0
+scanner.focalspotLength = 1.0
 
-cfg.detector.sid = 541
-cfg.detector.sdd = 949
-cfg.detector.rowsPerMod = 16
-cfg.detector.colsPerMod = 16
-cfg.detector.colOffset = -1.25
-cfg.detector.rowOffset = 0
-cfg.detector.colSize = 1.0239
-cfg.detector.rowSize = 1.096349
-cfg.detector.colFillFraction = 0.8
-cfg.detector.rowFillFraction = 0.8
-cfg.detector.colCount = 880
-cfg.detector.rowCount = cfg.detector.rowsPerMod
+# Detector
+scanner.detectorMaterial = "lumex"          # detector sensor material
+scanner.detectorDepth = 3.0                 # detector sensor depth (in mm)
+scanner.detectionCallback = "Detection_EI"  # name of function that defines the detection process (conversion from X-rays to detector signal)
+scanner.detectionGain = 15.0                # factor to convert energy to electrons (electrons / keV)
+scanner.detectorColFillFraction = 0.9       # active fraction of each detector cell in the column direction
+scanner.detectorRowFillFraction = 0.9       # active fraction of each detector cell in the row direction
+scanner.eNoise = 5000.0                     # standard deviation of Gaussian electronic noise (in electrons)
 
-cfg.detector.material = "lumex"
-cfg.detector.depth = 2.8
-cfg.detector.prefilter = ['al', 0.1]
+# Phantom
+phantom.Callback = "Phantom_Voxelized"      # name of function that reads and models phantom
+phantom.projectorCallback = "C_Projector_Voxelized" # name of function that performs projection through phantom
+phantom.filename = 'BIG.json'               # phantom filename
+phantom.centerOffset = [0, 0, 0]                  # offset of phantom center relative to origin (in mm)
 
-cfg.detection.eNoise = 0
-cfg.detection.gain = 17.3691
+# Geometric and energy sampling
+physics.energyCount = 12
+physics.monochromatic = -1
+physics.colSampleCount = 2
+physics.rowSampleCount = 2
+physics.srcXSampleCount = 2
+physics.srcYSampleCount = 2
+physics.viewSampleCount = 2
 
-cfg.source.targetAngle = 7
-cfg.source.width = 1
-cfg.source.length = 0.9
-cfg.source.focalSpotOffset = [0, 0, 0];
-cfg.source.flatFilter = ['al', 0.1, 'water', 2]
+# Flags to determine what has to be recalculated each view
+physics.recalcDet = 0
+physics.recalcSrc = 0
+physics.recalcRayAngle = 0
+physics.recalcSpec = 0
+physics.recalcFilt = 0
+physics.recalcFlux = 0
+physics.recalcPht = 0
+physics.recalcDet = 0
 
-cfg.spectrum.filename = "tungsten_tar7_120_filt.dat"
-cfg.spectrum.nEbin = 12
-cfg.spectrum.scaleCorrectionFactor = 1
-cfg.spectrum.monoEnergy = -1
+# Noise on/off settings
+physics.enableQuantumNoise = 1
+physics.enableElectronicNoise = 1
 
-cfg.protocol.mA = 200
-cfg.protocol.viewsPerRotation = 984
-cfg.protocol.totalViews = cfg.protocol.viewsPerRotation
-cfg.protocol.startViewId = 0
-cfg.protocol.stopViewId = cfg.protocol.startViewId+cfg.protocol.totalViews-1
-cfg.protocol.airscanTotalViews = 1
-cfg.protocol.offsetScanTotalViews = 1
+# Internal physics models
+physics.rayAngleCallback = "Detector_RayAngles_2D"
+physics.fluxCallback = "Detection_Flux"
+physics.scatterCallback = ""
+physics.prefilterCallback = "Detection_prefilter"
+physics.crosstalkCallback = ""
+physics.lagCallback = ""
+physics.opticalCrosstalkCallback = ""
+physics.DASCallback = "Detection_DAS"
 
-cfg.protocol.rotationTime = 1
-cfg.protocol.rotationDirection = 1
-cfg.protocol.startAngle = 0		# deg
-cfg.protocol.tableSpeed = 0
-cfg.protocol.startZ = 0
-cfg.protocol.tiltAngle = 0
-cfg.protocol.wobbleDistance = 0
+# I/O preferences
+physics.outputCallback = "WriteRawView"
 
-cfg.protocol.bowtie = 'medium'
-cfg.protocol.enableQuantumNoise = 1
-
-cfg.oversample.col = 2
-cfg.oversample.row = 2
-cfg.oversample.focalX = 2
-cfg.oversample.focalY = 2
-cfg.oversample.subViewNum = 2
-
-cfg.recon.fov = 220
-cfg.recon.size = 512
-cfg.recon.plans= cfg.detector.rowCount
-cfg.recon.sliceThickness = 0.625
-cfg.recon.center = [0, 0, 0]
-
+# Reconstruction
+recon.fov = 500.0           # diameter of the reconstruction field-of-view (in mm)
+recon.imageSize = 512       # number of columns and rows to be reconstructed (square)
+recon.sliceCount = 1        # number of slices to reconstruct
+recon.sliceThickness = 1.0  # reconstruction inter-slice interval (in mm)
+recon.centerOffset = [0.0,0.0,0.0] # reconstruction offset relative to center of rotation (in mm)
