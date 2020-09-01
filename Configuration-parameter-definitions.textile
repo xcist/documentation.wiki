@@ -1,8 +1,10 @@
-#* Simulation experiments are defined by five configuration files
+Simulation experiments are defined by five configuration files
 #* Scanner_name.cfg : configuration file that defines the scanner itself, including the geometry and some inherent parameters of the particular scanner
 #* Phantom_name.cfg : configuration file that defines the phantom to be 'scanned'
 #* Protocol_name.cfg : configuration file that defines the scan protocol, including scan technique, spectrum, filtration, etc.
-#* Physics_name.cfg : defines the simulation-level parameters that determine the accuracy at which the simulation is performed
+#* Physics_name.cfg : configuration file that defines the simulation-level parameters that determine the accuracy at which the simulation is performed
+#* Recon_name.cfg : configuration file that defines the reconstruction parameters
+We recommend to stick to these configuration filename conventions and parameter grouping. This will allow for easily mix-and-matching phantoms, scanner models, etc.
 
 #* Scanner geometry
 scanner.detectorCallback = "Detector_ThirdgenCurved" # name of function that defines the detector shape and model
@@ -64,7 +66,7 @@ protocol.flatFilter = ['al',0.1]            # additional filtration - materials 
 protocol.dutyRatio = 1.0                    # tube ON time fraction (for pulsed tubes)
 
 #* Phantom
-phantom.Callback = "Phantom_Voxelized"      # name of function that reads and models phantom
+phantom.callback = "Phantom_Voxelized"      # name of function that reads and models phantom
 phantom.projectorCallback = "C_Projector_Voxelized" # name of function that performs projection through phantom
 phantom.filename = 'BIG.json'               # phantom filename
 phantom.centerOffset = [0, 0, 0]                  # offset of phantom center relative to origin (in mm)
