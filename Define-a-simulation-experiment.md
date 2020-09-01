@@ -2,29 +2,28 @@ The simulation is defined in a Python script, which is the primary input to CatS
 Sample scripts are included in the release; users can revise to create their own.
 The script should contain the following elements.
 
-**Step 1:** Define parameters that are specified in configuration files distributed with CatSim. These are assigned to the "cfg" variable.
+**Step 1:** Define simulation parameters in configuration files in the cfg folder.
+
+**Step 2:** Initialize the simulation class and assign it the right configuration names. _For example,_
 
 ```
-cfg = source_cfg("../xcist/cfg/default.cfg") # Set all parameters to default values.
-cfg = source_cfg("../xcist/cfg/VCT.cfg")     # Over-ride some defaults to specify a VCT system.
-```
-**Step 2:** _Per user requirements,_ over-ride selected predefined parameters directly from within the script. _For example,_
-
-```
-cfg.protocol.mA = 200
-cfg.protocol.enableQuantumNoise = 1
+ct = xc.CatSim("Phantom_Sample", "Scanner_Samplegeneric", "Protocol_Sampleaxial")
 ```
 
-**Step 3:** Run the desired scans, and assign the result to a variable (in these examples, named "ct").
+**Step 3:** Choose a name for the simulation experiment, which will be used to write the results
 
-You can run a complete scan simulation, i.e. calibration and phantom scans:
 ```
-ct = xc.CatSim(cfg)
+ct.resultsName = "test"
+```
+**Step 4:** _If desired,_ over-ride selected predefined parameters directly from within the script. _For example,_
+
+```
+ct.protocol.mA = 200
+ct.protocol.enableQuantumNoise = 1
 ```
 
-Or, you can run single scan steps, such as calibration scans:
+**Step 5:** Run the desired scans
+
 ```
-ct = xc.CatSim()
-ct.air_scan(cfg)
-ct.offset_scan(cfg)
+ct.run_all()
 ```
