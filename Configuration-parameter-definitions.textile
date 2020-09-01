@@ -1,10 +1,12 @@
 Simulation experiments are defined by five configuration files
-#* Scanner_name.cfg : configuration file that defines the scanner itself, including the geometry and some inherent parameters of the particular scanner
-#* Phantom_name.cfg : configuration file that defines the phantom to be 'scanned'
-#* Protocol_name.cfg : configuration file that defines the scan protocol, including scan technique, spectrum, filtration, etc.
-#* Physics_name.cfg : configuration file that defines the simulation-level parameters that determine the accuracy at which the simulation is performed
-#* Recon_name.cfg : configuration file that defines the reconstruction parameters
+* Scanner_name.cfg : configuration file that defines the scanner itself, including the geometry and some inherent parameters of the particular scanner
+* Phantom_name.cfg : configuration file that defines the phantom to be 'scanned'
+* Protocol_name.cfg : configuration file that defines the scan protocol, including scan technique, spectrum, filtration, etc.
+* Physics_name.cfg : configuration file that defines the simulation-level parameters that determine the accuracy at which the simulation is performed
+* Recon_name.cfg : configuration file that defines the reconstruction parameters
 We recommend to stick to these configuration filename conventions and parameter grouping. This will allow for easily mix-and-matching phantoms, scanner models, etc.
+
+The specific configuration parameters include :
 
 #* Scanner geometry
 scanner.detectorCallback = "Detector_ThirdgenCurved" # name of function that defines the detector shape and model
