@@ -16,6 +16,8 @@ The simulation software contained within XCIST is a new, Python version of CatSi
 
 XCIST represents an important first step toward the creation of a virtual platform from which to conduct imaging trials efficiently and realistically, accelerating development and clinical translation of new cancer imaging technologies. As a foundation, XCIST is designed to incorporate fundamental capabilities that apply to all X-ray-based modalities and includes key models to allow researchers to immediately begin simulating X-ray/CT images. It will also enable researchers to develop their own models of CT, X-ray and mammographic systems utilizing the underlying capabilities of XCIST.
 
+## Geant 4
+This toolkit includes software developed by Members of the Geant4 Collaboration ( http://cern.ch/geant4 ). Specifically it builds on the X-ray attenuation cross-sections produced by Geant 4.
 
 ## How to install CatSim
 ### Download CatSim
