@@ -10,7 +10,7 @@
 ***
 
 ## What is XCIST ? What is CatSim ?
-The X-ray-based cancer imaging simulation toolkit (XCIST) is an open-access X-ray/CT simulation environment. XCIST includes detailed and realistic digital representations of patients (“phantoms”) with and without realistic tumors, accurate simulation of the X-ray imaging process, state-of-the-art image reconstruction algorithms, and a dose estimation tool. 
+The X-ray-based cancer imaging simulation toolkit (XCIST) is a project to develop an open-access X-ray/CT simulation environment. XCIST includes detailed and realistic digital representations of patients (“phantoms”) with and without realistic tumors, accurate simulation of the X-ray imaging process, state-of-the-art image reconstruction algorithms, and a dose estimation tool. 
 
 The simulation software contained within XCIST is a new, Python version of CatSim. CatSim stands for “computer assisted tomography simulator”. CatSim is software for simulating X-ray projections, including those for computed tomography (CT). CatSim is a simple customizable set of functions that incorporates many of the physical phenomena underlying X-ray projection formation. Its flexibility allows the user to define new features and components, resulting in an improvement and enlargement of its main purposes.
 
