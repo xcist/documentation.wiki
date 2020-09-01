@@ -1,4 +1,4 @@
-## Simulation experiments are defined by five configuration files
+#* Simulation experiments are defined by five configuration files
 #* Scanner_name.cfg : configuration file that defines the scanner itself, including the geometry and some inherent parameters of the particular scanner
 #* Phantom_name.cfg : configuration file that defines the phantom to be 'scanned'
 #* Protocol_name.cfg : configuration file that defines the scan protocol, including scan technique, spectrum, filtration, etc.
