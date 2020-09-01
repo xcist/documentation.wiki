@@ -4,7 +4,8 @@
 * Capability to simulate third-generation CT scanners
 * Support for voxelized phantoms
 * Independent oversampling of focal spot, detector, and view angle
-* Support for using user-specified X-ray spectra 
+* Support for user-specified X-ray spectra
+* Support for quantum noise and detector electronic noise
 
 ### Component models:
 * Uniform X-ray source focal spot (size parameterized)
