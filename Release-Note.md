@@ -9,8 +9,8 @@
 
 ### Component models:
 * Uniform X-ray source focal spot (size parameterized)
-* 4 spectra (80 kVp, 100 kVp, 120 kVp, 140 kVp; from XSPECT)
-* 30 materials
+* 5 spectra (70 kVp, 80 kVp, 100 kVp, 120 kVp, 140 kVp; from XSPECT)
+* 45 materials
 * 1 sample voxelized phantom (CatSim logo)
 * Generic CT scanner model
 * Generic CT scan protocol
