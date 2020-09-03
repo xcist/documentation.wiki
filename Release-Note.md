@@ -1,7 +1,7 @@
 ## "Alpha" release: Version 0.1.0
 
 ### Features:
-* Both Python install package + Standalone Executable provided
+* Both Python Install Package + Standalone Executable provided
 * Capability to simulate third-generation CT scanners
 * Support for voxelized phantoms
 * Independent oversampling of focal spot, detector, and view angle
