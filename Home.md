@@ -37,7 +37,7 @@ git clone https://github.com/xcist/code.git
 
 ### Python setup _(not required if you only use the executable version)_
 
-**Minimum needs:** A Python distribution; guidance [here](https://github.com/xcist/documentation/wiki/Installing-Python).
+**Minimum needs:** A Python 3 distribution; guidance [here](https://github.com/xcist/documentation/wiki/Installing-Python).
 _Additional Python libraries will be installed with CatSim (next step)._
 
 **Advanced:** A Python development environment; guidance also [here](https://github.com/xcist/documentation/wiki/Installing-Python).
