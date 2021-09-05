@@ -1,3 +1,6 @@
+**Purpose: to permit users to add helpful notes for other users without editing the developers' documentation**
+- _Please take the time to help others with your suggestions!_
+
 **General topics**
 - [How to use "Tips and Tricks"](How-to-use-Tips-and-Tricks)
 - [Installing GitHub Desktop for Windows](Installing-GitHub-Desktop-for-Windows)
