@@ -7,5 +7,7 @@ Therefore, it's preferable to first open a command window, then run the executab
 1. Enter the filename of the executable.
 
 For example,
+
 cd C:\CatSim-master\EXE
+
 catsim.exe
