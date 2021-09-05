@@ -2,16 +2,20 @@
 - [How to use "Tips and Tricks"](How-to-use-Tips-and-Tricks)
 - [Installing GitHub Desktop for Windows](Installing-GitHub-Desktop-for-Windows)
 
+**The XCIST executable**
+- 
+- [New Executable tip](File-Name-Here)
+
 **Python (versions, installation, etc.)**
 - [Installing Python](Installing-Python)
 - [Packaging-XCIST-using-PyInstaller](Packaging-XCIST-using-PyInstaller)
-- [Python tip](Meaningful-Name-Here)
+- [New Python tip](File-Name-Here)
 
 **Simulation**
-- [Simulation tip](Meaningful-Name-Here)
+- [New Simulation tip](File-Name-Here)
 
 **Phantoms**
-- [Phantom tip](Meaningful-Name-Here)
+- [New Phantom tip](File-Name-Here)
 
 **Reconstruction**
 - [Reconstruction tip](Meaningful-Name-Here)
