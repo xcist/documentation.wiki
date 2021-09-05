@@ -28,7 +28,7 @@ XCIST represents an important first step toward the creation of a virtual platfo
 ## How to install CatSim
 ### Download CatSim
 
-You can download the software as a zip file from [here](https://github.com/xcist/CatSim/archive/master.zip), including an executable file and configuration files. _(Supported OS: Windows 7 and Windows 10 64-bit.)_
+You can download the software as a zip file from [here](https://github.com/xcist/CatSim/archive/master.zip), including an executable file and configuration files. _(Supported OS: Windows 7 and Windows 10 64-bit.)_ For information about running the executable, see [Tips and tricks: Running the executable](Running-the-executable)
 
 You can download the software as Python code and associated data files, via git: _(Supported OS: Windows 7 and Windows 10 64-bit; Linux 64-bit)._
 ```
