@@ -3,7 +3,7 @@
 - [Installing GitHub Desktop for Windows](Installing-GitHub-Desktop-for-Windows)
 
 **The XCIST executable**
-- [Running the executable](Running-the-executable)
+- [Running the Windows executable](Running-the-Windows-executable)
 - [New Executable tip](File-Name-Here)
 
 **Python (versions, installation, etc.)**
