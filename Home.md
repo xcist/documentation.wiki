@@ -30,10 +30,14 @@ XCIST represents an important first step toward the creation of a virtual platfo
 
 You can download the software as a zip file from [here](https://github.com/xcist/CatSim/archive/master.zip), including an executable file and configuration files. _(Supported OS: Windows 7 and Windows 10 64-bit.)_ For information about running the executable, see [Tips and tricks: Running the Windows executable](Running-the-Windows-executable)
 
-You can download the software as Python code and associated data files, via git: _(Supported OS: Windows 7 and Windows 10 64-bit; Linux 64-bit)._
+You can download the software as Python code and associated data files, via git. _(Supported OS: Windows 7 and Windows 10 64-bit; Linux 64-bit)._
+
+If you're familiar with git, use:
 ```
 git clone https://github.com/xcist/CatSim.git
 ```
+
+If you're unfamiliar with git, you might find the [GitHub Desktop](Installing-GitHub-Desktop-for-Windows) helpful.
 
 ### Python setup _(not required if you only use the executable version)_
 
