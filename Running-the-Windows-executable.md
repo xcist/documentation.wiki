@@ -8,6 +8,10 @@ Therefore, it's preferable to first open a command window, then run the executab
 
 For example,
 
-cd C:\CatSim-master\EXE
+>Note that your command prompt, to the left of the '>', will be different from mine, shown in this example.)
+>Also, the path to the executable, to the right of the '>', depends on where you unzipped the executable code that you downloaded.
 
-catsim.exe
+C:\Users\200003237>cd C:\CatSim-master\EXE
+
+C:\CatSim-master\EXE>catsim.exe
+
