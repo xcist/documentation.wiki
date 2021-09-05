@@ -1,5 +1,6 @@
 **General topics**
 - [How to use "Tips and Tricks"](How-to-use-Tips-and-Tricks)
+- [Installing GitHub Desktop for Windows](Installing-GitHub-Desktop-for-Windows)
 
 **Python (versions, installation, etc.)**
 - [Installing Python](Installing-Python)
