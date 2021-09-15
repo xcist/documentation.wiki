@@ -34,8 +34,9 @@ The data type is "float", which in Python defaults to 32 bits.
 		"float"
 	],
 
+> Note that there are two data types given - the density files can have different data types.
 
-The (X, Y, Z) dimensions of the phantom are 512 x 512 x 1 pixels (the Z dimension is often called "slices"):
+The (NumRows, NumColumns, NumSlices) dimensions of the phantom are 512 x 512 x 1 voxels:
 
 	"cols":[
 		512,
@@ -48,6 +49,8 @@ The (X, Y, Z) dimensions of the phantom are 512 x 512 x 1 pixels (the Z dimensio
 	"slices":[
 		1,
 		1
+
+> Note that there are two values given - the density files an have different dimensions, and different voxel sizes (below). So an argument is required for each density file.
 
 The (X, Y, Z) size of each voxel is specified in millimeters (XCIST's standard spatial unit):
 
@@ -94,10 +97,9 @@ In ImageJ,
 
 You have now viewed the phantom files for input to CatSim. If you ran the example simulation that uses these, you can now view the results.
 
-### Simulation output files
+### Simulation output files: Projections
 
 #### file format
 
-The output format is specified in each phantom's .json file. For example, see [CatSim_logo.density_1](https://github.com/xcist/CatSim/blob/master/catsim/data/phantom/CatSim_logo.density_1):
+The output format depends on parameters that are specified in several configuration files (*.cfg). There are four files that are produced by a typical scan:  *.offset, *.air, *.scan, and *.prep, where * is the resultsName specified in Protocol.cfg, example [here](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Protocol.cfg). *.offset and *.air are usually relatively simple, so we will focus on *.scan and *.prep. These files are "sinograms" - 3-dimensional files of dimensions (NumRows, NumColumns, NumViews).
 
-In that file, two materials are specified (water & bone), which means that there are two material data files required to read the **relative** density of each material, at each voxel. (The _absolute_ density is specified in the material file.) The specified density files are therefore images, which must be of the data type and size specified later.
