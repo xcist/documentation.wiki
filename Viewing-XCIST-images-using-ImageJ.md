@@ -11,7 +11,9 @@ In XCIST, there are several types of image files:
 
 #### File format
 
-The phantoms are specified in each phantom's .json file. For example, see [CatSim_logo.density_1](https://github.com/xcist/CatSim/blob/master/catsim/data/phantom/CatSim_logo.density_1):
+The phantom used for a particular simulation is specified in phantom.cfg. For example, see [phantom.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Phantom.cfg).
+
+The phantoms themselves are specified in each phantom's .json file. For example, see [CatSim_logo.density_1](https://github.com/xcist/CatSim/blob/master/catsim/data/phantom/CatSim_logo.density_1):
 
 In that file, two materials are specified (water & bone), which means that there are two material data files required to read the **relative** density of each material, at each voxel. (The _absolute_ density is specified in the material file.) The specified density files are therefore images, which must be of the data type and size specified later.
 
@@ -68,7 +70,7 @@ Note that the phantom is 43 mm thick in the Z direction. Therefore, for most 64-
 
 In ImageJ,
 
-1. Select File -> Import -> Raw, browse to one of the material files (location depends on your installation of XCIST), and click Open. For this example, we'll view CatSim_logo.density_1.
+1. Select File -> Import -> Raw, browse to one of the material files (location depends on your installation of XCIST, but they will be under CatSim\catsim\data\phantom), and click Open. For this example, we'll view CatSim_logo.density_1.
 
 1. In the dialog box, enter the data (which you learned from the .json file above) as shown [here](https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_001.PNG), and click OK.
 
@@ -84,8 +86,18 @@ In ImageJ,
 >
 >Plugins -> Shortcuts -> Add Shortcut, Dropdown F2, Dropdown "Flip Horizontally", OK.
 
-1. Select File -> Import -> Raw, browse to one of the material files (location depends on your installation of XCIST), and click Open. Now, we'll view CatSim_logo.density_2.
+1. Select File -> Import -> Raw, browse to CatSim_logo.density_2 (location depends on your installation of XCIST), and click Open.
 
 1. In the dialog box, the same data should be there - click OK.
 
 1. Press F1, then F2. You should see [this image](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_003.PNG).
+
+You have now viewed the phantom files for input to CatSim. If you ran the example simulation that uses these, you can now view the results.
+
+### Simulation output files
+
+#### file format
+
+The output format is specified in each phantom's .json file. For example, see [CatSim_logo.density_1](https://github.com/xcist/CatSim/blob/master/catsim/data/phantom/CatSim_logo.density_1):
+
+In that file, two materials are specified (water & bone), which means that there are two material data files required to read the **relative** density of each material, at each voxel. (The _absolute_ density is specified in the material file.) The specified density files are therefore images, which must be of the data type and size specified later.
