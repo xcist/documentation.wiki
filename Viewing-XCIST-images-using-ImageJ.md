@@ -11,9 +11,9 @@ In XCIST, there are several types of image files:
 
 #### File format
 
-The phantom used for a particular simulation is specified in phantom.cfg. For example, see [phantom.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Phantom.cfg).
+The phantom used for a particular simulation is specified in Phantom.cfg. For example, see [Phantom.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Phantom.cfg).
 
-The phantoms themselves are specified in each phantom's .json file. For example, see [CatSim_logo.density_1](https://github.com/xcist/CatSim/blob/master/catsim/data/phantom/CatSim_logo.density_1):
+The phantoms themselves are specified in each phantom's .json file. For example, see [CatSim_logo.json](https://github.com/xcist/CatSim/blob/master/catsim/data/phantom/CatSim_logo.json):
 
 In that file, two materials are specified (water & bone), which means that there are two material data files required to read the **relative** density of each material, at each voxel. (The _absolute_ density is specified in the material file.) The specified density files are therefore images, which must be of the data type and size specified later.
 
