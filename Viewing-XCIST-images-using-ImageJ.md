@@ -70,5 +70,10 @@ In ImageJ,
 
 1. Select File -> Import -> Raw, browse to one of the material files (location depends on your installation of XCIST), and click Open. For this example, we'll view CatSim_logo.density_1.
 
-1. In the dialog box, enter the data (which you learned from the .json file above) as shown [here](https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_1.PNG).
+1. In the dialog box, enter the data (which you learned from the .json file above) as shown [here](https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_001.PNG), and click OK.
 
+1. You should see an image that looks like [this](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_001.PNG). Note that the image is rotated and flipped - that's because CatSim's image file format (row, column) is different from ImageJ's expectation.
+
+1. Select Image -> Transform -> Rotate 90 degrees Right.
+
+1. Select Image -> Transform -> Flip Horizontally. The image should now look like [this](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_002.PNG)
