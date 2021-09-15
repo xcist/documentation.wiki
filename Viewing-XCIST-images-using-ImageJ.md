@@ -1,0 +1,74 @@
+ImageJ is a widely-used image viewer. This page is intended for users who are unfamiliar with ImageJ, and to help all users understand the specifics related to XCIST image files. ImageJ can be downloaded from [here](https://imagej.nih.gov/ij/download.html).
+
+In XCIST, there are several types of image files:
+- Input data files (e.g. some phantom-related files)
+- Projections (the result of the simulation phase using CatSim)
+- Reconstructed image files
+
+## Input data files
+
+### Phantom material density files
+
+#### File format
+
+The phantoms are specified in each phantom's .json file. For example, see [CatSim_logo.density_1](https://github.com/xcist/CatSim/blob/master/catsim/data/phantom/CatSim_logo.density_1):
+
+In that file, two materials are specified (water & bone), which means that there are two material data files required to read the **relative** density of each material, at each voxel. (The _absolute_ density is specified in the material file.) The specified density files are therefore images, which must be of the data type and size specified later.
+
+	"n_materials":2,
+	"mat_name":[
+		"water",
+		"bone"
+	],
+	"volumefractionmap_filename":[
+		"CatSim_logo.density_1",
+		"CatSim_logo.density_2"
+	],
+
+The data type is "float", which in Python defaults to 32 bits.
+
+	"volumefractionmap_datatype":[
+		"float",
+		"float"
+	],
+
+
+The (X, Y, Z) dimensions of the phantom are 512 x 512 x 1 pixels (the Z dimension is often called "slices"):
+
+	"cols":[
+		512,
+		512
+	],
+	"rows":[
+		512,
+		512
+	],
+	"slices":[
+		1,
+		1
+
+The (X, Y, Z) size of each voxel is specified in millimeters (XCIST's standard spatial unit):
+
+	"x_size":[
+		0.429688,
+		0.429688
+	],
+	"y_size":[
+		0.429688,
+		0.429688
+	],
+	"z_size":[
+		42.9688,
+		42.9688
+	],
+
+Note that the phantom is 43 mm thick in the Z direction. Therefore, for most 64-slice scanners, the phantom will produce identical images (except noise) for each slice.
+
+#### Viewing the file
+
+In ImageJ,
+
+1. Select File -> Import -> Raw, browse to one of the material files (location depends on your installation of XCIST), and click Open. For this example, we'll view CatSim_logo.density_1.
+
+1. In the dialog box, enter the data (which you learned from the .json file above) as shown [here](https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_1.PNG).
+
