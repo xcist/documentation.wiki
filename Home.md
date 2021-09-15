@@ -26,10 +26,11 @@ The flat-panel-based imaging system models are developed by Dr. Web Stayman and 
 XCIST represents an important first step toward the creation of a virtual platform from which to conduct imaging trials efficiently and realistically, accelerating development and clinical translation of new cancer imaging technologies. As a foundation, XCIST is designed to incorporate fundamental capabilities that apply to all X-ray-based modalities and includes key models to allow researchers to immediately begin simulating X-ray/CT images. It will also enable researchers to develop their own models of CT, X-ray and mammographic systems utilizing the underlying capabilities of XCIST.
 
 ## How to install CatSim
-### Download CatSim
+### Download the executable version
 
 You can download the software as a zip file from [here](https://github.com/xcist/CatSim/archive/master.zip), including an executable file and configuration files. _(Supported OS: Windows 7 and Windows 10 64-bit.)_ For information about running the executable, see [Tips and tricks: Running the Windows executable](Running-the-Windows-executable)
 
+### Download the Python code
 You can download the software as Python code and associated data files, via git. _(Supported OS: Windows 7 and Windows 10 64-bit; Linux 64-bit)._
 
 If you're familiar with git, use:
@@ -39,14 +40,14 @@ git clone https://github.com/xcist/CatSim.git
 
 If you're unfamiliar with git, you might find the [GitHub Desktop](Installing-GitHub-Desktop-for-Windows) helpful.
 
-### Python setup _(not required if you only use the executable version)_
+#### Python setup _(not required if you only use the executable version)_
 
 **Minimum needs:** A Python 3 distribution, such as Miniconda, download from [here](https://docs.conda.io/en/latest/miniconda.html).
 _Additional Python libraries will be installed with CatSim (next step)._
 
 **Advanced:** A Python development environment, such as PyCharm, download from [here](https://www.jetbrains.com/pycharm/).
 
-### CatSim installation _(not required if you only use the executable version)_
+#### CatSim installation _(not required if you only use the executable version)_
 
 In a Python command window, navigate to the CatSim directory and type:
 ```
