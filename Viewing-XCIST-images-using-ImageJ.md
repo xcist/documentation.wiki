@@ -79,9 +79,9 @@ In ImageJ,
 1. Select Image -> Transform -> Flip Horizontally. The image should now look like [this](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_002.PNG).
 
 >Note: So that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:
-
+>
 >Plugins -> Shortcuts -> Add Shortcut, Dropdown F1, Dropdown "Rotate 90 Degrees Right", OK.
-
+>
 >Plugins -> Shortcuts -> Add Shortcut, Dropdown F2, Dropdown "Flip Horizontally", OK.
 
 1. Select File -> Import -> Raw, browse to one of the material files (location depends on your installation of XCIST), and click Open. Now, we'll view CatSim_logo.density_2.
