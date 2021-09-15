@@ -63,8 +63,7 @@ You will need a top-level Python script that specifies your simulation experimen
 * [Define a simulation experiment](https://github.com/xcist/documentation/wiki/Define-a-simulation-experiment)
 * [Configuration parameter definitions](https://github.com/xcist/documentation/wiki/Configuration-parameter-definitions)
 
-To run the experiment using the CatSim executable (on Windows only), double-click _EXE/catsim.exe_ or run it in a command window.
-The executable runs the _EXE/cfg/sim.py_ script and pre-loads _EXE/cfg/*.cfg_ files. You can define your experiment by modifying them.
+To run the experiment using the CatSim executable (on Windows only), see [Tips and tricks: Running the Windows executable](Running-the-Windows-executable).
 
 To run the experiment using the installed Python version of CatSim, type (in a Python command window):
 ```
