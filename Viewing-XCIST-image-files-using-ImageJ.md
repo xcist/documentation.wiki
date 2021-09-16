@@ -23,9 +23,9 @@ There are several different phantom types, including voxelized, analytic, polygo
 
 #### File format
 
-Voxelized phantoms are comprised of one or more images for each material found in the phantom, where the voxel dimensions are variable for each image. Therefore, each image needs to be considered separately when viewing. At the highest level, the phantoms themselves are specified in each phantom's .json file. For example, see [CatSim_logo.json](https://github.com/xcist/CatSim/blob/master/catsim/data/phantom/CatSim_logo.json):
+Voxelized phantoms are comprised of one or more images for each material found in the phantom, where the voxel dimensions are variable for each image. Therefore, each image needs to be considered separately when viewing. At the highest level, the phantoms themselves are specified in each phantom's .json file. For example, see [CatSim_logo.json](https://github.com/xcist/CatSim/blob/master/catsim/data/phantom/CatSim_logo.json).
 
-In that file, two materials are specified (water & bone), which means that there are two density files required to determine the **relative** density of each material, at each voxel. (The _absolute_ density is specified in the material file.) The specified density files are therefore images, which must be of the data type and size specified later.
+In that file, two materials are specified (water & bone), which means that there are two "density" files required to determine the _**relative**_ density of each material, at each voxel. (The _**absolute**_ density is specified in the material file.) The specified "density" files are therefore images, which must be of the data type and size specified later.
 
 	"n_materials":2,
 	"mat_name":[
@@ -44,7 +44,7 @@ The data type is "float", which in Python defaults to 32 bits.
 		"float"
 	],
 
-> Note that there are two data types given - the density files can have different data types.
+> Note that there are two data types given - the "density" files can have different data types.
 
 The (NumRows, NumColumns, NumSlices) dimensions of the phantom are 512 x 512 x 1 voxels:
 
@@ -60,7 +60,7 @@ The (NumRows, NumColumns, NumSlices) dimensions of the phantom are 512 x 512 x 1
 		1,
 		1
 
-> Note that there are two values given for each parameter - the density files can have different dimensions, and different voxel sizes (below). So an argument is required for each density file.
+> Note that there are two values given for each parameter - the "density" files can have different dimensions, and different voxel sizes (below). So an argument is required for each "density" file.
 
 The (X, Y, Z) size of each voxel is specified in millimeters (XCIST's standard spatial unit):
 
@@ -83,18 +83,23 @@ The (X, Y, Z) size of each voxel is specified in millimeters (XCIST's standard s
 
 In ImageJ,
 
-1. Select File -> Import -> Raw, browse to one of the density files (location depends on your installation of XCIST, but they will be under CatSim\catsim\data\phantom), and click Open. For this example, we'll view CatSim_logo.density_1.
+1. Select File -> Import -> Raw, browse to one of the "density" files (location depends on your installation of XCIST, but they will be under CatSim\catsim\data\phantom), and click Open. For this example, we'll view **CatSim_logo.density_1**.
 
 1. In the dialog box, enter the data (which you learned from the .json file above) as shown, and click OK.
-!(https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_001.PNG)
+
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_001.PNG)
 
 1. You should see an image that looks like this:
-!(https://github.com/xcist/documentation/blob/master/images/ImageJ_image_001.PNG)
+
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_001.PNG)
+
 >Note that the image is rotated and flipped - that's because CatSim's image file format (row, column) is different from ImageJ's expectation.
 
 1. Select Image -> Transform -> Rotate 90 degrees Right.
 
-1. Select Image -> Transform -> Flip Horizontally. The image should now look like this: !(https://github.com/xcist/documentation/blob/master/images/ImageJ_image_002.PNG)
+1. Select Image -> Transform -> Flip Horizontally. The image should now look like this:
+
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_002.PNG)
 
 >Note: So that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:
 >
@@ -106,7 +111,9 @@ In ImageJ,
 
 1. In the dialog box, the same data should be there - click OK.
 
-1. Press F1, then F2. You should see this image: (https://github.com/xcist/documentation/blob/master/images/ImageJ_image_003.PNG)
+1. Press F1, then F2. You should see this image:
+
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_003.PNG)
 
 You have now viewed the phantom files for input to CatSim. If you ran the example simulation that uses these, you can now view the results.
 
