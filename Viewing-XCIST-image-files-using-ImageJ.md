@@ -87,11 +87,11 @@ In ImageJ,
 
 2. In the dialog box, enter the data (which you learned from the .json file above) as shown, and click OK.
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_001.PNG)
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_01.PNG)
 
 3. You should see an image that looks like this:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_001.PNG)
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_02.PNG)
 
 >Note that the image is rotated and flipped - that's because CatSim's image file format (row, column) is different from ImageJ's expectation.
 
@@ -99,7 +99,7 @@ In ImageJ,
 
 5. Select Image -> Transform -> Flip Horizontally. The image should now look like this:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_002.PNG)
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_03.PNG)
 
 #### Rotate-flip shortcuts
 >
@@ -115,7 +115,7 @@ In ImageJ,
 
 8. Press F1, then F2. You should see this image:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_003.PNG)
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_04.PNG)
 
 You have now viewed the phantom files for input to CatSim. If you ran the example simulation that uses these, you can now view the results.
 
@@ -127,6 +127,8 @@ You have now viewed the phantom files for input to CatSim. If you ran the exampl
 
 The output format depends on parameters that are specified in several configuration files (*.cfg). Four output files are produced by a typical scan:  *.offset, *.air, *.scan, and *.prep, where * is the resultsName specified in Protocol.cfg, example [here](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Protocol.cfg).
 
+> These files are always in "float" (32-bu
+
 *.offset and *.air are usually relatively simple, so we will focus on *.scan and *.prep. These files are "sinograms" - three-dimensional files of dimensions (NumRows, NumColumns, NumViews). *.scan files can have a very wide dynamic range, so they're generally difficult to visualize. *.prep files are usually "post-log", i.e., contain the log of the data from *.scan files. Therefore, they're easier to visualize.
 
 Assuming that you've run the example simulation, you should find the output files in CatSim-master\catsim\data\phantom (below wherever you installed the code).
@@ -135,8 +137,6 @@ In [Scanner.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Scanner.cfg
 
     scanner.detectorColsPerMod = 1                            # number of detector columns per module
     scanner.detectorRowsPerMod = 16                           # number of detector rows per module
-    scanner.detectorColSize = 1.0                             # detector column pitch or size (in mm)
-    scanner.detectorRowSize = 1.0                             # detector row pitch or size (in mm)
     scanner.detectorColCount = 900                            # total number of detector columns
     scanner.detectorRowCount = scanner.detectorRowsPerMod     # total number of detector rows
 
@@ -155,12 +155,100 @@ In ImageJ,
 
 2. In the dialog box, enter the data (which you learned from the *.cfg files above) as shown, and click OK.
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_002.PNG)
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_01.PNG)
+
+3. You should see this image:
+
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_02.PNG)
+
+4. Assuming that you installed the [ImageJ rotate-flip shortcuts](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ/#Rotate-flip-shortcuts), press F1, then F2. You should see this image:
+
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_03.PNG)
+
+> You are now looking at a projection of the phantom from one angle. The vertical lines are because the phantom is constant in the Z direction; the variation in the X direction is due to the various path lengths through the features in the phantom.
+
+5. You can quickly zoom in in the image by pressing control-+. Do this five times and you should see:
+
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_04.PNG)
+
+6. ImageJ automatically chooses a window/level. You can change it by selecting Image -> Adjust -> Window/Level. You should see this:
+
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_05.PNG)
+
+7. click "Set", enter these, and press "OK":
+
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_06.PNG)
+
+8. You should see:
+
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_07.PNG)
+
+and the image should look like this:
+
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_08.PNG)
+
+> With this relatively narrow window, you can see that there is some variability along each column in the image; this is due to the noise introduced by the X-ray and detector physics.
+>
+>You can move the "Level" slider in the "W&L" dialog box to vary the brightness - this will allow viewing the noise along each column.
+
+9. Until now, you have been looking at one projection from the angle midway through the scan. To review other projections, move the slider at the bottom of the image window.
+
+10. You can save a video of the projections: File -> Save as -> AVI. Here is the [video](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_09.avi) I saved.
+
+As you see, it saved the entire un-zoomed images - not very interesting.
+
+11. So, you can crop the entire stack of projections. First, drag a rectangle over the zoomed image:
+
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_08.PNG)
+
+Then select Image -> Crop, and make [another video](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_11.avi) I saved. Voila!
+
+## Output files
+
+### Reconstructed images
+
+#### File format
+
+In XCIST, reconstructed images are stored individually; therefore, only the XY matrix size is required to view the images. However, it is often helpful to review an entire image "stack" and scroll through the slices. Therefore, to read in a reconstructed dataset, we want to know the XY matrix size and the number of slices.
+
+In the XY direction, the standard matrix size for reconstructed diagnostic clinical CT images is 512 x 512 pixels. However, for other types of CT systems (e.g., micro-CT, breast CT, and non-destructive testing), other matrix sizes are commonly used. In the Z direction, the number of slices varies widely, depending on number of detector rows (typically 16 to 256 in modern clinical CT systems) and scan type (e.g., single-rotation axial, step-and-shoot axial, "cine" axial, and helical). Therefore, these parameters must be specified at reconstruction time and known when reading a reconstructed dataset.
+
+Once we read in images, most visualization tools (including ImageJ) permit scaling to the actual voxel size. For a reconstructed image, the voxel size in the XY (in-plane) direction is determined by the reconstructed field of view (FOV) divided by the matrix size. In the Z direction, the voxel size (slice thickness) is specified directly. These parameters are specified in [Recon.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Recon.cfg):
+
+    recon.fov = 500.0                # diameter of the reconstruction field-of-view (in mm)
+    recon.imageSize = 512            # number of columns and rows to be reconstructed (square)
+    recon.sliceCount = 1             # number of slices to reconstruct
+    recon.sliceThickness = 1.0       # reconstruction inter-slice interval (in mm)
+
+> Background information: The detector's pixel dimensions are specified at the detector. At isocenter (the center of rotation of the scanner), the resulting "native" voxel size is determined by the scanner's geometric magnification, which is the source-to-detector distance (SDD) divided by the source-to-isocenter distance (SID). All the relevant parameters are specified in [Scanner.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Scanner.cfg):
+
+    scanner.sid = 540.0              # source-to-iso distance (in mm)
+    scanner.sdd = 950.0              # source-to-detector distance (in mm)
+    scanner.detectorColSize = 1.0    # detector column pitch or size (in mm)
+    scanner.detectorRowSize = 1.0    # detector row pitch or size (in mm)
+
+>The "native" voxel dimensions at isocenter are the pixel dimensions at the detector divided by the geometric magnification. For this example, M = SDD/SID = 950 mm/540 mm = 1.76, and the "native" voxel dimensions at isocenter are 1.0 mm/1.76 = 0.57 mm.
+>
+>A reconstruction can be done using the native voxel size, but it doesn't necessarily need to be that, and, as we see, a slightly larger voxel size was chosen for this recon, to maintain the standard 512x512 matrix size, and the native 500-mm FOV (the native FOV is determined by the detector geometry and the SDD, and is 500 mm for this example scanner).
+
+Assuming that you've run the example simulation, you should find the output files in CatSim-master\catsim\data\phantom (below wherever you installed the code).
+
+
+#### Viewing the file
+
+In ImageJ,
+
+1. Select File -> Import -> Raw, browse to the output files (location depends on your installation of XCIST, but they will be under CatSim-master\EXE\results), and click Open. For this example, we'll view **simulation_test.prep**.
+
+2. In the dialog box, enter the data (which you learned from the *.cfg files above) as shown, and click OK.
+
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_01.PNG)
 
 3. You should see an image that looks like this:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_004.PNG)
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_02.PNG)
 
-8. Assuming that you installed the [shortcuts](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ/#Rotate-flip-shortcuts), press F1, then F2. You should see this image:
+8. Assuming that you installed the [ImageJ rotate-flip shortcuts](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ/#Rotate-flip-shortcuts), press F1, then F2. You should see this image:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_005.PNG)
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_03.PNG)
+
