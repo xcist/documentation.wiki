@@ -86,7 +86,7 @@ In ImageJ,
 1. Select File -> Import -> Raw, browse to one of the density files (location depends on your installation of XCIST, but they will be under CatSim\catsim\data\phantom), and click Open. For this example, we'll view CatSim_logo.density_1.
 
 1. In the dialog box, enter the data (which you learned from the .json file above) as shown, and click OK.
-!https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_001.PNG)
+!(https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_001.PNG)
 
 1. You should see an image that looks like this:
 !(https://github.com/xcist/documentation/blob/master/images/ImageJ_image_001.PNG)
@@ -94,8 +94,7 @@ In ImageJ,
 
 1. Select Image -> Transform -> Rotate 90 degrees Right.
 
-1. Select Image -> Transform -> Flip Horizontally. The image should now look like this:
-!(https://github.com/xcist/documentation/blob/master/images/ImageJ_image_002.PNG)
+1. Select Image -> Transform -> Flip Horizontally. The image should now look like this: !(https://github.com/xcist/documentation/blob/master/images/ImageJ_image_002.PNG)
 
 >Note: So that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:
 >
