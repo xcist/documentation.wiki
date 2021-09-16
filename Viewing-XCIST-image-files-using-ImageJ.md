@@ -77,7 +77,7 @@ The (X, Y, Z) size of each voxel is specified in millimeters (XCIST's standard s
 		42.9688
 	],
 
-Note that the phantom is 43 mm thick in the Z direction. Therefore, for one axial rotation on 64-slice scanners (~40-mm Z coverage per rotation), the phantom will produce identical images (except noise) for each slice.
+>Note that the phantom is 43 mm thick in the Z direction. Therefore, for one axial rotation on 64-slice scanners (~40-mm Z coverage per rotation), the phantom will produce identical images (except noise) for each slice.
 
 #### Viewing the file
 
@@ -85,13 +85,17 @@ In ImageJ,
 
 1. Select File -> Import -> Raw, browse to one of the density files (location depends on your installation of XCIST, but they will be under CatSim\catsim\data\phantom), and click Open. For this example, we'll view CatSim_logo.density_1.
 
-1. In the dialog box, enter the data (which you learned from the .json file above) as shown ![here](https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_001.PNG), and click OK.
+1. In the dialog box, enter the data (which you learned from the .json file above) as shown, and click OK.
+!https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_001.PNG)
 
-1. You should see an image that looks like [this](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_001.PNG). Note that the image is rotated and flipped - that's because CatSim's image file format (row, column) is different from ImageJ's expectation.
+1. You should see an image that looks like this:
+!(https://github.com/xcist/documentation/blob/master/images/ImageJ_image_001.PNG)
+>Note that the image is rotated and flipped - that's because CatSim's image file format (row, column) is different from ImageJ's expectation.
 
 1. Select Image -> Transform -> Rotate 90 degrees Right.
 
-1. Select Image -> Transform -> Flip Horizontally. The image should now look like [this](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_002.PNG).
+1. Select Image -> Transform -> Flip Horizontally. The image should now look like this:
+!(https://github.com/xcist/documentation/blob/master/images/ImageJ_image_002.PNG)
 
 >Note: So that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:
 >
@@ -103,7 +107,7 @@ In ImageJ,
 
 1. In the dialog box, the same data should be there - click OK.
 
-1. Press F1, then F2. You should see [this image](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_003.PNG).
+1. Press F1, then F2. You should see this image: (https://github.com/xcist/documentation/blob/master/images/ImageJ_image_003.PNG)
 
 You have now viewed the phantom files for input to CatSim. If you ran the example simulation that uses these, you can now view the results.
 
