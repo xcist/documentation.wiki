@@ -101,7 +101,7 @@ In ImageJ,
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_002.PNG)
 
-####Rotate-flip shortcuts
+#### Rotate-flip shortcuts
 >
 >**So that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:**
 >
