@@ -161,6 +161,6 @@ In ImageJ,
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_004.PNG)
 
-8. Assuming that you installed the shortcuts [above[Rotate/flip shortcuts]], press F1, then F2. You should see this image:
+8. Assuming that you installed the [shortcuts](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ/#Rotate/flip-shortcuts), press F1, then F2. You should see this image:
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_005.PNG)
