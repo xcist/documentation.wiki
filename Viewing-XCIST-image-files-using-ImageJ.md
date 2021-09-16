@@ -127,7 +127,7 @@ You have now viewed the phantom files for input to CatSim. If you ran the exampl
 
 The output format depends on parameters that are specified in several configuration files (*.cfg). Four output files are produced by a typical scan:  *.offset, *.air, *.scan, and *.prep, where * is the resultsName specified in Protocol.cfg, example [here](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Protocol.cfg).
 
-> These files are always in "float" (32-bu
+> These files are always in "float" (32-bit) datatype.
 
 *.offset and *.air are usually relatively simple, so we will focus on *.scan and *.prep. These files are "sinograms" - three-dimensional files of dimensions (NumRows, NumColumns, NumViews). *.scan files can have a very wide dynamic range, so they're generally difficult to visualize. *.prep files are usually "post-log", i.e., contain the log of the data from *.scan files. Therefore, they're easier to visualize.
 
@@ -208,6 +208,8 @@ Then select Image -> Crop, and make [another video](https://github.com/xcist/doc
 ### Reconstructed images
 
 #### File format
+
+> These files are always in "float" (32-bit) datatype.
 
 In XCIST, reconstructed images are stored individually; therefore, only the XY matrix size is required to view the images. However, it is often helpful to review an entire image "stack" and scroll through the slices. Therefore, to read in a reconstructed dataset, we want to know the XY matrix size and the number of slices.
 
