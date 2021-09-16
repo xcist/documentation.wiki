@@ -51,5 +51,9 @@ Example:
     
     C:\CatSim-master\EXE>
 
+---
 
+> **Once complete, you may ask: What happened? What were the inputs and outputs? How do I know it really worked?**
+>
+> You can find answers to those questions and more here: [Viewing XCIST image files using ImageJ](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ).
 
