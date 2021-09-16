@@ -1,11 +1,11 @@
 ImageJ is a widely-used image viewer. This page is intended for users who are unfamiliar with ImageJ, and to help all users understand the specifics related to XCIST image files. ImageJ can be downloaded from [here](https://imagej.nih.gov/ij/download.html).
 
 In XCIST, there are several types of image files:
-* [Input data files (e.g. some phantom-related files)](https://github.com/xcist/documentation/wiki/Viewing-XCIST-images-using-ImageJ/#Input-data-files)
-* [Projections (the result of the simulation phase using CatSim)](https://github.com/xcist/documentation/wiki/Viewing-XCIST-images-using-ImageJ/#Simulation-output-files-\(Projections\))
-* Reconstructed image files
+* [Input data files (e.g. some phantom-related files)](https://github.com/xcist/documentation/wiki/Viewing-XCIST-images-using-ImageJ/#Input-image-files)
+* [Projections (the result of the simulation phase using CatSim)](https://github.com/xcist/documentation/wiki/Viewing-XCIST-images-using-ImageJ/#Projections)
+* [Reconstructed image files (the result of the reconstruction phase)](https://github.com/xcist/documentation/wiki/Viewing-XCIST-images-using-ImageJ/#Reconstructed-images)
 
-## Input data files
+## Input image files
 
 ### Phantom material density files
 
@@ -97,7 +97,9 @@ In ImageJ,
 
 You have now viewed the phantom files for input to CatSim. If you ran the example simulation that uses these, you can now view the results.
 
-### Simulation output files (Projections)
+## Output files
+
+### Projections
 
 #### File format
 
@@ -121,7 +123,13 @@ In [Protocol.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Protocol.c
     protocol.viewsPerRotation = 100		              # total numbers of view per rotation
     protocol.viewCount = 100                                  # total number of views in scan
 
+#### Viewing the file
 
+### Reconstructed images
+
+#### File format
+
+#### Viewing the file
 
 
 
