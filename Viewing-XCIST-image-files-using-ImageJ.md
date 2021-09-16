@@ -85,33 +85,35 @@ In ImageJ,
 
 1. Select File -> Import -> Raw, browse to one of the "density" files (location depends on your installation of XCIST, but they will be under CatSim\catsim\data\phantom), and click Open. For this example, we'll view **CatSim_logo.density_1**.
 
-1. In the dialog box, enter the data (which you learned from the .json file above) as shown, and click OK.
+2. In the dialog box, enter the data (which you learned from the .json file above) as shown, and click OK.
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_001.PNG)
 
-1. You should see an image that looks like this:
+3. You should see an image that looks like this:
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_001.PNG)
 
 >Note that the image is rotated and flipped - that's because CatSim's image file format (row, column) is different from ImageJ's expectation.
 
-1. Select Image -> Transform -> Rotate 90 degrees Right.
+4. Select Image -> Transform -> Rotate 90 degrees Right.
 
-1. Select Image -> Transform -> Flip Horizontally. The image should now look like this:
+5. Select Image -> Transform -> Flip Horizontally. The image should now look like this:
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_002.PNG)
 
->Note: So that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:
+>**Rotate/flip shortcuts**
+>
+>**So that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:**
 >
 >Plugins -> Shortcuts -> Add Shortcut, Dropdown F1, Dropdown "Rotate 90 Degrees Right", OK.
 >
 >Plugins -> Shortcuts -> Add Shortcut, Dropdown F2, Dropdown "Flip Horizontally", OK.
 
-1. Select File -> Import -> Raw, browse to CatSim_logo.density_2 (location depends on your installation of XCIST), and click Open.
+6. Select File -> Import -> Raw, browse to CatSim_logo.density_2 (location depends on your installation of XCIST), and click Open.
 
-1. In the dialog box, the same data should be there - click OK.
+7. In the dialog box, the same data should be there - click OK.
 
-1. Press F1, then F2. You should see this image:
+8. Press F1, then F2. You should see this image:
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_003.PNG)
 
@@ -149,39 +151,16 @@ So for this example, the file dimensions (NumRows, NumColumns, NumViews) = (16, 
 
 In ImageJ,
 
-1. Select File -> Import -> Raw, browse to the *.prep file (location depends on your installation of XCIST, but it will be under CatSim\catsim\data\phantom), and click Open. For this example, we'll view simulation_test.prep.
+1. Select File -> Import -> Raw, browse to the output files (location depends on your installation of XCIST, but they will be under CatSim-master\EXE\results), and click Open. For this example, we'll view **simulation_test.prep**.
 
-1. In the dialog box, enter the data (which you learned from the .json file above) as shown [here](https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_001.PNG), and click OK.
+2. In the dialog box, enter the data (which you learned from the *.cfg files above) as shown, and click OK.
 
-1. You should see an image that looks like [this](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_001.PNG). Note that the image is rotated and flipped - that's because CatSim's image file format (row, column) is different from ImageJ's expectation.
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_002.PNG)
 
-1. Select Image -> Transform -> Rotate 90 degrees Right.
+3. You should see an image that looks like this:
 
-1. Select Image -> Transform -> Flip Horizontally. The image should now look like [this](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_002.PNG).
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_004.PNG)
 
->Note: So that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:
->
->Plugins -> Shortcuts -> Add Shortcut, Dropdown F1, Dropdown "Rotate 90 Degrees Right", OK.
->
->Plugins -> Shortcuts -> Add Shortcut, Dropdown F2, Dropdown "Flip Horizontally", OK.
+8. Assuming that you installed the shortcuts [above[Rotate/flip shortcuts]], press F1, then F2. You should see this image:
 
-1. Select File -> Import -> Raw, browse to CatSim_logo.density_2 (location depends on your installation of XCIST), and click Open.
-
-1. In the dialog box, the same data should be there - click OK.
-
-1. Press F1, then F2. You should see [this image](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_003.PNG).
-
-You have now viewed the phantom files for input to CatSim. If you ran the example simulation that uses these, you can now view the results.
-
-
-
-### Reconstructed images
-
-#### File format
-
-#### Viewing the file
-
-
-
-
-
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_005.PNG)
