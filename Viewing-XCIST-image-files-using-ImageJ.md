@@ -193,7 +193,7 @@ and the image should look like this:
 
 9. Until now, you have been looking at one projection from the angle midway through the scan. To review other projections, move the slider at the bottom of the image window.
 
-10. You can save a video of the projections: File -> Save as -> AVI. Here is the [video](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_09.avi) I saved.
+10. You can save a video of the projections: File -> Save as -> AVI. Here is the [video](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_09.AVI) I saved.
 
 As you can see, it saved the entire un-zoomed images - not very interesting.
 
