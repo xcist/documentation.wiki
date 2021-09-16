@@ -197,7 +197,7 @@ and the image should look like this:
 
 As you can see, it saved the entire un-zoomed images - not very interesting.
 
-11. So, you can crop the entire stack of projections. First, drag a rectangle over the zoomed image:
+11. So, you can crop the entire stack of projections. First, drag a rectangle over the zoomed image (note the yellow boundary in this image:
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_10.PNG)
 
