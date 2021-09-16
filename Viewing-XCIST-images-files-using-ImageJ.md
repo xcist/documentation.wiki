@@ -1,4 +1,8 @@
+# ImageJ
+
 ImageJ is a widely-used image viewer. This page is intended for users who are unfamiliar with ImageJ, and to help all users understand the specifics related to XCIST image files. ImageJ can be downloaded from [here](https://imagej.nih.gov/ij/download.html).
+
+# XCIST's image files
 
 In XCIST, there are several types of image files:
 * [Input data files (e.g. some phantom-related files)](https://github.com/xcist/documentation/wiki/Viewing-XCIST-images-using-ImageJ/#Input-image-files)
@@ -7,15 +11,21 @@ In XCIST, there are several types of image files:
 
 ## Input image files
 
-### Phantom material density files
-
-#### File format
+### Phantom files
 
 The phantom used for a particular simulation is specified in Phantom.cfg. For example, see [Phantom.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Phantom.cfg).
 
-The phantoms themselves are specified in each phantom's .json file. For example, see [CatSim_logo.json](https://github.com/xcist/CatSim/blob/master/catsim/data/phantom/CatSim_logo.json):
+There are several different phantom types, including voxelized, analytic, polygonal, and NURBS. The latter three are specified in text files, and are not applicable to this discussion.
 
-In that file, two materials are specified (water & bone), which means that there are two material data files required to read the **relative** density of each material, at each voxel. (The _absolute_ density is specified in the material file.) The specified density files are therefore images, which must be of the data type and size specified later.
+### Voxelized phantom "material volume fraction" files (also called "density" files)
+
+>Please forgive the potentially-confusing terminology here. Ultimately, we need the "relative density" that's present for each material in each phantom voxel. By this we mean the **absolute density** of each material (specified in the material files) multiplied by the **volume fraction** of each material (specified in the "density" files described below). We recognize that these "density" files don't represent densities, but rather material volume fractions. However, in the file names and the discussion below, we use "density" to be succinct. In the code, we use the variable name "volumefractionmap", to avoid confusion.
+
+#### File format
+
+Voxelized phantoms are comprised of one or more images for each material found in the phantom, where the voxel dimensions are variable for each image. Therefore, each image needs to be considered separately when viewing. At the highest level, the phantoms themselves are specified in each phantom's .json file. For example, see [CatSim_logo.json](https://github.com/xcist/CatSim/blob/master/catsim/data/phantom/CatSim_logo.json):
+
+In that file, two materials are specified (water & bone), which means that there are two density files required to determine the **relative** density of each material, at each voxel. (The _absolute_ density is specified in the material file.) The specified density files are therefore images, which must be of the data type and size specified later.
 
 	"n_materials":2,
 	"mat_name":[
@@ -73,9 +83,9 @@ Note that the phantom is 43 mm thick in the Z direction. Therefore, for one axia
 
 In ImageJ,
 
-1. Select File -> Import -> Raw, browse to one of the material files (location depends on your installation of XCIST, but they will be under CatSim\catsim\data\phantom), and click Open. For this example, we'll view CatSim_logo.density_1.
+1. Select File -> Import -> Raw, browse to one of the density files (location depends on your installation of XCIST, but they will be under CatSim\catsim\data\phantom), and click Open. For this example, we'll view CatSim_logo.density_1.
 
-1. In the dialog box, enter the data (which you learned from the .json file above) as shown [here](https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_001.PNG), and click OK.
+1. In the dialog box, enter the data (which you learned from the .json file above) as shown ![here](https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_001.PNG), and click OK.
 
 1. You should see an image that looks like [this](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_001.PNG). Note that the image is rotated and flipped - that's because CatSim's image file format (row, column) is different from ImageJ's expectation.
 
@@ -105,7 +115,7 @@ You have now viewed the phantom files for input to CatSim. If you ran the exampl
 
 The output format depends on parameters that are specified in several configuration files (*.cfg). Four output files are produced by a typical scan:  *.offset, *.air, *.scan, and *.prep, where * is the resultsName specified in Protocol.cfg, example [here](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Protocol.cfg).
 
-*.offset and *.air are usually relatively simple, so we will focus on *.scan and *.prep. These files are "sinograms" - 3-dimensional files of dimensions (NumRows, NumColumns, NumViews). *.scan can have a very wide dynamic range, so it's generally difficult to visualize. *.prep is usually been "post-log", i.e., contains the log of the data from *.scan. Therefore, it's easier to visualize.
+*.offset and *.air are usually relatively simple, so we will focus on *.scan and *.prep. These files are "sinograms" - three-dimensional files of dimensions (NumRows, NumColumns, NumViews). *.scan files can have a very wide dynamic range, so they're generally difficult to visualize. *.prep files are usually "post-log", i.e., contain the log of the data from *.scan files. Therefore, they're easier to visualize.
 
 Assuming that you've run the example simulation, you should find the output files in CatSim-master\catsim\data\phantom (below wherever you installed the code).
 
@@ -123,7 +133,37 @@ In [Protocol.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Protocol.c
     protocol.viewsPerRotation = 100		              # total numbers of view per rotation
     protocol.viewCount = 100                                  # total number of views in scan
 
+So for this example, the file dimensions (NumRows, NumColumns, NumViews) = (16, 900, 100).
+
 #### Viewing the file
+
+In ImageJ,
+
+1. Select File -> Import -> Raw, browse to the *.prep file (location depends on your installation of XCIST, but it will be under CatSim\catsim\data\phantom), and click Open. For this example, we'll view simulation_test.prep.
+
+1. In the dialog box, enter the data (which you learned from the .json file above) as shown [here](https://github.com/xcist/documentation/blob/master/images/ImageJ_dialog_001.PNG), and click OK.
+
+1. You should see an image that looks like [this](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_001.PNG). Note that the image is rotated and flipped - that's because CatSim's image file format (row, column) is different from ImageJ's expectation.
+
+1. Select Image -> Transform -> Rotate 90 degrees Right.
+
+1. Select Image -> Transform -> Flip Horizontally. The image should now look like [this](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_002.PNG).
+
+>Note: So that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:
+>
+>Plugins -> Shortcuts -> Add Shortcut, Dropdown F1, Dropdown "Rotate 90 Degrees Right", OK.
+>
+>Plugins -> Shortcuts -> Add Shortcut, Dropdown F2, Dropdown "Flip Horizontally", OK.
+
+1. Select File -> Import -> Raw, browse to CatSim_logo.density_2 (location depends on your installation of XCIST), and click Open.
+
+1. In the dialog box, the same data should be there - click OK.
+
+1. Press F1, then F2. You should see [this image](https://github.com/xcist/documentation/blob/master/images/ImageJ_image_003.PNG).
+
+You have now viewed the phantom files for input to CatSim. If you ran the example simulation that uses these, you can now view the results.
+
+
 
 ### Reconstructed images
 
