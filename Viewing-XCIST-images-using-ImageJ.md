@@ -1,7 +1,7 @@
 ImageJ is a widely-used image viewer. This page is intended for users who are unfamiliar with ImageJ, and to help all users understand the specifics related to XCIST image files. ImageJ can be downloaded from [here](https://imagej.nih.gov/ij/download.html).
 
 In XCIST, there are several types of image files:
-* [Input data files (e.g. some phantom-related files)](https://github.com/xcist/documentation/wiki/Viewing-XCIST-images-using-ImageJ/#Input data files)
+* [Input data files (e.g. some phantom-related files)](https://github.com/xcist/documentation/wiki/Viewing-XCIST-images-using-ImageJ/#Input-data-files)
 * [Projections (the result of the simulation phase using CatSim)](https://github.com/xcist/documentation/wiki/Viewing-XCIST-images-using-ImageJ/#Simulation output files: Projections)
 * Reconstructed image files
 
