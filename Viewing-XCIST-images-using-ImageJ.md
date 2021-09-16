@@ -1,9 +1,9 @@
 ImageJ is a widely-used image viewer. This page is intended for users who are unfamiliar with ImageJ, and to help all users understand the specifics related to XCIST image files. ImageJ can be downloaded from [here](https://imagej.nih.gov/ij/download.html).
 
 In XCIST, there are several types of image files:
-- Input data files (e.g. some phantom-related files)
-- Projections (the result of the simulation phase using CatSim)
-- Reconstructed image files
+* [Input data files (e.g. some phantom-related files)](https://github.com/xcist/documentation/wiki/Viewing-XCIST-images-using-ImageJ/#Input data files)
+* [Projections (the result of the simulation phase using CatSim)](https://github.com/xcist/documentation/wiki/Viewing-XCIST-images-using-ImageJ/#Simulation output files: Projections)
+* Reconstructed image files
 
 ## Input data files
 
@@ -50,7 +50,7 @@ The (NumRows, NumColumns, NumSlices) dimensions of the phantom are 512 x 512 x 1
 		1,
 		1
 
-> Note that there are two values given - the density files an have different dimensions, and different voxel sizes (below). So an argument is required for each density file.
+> Note that there are two values given for each parameter - the density files can have different dimensions, and different voxel sizes (below). So an argument is required for each density file.
 
 The (X, Y, Z) size of each voxel is specified in millimeters (XCIST's standard spatial unit):
 
@@ -67,7 +67,7 @@ The (X, Y, Z) size of each voxel is specified in millimeters (XCIST's standard s
 		42.9688
 	],
 
-Note that the phantom is 43 mm thick in the Z direction. Therefore, for most 64-slice scanners, the phantom will produce identical images (except noise) for each slice.
+Note that the phantom is 43 mm thick in the Z direction. Therefore, for one axial rotation on 64-slice scanners (~40-mm Z coverage per rotation), the phantom will produce identical images (except noise) for each slice.
 
 #### Viewing the file
 
@@ -99,7 +99,31 @@ You have now viewed the phantom files for input to CatSim. If you ran the exampl
 
 ### Simulation output files: Projections
 
-#### file format
+#### File format
 
-The output format depends on parameters that are specified in several configuration files (*.cfg). There are four files that are produced by a typical scan:  *.offset, *.air, *.scan, and *.prep, where * is the resultsName specified in Protocol.cfg, example [here](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Protocol.cfg). *.offset and *.air are usually relatively simple, so we will focus on *.scan and *.prep. These files are "sinograms" - 3-dimensional files of dimensions (NumRows, NumColumns, NumViews).
+The output format depends on parameters that are specified in several configuration files (*.cfg). Four output files are produced by a typical scan:  *.offset, *.air, *.scan, and *.prep, where * is the resultsName specified in Protocol.cfg, example [here](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Protocol.cfg).
+
+*.offset and *.air are usually relatively simple, so we will focus on *.scan and *.prep. These files are "sinograms" - 3-dimensional files of dimensions (NumRows, NumColumns, NumViews). *.scan can have a very wide dynamic range, so it's generally difficult to visualize. *.prep is usually been "post-log", i.e., contains the log of the data from *.scan. Therefore, it's easier to visualize.
+
+Assuming that you've run the example simulation, you should find the output files in CatSim-master\catsim\data\phantom (below wherever you installed the code).
+
+In [Scanner.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Scanner.cfg), you can find the number of rows and columns:
+
+    scanner.detectorColsPerMod = 1                            # number of detector columns per module
+    scanner.detectorRowsPerMod = 16                           # number of detector rows per module
+    scanner.detectorColSize = 1.0                             # detector column pitch or size (in mm)
+    scanner.detectorRowSize = 1.0                             # detector row pitch or size (in mm)
+    scanner.detectorColCount = 900                            # total number of detector columns
+    scanner.detectorRowCount = scanner.detectorRowsPerMod     # total number of detector rows
+
+In [Protocol.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Protocol.cfg), you can find the number of views per rotation, and the total number of views (which implies number of rotations):
+
+    protocol.viewsPerRotation = 100		              # total numbers of view per rotation
+    protocol.viewCount = 100                                  # total number of views in scan
+
+
+
+
+
+
 
