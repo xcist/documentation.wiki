@@ -217,7 +217,7 @@ In the XY direction, the standard matrix size for reconstructed diagnostic clini
 
 Once we read in images, most visualization tools (including ImageJ) permit scaling to the actual voxel size. For a reconstructed image, the voxel size in the XY (in-plane) direction is determined by the reconstructed field of view (FOV) divided by the matrix size. In the Z direction, the voxel size (slice thickness) is specified directly. These parameters are specified in [Recon.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Recon.cfg):
 
-    recon.fov = 500.0                # diameter of the reconstruction field-of-view (in mm)
+    recon.fov = 300.0                # diameter of the reconstruction field-of-view (in mm)
     recon.imageSize = 512            # number of columns and rows to be reconstructed (square)
     recon.sliceCount = 1             # number of slices to reconstruct
     recon.sliceThickness = 1.0       # reconstruction inter-slice interval (in mm)
@@ -231,7 +231,8 @@ Once we read in images, most visualization tools (including ImageJ) permit scali
 
 >The "native" voxel dimensions at isocenter are the pixel dimensions at the detector divided by the geometric magnification. For this example, M = SDD/SID = 950 mm/540 mm = 1.76, and the "native" voxel dimensions at isocenter are 1.0 mm/1.76 = 0.57 mm.
 >
->A reconstruction can be done using the native voxel size, but it doesn't necessarily need to be that, and, as we see, a slightly larger voxel size was chosen for this recon, to maintain the standard 512x512 matrix size, and the native 500-mm FOV (the native FOV is determined by the detector geometry and the SDD, and is 500 mm for this example scanner).
+>A reconstruction can be done using the native voxel size, but it doesn't necessarily need to be that, and a slightly larger voxel size could be chosen  to maintain the scanner's native 500-mm FOV (the native FOV is determined by the detector geometry and the SDD, and is 500 mm for this example scanner).
+>However, for this recon, a 300-mm FOV was chosen, to zoom in on the phantom, which is approximately 220 mm in diameter. The resulting pixel size in the reconstructed image is 300 mm / 512 pixels = 0.586 mm/pixel.
 
 XCIST's reconstruction tools have been implemented, but we are currently in the process of integrating and testing these. Therefore, The example that you ran did not produce reconstructed images. However, we provided an example image for review (reconstructed by Mingye, using the projections that you reviewed and a "manual" reconstruction tool).
 
