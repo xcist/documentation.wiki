@@ -239,7 +239,7 @@ XCIST's reconstruction tools have been implemented, but we are currently in the 
 
 In ImageJ,
 
-1. Select File -> Import -> Raw, browse to the output files (location depends on your installation of XCIST, but they will be under CatSim\EXE\results). For this example, we'll view **simulation_test_512r512s16.raw**, and click Open
+1. Select File -> Import -> Raw, browse to the output files (location depends on your installation of XCIST, but they will be under CatSim\EXE\results). For this example, select **simulation_test_512r512s16.raw**, and click Open
 
 2. In the dialog box, enter the data (which you learned from the *.cfg files above) as shown, and click OK.
 
