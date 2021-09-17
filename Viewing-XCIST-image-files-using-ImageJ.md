@@ -250,5 +250,9 @@ In ImageJ,
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_02.PNG)
 
+4. You can compare the size of the logo in the original phantom with the size of the logo in the reconstructed image by scaling both images to mm using Image -> Properties. You can then measure the same feature in each image using ImageJ's line tool. I found the images to be in close agreement. This isn't perfectly precise due to the manual line drawing, but it's reasonable confirmation that the entire simulation chain is working correctly from a geometric perspective.
+
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_03.PNG)
+
 ## You have now reviewed images from XCIST's entire image chain. Congratulations!
 
