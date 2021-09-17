@@ -131,7 +131,7 @@ The output format depends on parameters that are specified in several configurat
 
 *.offset and *.air are usually relatively simple, so we will focus on *.scan and *.prep. These files are "sinograms" - three-dimensional files of dimensions (NumRows, NumColumns, NumViews). *.scan files can have a very wide dynamic range, so they're generally difficult to visualize. *.prep files are usually "post-log", i.e., contain the log of the data from *.scan files. Therefore, they're easier to visualize.
 
-Assuming that you've run the example simulation, you should find the output files in CatSim-master\catsim\data\phantom (below wherever you installed the code).
+Assuming that you've run the example simulation, you should find the output files in CatSim\catsim\data\phantom (below wherever you installed the code).
 
 In [Scanner.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Scanner.cfg), you can find the number of rows and columns:
 
@@ -151,7 +151,7 @@ So for this example, the file dimensions (NumRows, NumColumns, NumViews) = (16, 
 
 In ImageJ,
 
-1. Select File -> Import -> Raw, browse to the output files (location depends on your installation of XCIST, but they will be under CatSim-master\EXE\results). For this example, select **simulation_test.prep**, and click Open.
+1. Select File -> Import -> Raw, browse to the output files (location depends on your installation of XCIST, but they will be under CatSim\EXE\results). For this example, select **simulation_test.prep**, and click Open.
 
 2. In the dialog box, enter the data (which you learned from the *.cfg files above) as shown, and click OK.
 
@@ -187,21 +187,21 @@ and the image should look like this:
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_08.PNG)
 
-> With this relatively narrow window, you can see that there is some variability along each column in the image; this is due to the noise introduced by the X-ray and detector physics.
+> With this relatively narrow window, you can see that there is some variability along each column in the image; this is due to the noise introduced by the simulated X-ray and detector physics.
 >
 >You can move the "Level" slider in the "W&L" dialog box to vary the brightness - this will allow viewing the noise along each column.
 
-9. Until now, you have been looking at one projection from the angle midway through the scan. To review other projections, move the slider at the bottom of the image window.
+9. Until now, you have been looking at one projection from an angle midway through the scan. To review other projections, move the slider at the bottom of the image window.
 
-10. You can save a video of the projections: File -> Save as -> AVI. Here is the [video](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_09.AVI) I saved.
+10. You can save a video of the projections: File -> Save as -> AVI. Here is the [video](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_09.AVI) I saved. You should be able to download it and view it with your computer's video viewer.
 
-As you can see, it saved the entire un-zoomed images - not very interesting.
+As you can see, it saved the entire un-zoomed images - not very interesting, because the pixels are too small.
 
 11. So, you can crop the entire stack of projections. First, drag a rectangle over the zoomed image (note the yellow boundary in this image:
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_10.PNG)
 
-Then select Image -> Crop, and make [another video](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_11.avi) I saved. Voila!
+Then select Image -> Crop, and make [another video](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_11.avi). Voila!
 
 ## Output files
 
@@ -233,13 +233,13 @@ Once we read in images, most visualization tools (including ImageJ) permit scali
 >
 >A reconstruction can be done using the native voxel size, but it doesn't necessarily need to be that, and, as we see, a slightly larger voxel size was chosen for this recon, to maintain the standard 512x512 matrix size, and the native 500-mm FOV (the native FOV is determined by the detector geometry and the SDD, and is 500 mm for this example scanner).
 
-XCIST's reconstruction tools have been implemented but we are currently in the process of integrating and testing these. Therefore, The example that you ran did not produce reconstructed images. However, we provided an example image for review (reconstructed by Mingye, using the projections that you reviewed and a "manual" version of the reconstruction tool.
+XCIST's reconstruction tools have been implemented, but we are currently in the process of integrating and testing these. Therefore, The example that you ran did not produce reconstructed images. However, we provided an example image for review (reconstructed by Mingye, using the projections that you reviewed and a "manual" reconstruction tool).
 
 #### Viewing the file
 
 In ImageJ,
 
-1. Select File -> Import -> Raw, browse to the output files (location depends on your installation of XCIST, but they will be under CatSim-master\EXE\results). For this example, we'll view **simulation_test_512r512s16.raw**, and click Open
+1. Select File -> Import -> Raw, browse to the output files (location depends on your installation of XCIST, but they will be under CatSim\EXE\results). For this example, we'll view **simulation_test_512r512s16.raw**, and click Open
 
 2. In the dialog box, enter the data (which you learned from the *.cfg files above) as shown, and click OK.
 
