@@ -17,8 +17,8 @@ Example:
 >Note that your command prompt, to the left of the '>', will be different from mine, shown in this example.
 >Also, the path to the executable (to the right of the '>' in the first line), depends on where you unzipped the executable code that you downloaded.
 
-    C:\Users\200003237>cd C:\CatSim-master\EXE
-    C:\CatSim-master\EXE>catsim
+    C:\Users\200003237>cd C:\CatSim\EXE
+    C:\CatSim\EXE>catsim
     c:\users\302017896\miniconda3\lib\site-packages\PyInstaller\loader\pyimod03_importers.py:493: MatplotlibDeprecationWarning:
     The MATPLOTLIBDATA environment variable was deprecated in Matplotlib 3.1 and will be removed in 3.3.
     Airscan
@@ -49,7 +49,7 @@ Example:
     
     Press any key to continue . . .
     
-    C:\CatSim-master\EXE>
+    C:\CatSim\EXE>
 
 ---
 
