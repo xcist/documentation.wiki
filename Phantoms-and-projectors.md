@@ -1,0 +1,1 @@
+CatSim supports four types of phantoms. Each type of phantom requires a corresponding projector. (A projector is the code that traces X-rays from the source, through the phantom, to the detector.) For example, from 
