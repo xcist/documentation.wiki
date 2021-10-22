@@ -1,4 +1,4 @@
-This is a stub.
+**This is a stub.**
 
 The general "Non-uniform rational B-spline" (NURBS) format is described [here](https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline#:~:text=Non%2Duniform%20rational%20basis%20spline,mathematical%20formulae).
 
