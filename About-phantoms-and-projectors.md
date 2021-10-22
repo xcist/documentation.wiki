@@ -10,7 +10,7 @@ Voxelized files are specified as one or more 2D images. For details about the fo
 * [Voxelized phantom files](https://github.com/xcist/documentation/wiki/Voxelized-phantom-files)
 
 Because voxelized phantoms are specified as images, they can be visualized using an image viewer. For details about visualization using ImageJ, see
-[Viewing image files using ImageJ](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ/#Input-image-files)
+[Viewing image files using ImageJ](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ).
 
 The latter three phantom types are specified in text files, each with their own unique format. For details about those formats, see
 * [Analytic phantom files](https://github.com/xcist/documentation/wiki/Analytic-phantom-files)
