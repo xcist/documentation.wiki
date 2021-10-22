@@ -4,7 +4,7 @@
 
 [Configuration parameter definitions](https://github.com/xcist/documentation/wiki/Configuration-parameter-definitions)
 
-[About phantoms and projectors](https://github.com/xcist/documentation/wiki/About-phantoms-and-projectors)
+[Phantoms and projectors](https://github.com/xcist/documentation/wiki/Phantoms-and-projectors)
 
 [Viewing XCIST image files using ImageJ](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ)
 
