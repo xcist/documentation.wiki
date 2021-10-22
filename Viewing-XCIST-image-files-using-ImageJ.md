@@ -17,7 +17,7 @@ The phantom used for a particular simulation is specified in Phantom.cfg. For ex
 
 There are several different phantom types, including voxelized, analytic, polygonal, and NURBS. The latter three are specified in text files, and are not applicable to this discussion. For information about XCIST's phantom types, see [Phantoms and projectors](Phantoms-and-projectors).
 
-For details about the file format for voxelized phantom files, see [Phantom files: Voxelized](https://github.com/xcist/documentation/wiki/Phantom-files:-Voxelized).
+For details about the file format for voxelized phantom files, see [Phantom files: Voxelized format](https://github.com/xcist/documentation/wiki/Phantom-files:-Voxelized-format).
 
 #### Viewing the file
 
