@@ -13,8 +13,8 @@ Because voxelized phantoms are specified as images, they can be visualized using
 [Viewing image files using ImageJ](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ).
 
 The latter three phantom types are specified in text files, each with their own unique format. For details about those formats, see
-* [Analytic phantom files](https://github.com/xcist/documentation/wiki/Analytic-phantom-files)
-* [Polygonal phantom files](https://github.com/xcist/documentation/wiki/Polygonal-phantom-files)
-* [NURBS phantom files](https://github.com/xcist/documentation/wiki/NURBS-phantom-files)
+* [Phantom files: Analytic format](https://github.com/xcist/documentation/wiki/Phantom-files:-Analytic-format)
+* [Phantom files: Polygonal format](https://github.com/xcist/documentation/wiki/Phantom-files:-Polygonal-format)
+* [Phantom files: NURBS format](https://github.com/xcist/documentation/wiki/Phantom-files:-NURBS-format)
 
 These phantom types are difficult to visualize, because it would be necessary to parse the file and render an image of what it describes. At this time, no such utilities are provided with XCIST.
