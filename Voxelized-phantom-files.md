@@ -1,5 +1,5 @@
 The following describes the file format for voxelized phantom files. For details about visualizing these using ImageJ, see
-[Viewing image files using ImageJ](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ/#Input-image-files).
+[Viewing image files using ImageJ](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ).
 
 ### Voxelized phantom "material volume fraction" files (also called "density" files)
 
