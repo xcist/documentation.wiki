@@ -91,7 +91,7 @@ So for this example, the file dimensions (NumRows, NumColumns, NumViews) = (16, 
 
 In ImageJ,
 
-1. Select File -> Import -> Raw, browse to the output files (location depends on your installation of XCIST, but they will be under CatSim\EXE\results). For this example, select **simulation_test.prep**, and click Open.
+1. Select File -> Import -> Raw, browse to the output files (location depends on your installation of XCIST, but they will be under CatSim\main-master\EXE\results). For this example, select **simulation_test.prep**, and click Open.
 
 2. In the dialog box, enter the data (which you learned from the *.cfg files above) as shown, and click OK.
 
