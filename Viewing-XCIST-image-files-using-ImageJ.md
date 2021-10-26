@@ -69,7 +69,7 @@ The output format depends on parameters that are specified in several configurat
 
 > These files are always in "float" (32-bit) datatype.
 
-*.offset and *.air are usually relatively simple, so we will focus on *.scan and *.prep. These files are "sinograms" - three-dimensional files of dimensions (NumColumns, NumRows, NumViews). *.scan files can have a very wide dynamic range, so they're generally difficult to visualize. *.prep files are usually "post-log", i.e., contain the log of the data from *.scan files. Therefore, they're easier to visualize.
+*.offset and *.air are usually relatively simple, so we will focus on *.scan and *.prep. These files are "sinograms" - three-dimensional files of dimensions (NumRows, NumColumns, NumViews). *.scan files can have a very wide dynamic range, so they're generally difficult to visualize. *.prep files are usually "post-log", i.e., contain the log of the data from *.scan files. Therefore, they're easier to visualize.
 
 Assuming that you've run the example simulation, you should find the output files in CatSim\catsim\data\phantom (below wherever you installed the code).
 
@@ -85,7 +85,7 @@ In [Protocol.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Protocol.c
     protocol.viewsPerRotation = 800		              # total numbers of view per rotation
     protocol.viewCount = 800                                  # total number of views in scan
 
-So for this example, the file dimensions (NumColumns, NumRows, NumViews) = (900, 16, 800).
+So for this example, the file dimensions (NumRows, NumColumns, NumViews) = (16, 900, 800).
 
 #### Viewing the file
 
