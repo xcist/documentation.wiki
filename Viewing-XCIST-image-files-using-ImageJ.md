@@ -23,7 +23,7 @@ For details about the file format for voxelized phantom files, see [Phantom file
 
 In ImageJ,
 
-1. Select File -> Import -> Raw, browse to one of the "density" files (location depends on your installation of XCIST, but they will be under CatSim\catsim\data\phantom), and click Open. For this example, we'll view **CatSim_logo.density_1**.
+1. Select File -> Import -> Raw, browse to one of the "density" files (location depends on your installation of XCIST, but they will be under Catsim\main-master\catsim\data\phantom), and click Open. For this example, we'll view **CatSim_logo.density_1**.
 
 2. In the dialog box, enter the data (which you learned from the .json file discussed in [Phantom files: Voxelized format](https://github.com/xcist/documentation/wiki/Phantom-files:-Voxelized-format)) as shown, and click OK.
 
@@ -33,7 +33,7 @@ In ImageJ,
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_02.PNG)
 
->Note that the image is rotated and flipped - that's because CatSim's image file format (row, column) is different from ImageJ's expectation.
+>Note that the image is rotated and flipped - that's because CatSim's image file format (column, row) is different from ImageJ's expectation.
 
 4. Select Image -> Transform -> Rotate 90 degrees Right.
 
@@ -71,7 +71,7 @@ The output format depends on parameters that are specified in several configurat
 
 *.offset and *.air are usually relatively simple, so we will focus on *.scan and *.prep. These files are "sinograms" - three-dimensional files of dimensions (NumRows, NumColumns, NumViews). *.scan files can have a very wide dynamic range, so they're generally difficult to visualize. *.prep files are usually "post-log", i.e., contain the log of the data from *.scan files. Therefore, they're easier to visualize.
 
-Assuming that you've run the example simulation, you should find the output files in CatSim\catsim\data\phantom (below wherever you installed the code).
+Assuming that you've run the example simulation, you should find the output files in CatSim\main-master\catsim\data\phantom (below wherever you installed the code).
 
 In [Scanner.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Scanner.cfg), you can find the number of rows and columns:
 
