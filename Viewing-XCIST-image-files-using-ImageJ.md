@@ -65,7 +65,7 @@ You have now viewed the phantom files for input to CatSim. If you ran the exampl
 
 #### File format
 
-The output format depends on parameters that are specified in several configuration files (*.cfg). Four output files are produced by a typical scan:  *.offset, *.air, *.scan, and *.prep, where * is the resultsName specified in Protocol.cfg, example [here](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Protocol.cfg).
+The output format depends on parameters that are specified in several configuration files (*.cfg). Four output files are produced by a typical scan:  *.offset, *.air, *.scan, and *.prep, where * is the resultsName specified in Protocol.cfg, [example here](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Protocol.cfg).
 
 > These files are always in "float" (32-bit) datatype.
 
