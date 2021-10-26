@@ -101,10 +101,6 @@ In ImageJ,
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_02.PNG)
 
-4. Assuming that you installed the [ImageJ rotate-flip shortcuts](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ/#Rotate-flip-shortcuts), press F1, then F2. You should see this image:
-
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_03.PNG)
-
 > You are now looking at a projection of the phantom from one angle (looking through the phantom edgewise). The vertical lines are because the phantom is constant in the Z direction; the variation in the X direction is due to the various path lengths through the features in the phantom.
 
 5. You can quickly zoom in in the image by pressing control-+. Do this five times and you should see:
