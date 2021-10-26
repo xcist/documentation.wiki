@@ -10,8 +10,7 @@ Therefore, it's preferable to first open a command window, then run the executab
 1. There will be a pause for several seconds as the code initializes, then the simulation should run (example output below).
 1. If you receive a warning message about "The MATPLOTLIBDATA environment variable...", it can safely be ignored.
 1. When the simulation is complete, a plot should open.
-1. Close the plot, and there will be a pause while the executable cleans up and closes.
-1. Press a key when prompted. After several seconds, you should get a command prompt.
+1. Close the plot, and press a key when prompted. After several seconds (while the executable cleans up and closes), you should get a command prompt.
 
 Example:
 
