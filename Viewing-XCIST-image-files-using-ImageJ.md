@@ -105,23 +105,23 @@ In ImageJ,
 
 5. You can quickly zoom in in the image by pressing control-+. Do this five times and you should see:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_04.PNG)
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_03.PNG)
 
 6. ImageJ automatically chooses a window/level. You can change it by selecting Image -> Adjust -> Window/Level. You should see this:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_05.PNG)
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_04.PNG)
 
 7. click "Set", enter these, and press "OK":
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_06.PNG)
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_05.PNG)
 
 8. You should see:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_07.PNG)
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_06.PNG)
 
 and the image should look like this:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_08.PNG)
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_07.PNG)
 
 > With this relatively narrow window, you can see that there is some variability along each column in the image; this is due to the noise introduced by the simulated X-ray and detector physics.
 >
@@ -129,15 +129,21 @@ and the image should look like this:
 
 9. Until now, you have been looking at one projection from an angle midway through the scan. To review other projections, move the slider at the bottom of the image window.
 
-10. You can save a video of the projections: File -> Save as -> AVI. Here is the [video](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_09.AVI) I saved. You should be able to download it and view it with your computer's video viewer.
+10. You can save a video of the projections: File -> Save as -> AVI. Here is the [video](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_08.AVI) I saved. You should be able to download it and view it with your computer's video viewer.
 
 As you can see, it saved the entire un-zoomed images - not very interesting, because the pixels are too small.
 
 11. So, you can crop the entire stack of projections. First, drag a rectangle over the zoomed image (note the yellow boundary in this image:
 
+![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_09.PNG)
+
+Then select Image -> Crop.
+
+12. Make another video, but use a faster playback speed:
+
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_10.PNG)
 
-Then select Image -> Crop, and make [another video](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_11.avi). Voila!
+[Here's what I got.](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_11.avi) Voila!
 
 ## Output files
 
