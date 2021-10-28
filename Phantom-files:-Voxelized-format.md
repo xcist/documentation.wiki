@@ -1,3 +1,6 @@
+>For this phantom type, specify the following projector in your experiment-specific **Phantom\__DescriptiveLabel_.cfg** file:  
+**phantom.callback = “Phantom_Voxelized”**
+
 The following describes the file format for voxelized phantom files. For details about visualizing these using ImageJ, see
 [Viewing image files using ImageJ](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ).
 
