@@ -4,7 +4,7 @@ XCIST includes the following repositories
 
 * Documentation
   * [this Wiki](https://github.com/xcist/documentation/wiki)
-  * [images used in the Wiki](https://github.com/xcist/documentation)
+  * [images used in the Wiki](https://github.com/xcist/documentation/tree/master/images)
 
 * [main](https://github.com/xcist/main) includes
   * a [README](https://github.com/xcist/main/blob/master/README.md) file with acknowledgements
