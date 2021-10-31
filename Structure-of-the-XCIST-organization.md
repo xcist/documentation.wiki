@@ -3,7 +3,7 @@
 XCIST includes the following repositories
 
 * Documentation
-  * [this Wiki](https://github.com/xcist/documentation/Wiki)
+  * [this Wiki](https://github.com/xcist/documentation/wiki)
   * [images used in the Wiki](https://github.com/xcist/documentation)
 
 * [main](https://github.com/xcist/main) includes
