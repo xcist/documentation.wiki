@@ -1,6 +1,6 @@
 [Home](https://github.com/xcist/documentation/wiki)
 
-[Structure of the XCIST organization](https://github.com/xcist/documentation/wiki/Structure-of-XCIST-organization)
+[Structure of the XCIST organization](https://github.com/xcist/documentation/wiki/Structure-of-the-XCIST-organization)
 
 [Define a simulation experiment](https://github.com/xcist/documentation/wiki/Define-a-simulation-experiment)
 
