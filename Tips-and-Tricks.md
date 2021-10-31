@@ -17,7 +17,7 @@
 - [Configuration parameter definitions](https://github.com/xcist/documentation/wiki/Configuration-parameter-definitions)
 
 **Phantoms**
-- [New Phantom tip](File-Name-Here)
+- [Phantoms and projectors](https://github.com/xcist/documentation/wiki/Phantoms-and-projectors)
 
 **Reconstruction**
 - [Reconstruction tip](Meaningful-Name-Here)
