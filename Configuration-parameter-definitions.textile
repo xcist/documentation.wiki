@@ -20,7 +20,7 @@ scanner.detectorColSize = 1.0               # detector column pitch or size (in 
 scanner.detectorRowSize = 1.0               # detector row pitch or size (in mm)
 scanner.detectorColCount = 900              # total number of detector columns
 scanner.detectorRowCount = scanner.detectorRowsPerMod     # total number of detector rows
-scanner.detectorPrefilter = ['al', 0.1, 'water', 2]
+scanner.detectorPrefilter = ['Al', 0.1, 'water', 2]
 
 #* X-ray tube
 scanner.focalspotCallback = "Source_Uniform" # name of function that defines the focal spot shape and model
@@ -29,7 +29,7 @@ scanner.focalspotWidth = 1.0
 scanner.focalspotLength = 1.0
 
 #* Detector
-scanner.detectorMaterial = "lumex"          # detector sensor material
+scanner.detectorMaterial = "Lumex"          # detector sensor material
 scanner.detectorDepth = 3.0                 # detector sensor depth (in mm)
 scanner.detectionCallback = "Detection_EI"  # name of function that defines the detection process (conversion from X-rays to detector signal)
 scanner.detectionGain = 15.0                # factor to convert energy to electrons (electrons / keV)
@@ -64,7 +64,7 @@ protocol.spectrumFilename = "tungsten_tar7_120_filt.dat" # name of the spectrum 
 protocol.spectrumScaling = 1		        # scaling factor such that spectrum is in photons / mA / s / mm^2 at 1000 mm
 protocol.bowtie = "medium"                  # name of the bowtie file (or [])
 protocol.filterCallback = "Xray_Filter"     # name of function to compute additional filtration
-protocol.flatFilter = ['al',0.1]            # additional filtration - materials and thicknesses (in mm)
+protocol.flatFilter = ['Al',0.1]            # additional filtration - materials and thicknesses (in mm)
 protocol.dutyRatio = 1.0                    # tube ON time fraction (for pulsed tubes)
 
 #* Phantom
