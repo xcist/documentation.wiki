@@ -11,14 +11,14 @@ The specific configuration parameters include :
 
 #* Scanner geometry
 scanner.detectorCallback = "Detector_ThirdgenCurved" # name of function that defines the detector shape and model
-scanner.sid = 540.0                         # source-to-iso distance (in mm)
-scanner.sdd = 950.0                         # source-to-detector distance (in mm)
+scanner.sid = 540.0                         # source-to-iso distance (mm)
+scanner.sdd = 950.0                         # source-to-detector distance (mm)
 scanner.detectorColsPerMod = 1              # number of detector columns per module
 scanner.detectorRowsPerMod = 16             # number of detector rows per module
 scanner.detectorColOffset = 0.0             # detector column offset relative to centered position (in detector columns)
 scanner.detectorRowOffset = 0.0             # detector row offset relative to centered position (in detector rows)
-scanner.detectorColSize = 1.0               # detector column pitch or size (in mm)
-scanner.detectorRowSize = 1.0               # detector row pitch or size (in mm)
+scanner.detectorColSize = 1.0               # detector column pitch or size (mm)
+scanner.detectorRowSize = 1.0               # detector row pitch or size (mm)
 scanner.detectorColCount = 900              # total number of detector columns
 scanner.detectorRowCount = scanner.detectorRowsPerMod     # total number of detector rows
 scanner.detectorPrefilter = ['Al', 0.1, 'water', 2] # material file name(s) and material thickness(es) (mm)
@@ -31,7 +31,7 @@ scanner.focalspotLength = 1.0
 
 #* Detector
 scanner.detectorMaterial = "Lumex"          # detector sensor material
-scanner.detectorDepth = 3.0                 # detector sensor depth (in mm)
+scanner.detectorDepth = 3.0                 # detector sensor depth (mm)
 scanner.detectionCallback = "Detection_EI"  # name of function that defines the detection process (conversion from X-rays to detector signal)
 scanner.detectionGain = 15.0                # factor to convert energy to electrons (electrons / keV)
 scanner.detectorColFillFraction = 0.9       # active fraction of each detector cell in the column direction
@@ -52,7 +52,7 @@ protocol.offsetViewCount = 1		        # number of views averaged for offset scan
 protocol.rotationTime = 1.0		            # gantry rotation period (in seconds)
 protocol.rotationDirection = 1		        # gantry rotation direction (1=CW, -1 CCW, seen from table foot-end)
 protocol.startAngle = 0		                # relative to vertical y-axis (n degrees)
-protocol.tableSpeed = 0		                # speed of table translation along positive z-axis (in mm/sec)
+protocol.tableSpeed = 0		                # speed of table translation along positive z-axis (mm/sec)
 protocol.startZ = 0		                    # start z-position of table
 protocol.tiltAngle = 0		                # gantry tilt angle towards negative z-axis (in degrees)
 protocol.wobbleDistance = 0.0		        # focalspot wobble distance
@@ -65,14 +65,14 @@ protocol.spectrumFilename = "tungsten_tar7_120_filt.dat" # name of the spectrum 
 protocol.spectrumScaling = 1		        # scaling factor such that spectrum is in photons / mA / s / mm^2 at 1000 mm
 protocol.bowtie = "medium"                  # name of the bowtie file (or [])
 protocol.filterCallback = "Xray_Filter"     # name of function to compute additional filtration
-protocol.flatFilter = ['Al',0.1]            # additional filtration - materials and thicknesses (in mm)
+protocol.flatFilter = ['Al',0.1]            # additional filtration - materials and thicknesses (mm)
 protocol.dutyRatio = 1.0                    # tube ON time fraction (for pulsed tubes)
 
 #* Phantom
 phantom.callback = "Phantom_Voxelized"      # name of function that reads and models phantom
 phantom.projectorCallback = "C_Projector_Voxelized" # name of function that performs projection through phantom
 phantom.filename = 'BIG.json'               # phantom filename
-phantom.centerOffset = [0, 0, 0]                  # offset of phantom center relative to origin (in mm)
+phantom.centerOffset = [0, 0, 0]                  # offset of phantom center relative to origin (mm)
 
 #* Geometric and energy sampling
 physics.energyCount = 12
@@ -111,8 +111,8 @@ physics.DASCallback = "Detection_DAS"
 physics.outputCallback = "WriteRawView"
 
 #* Reconstruction
-recon.fov = 500.0           # diameter of the reconstruction field-of-view (in mm)
+recon.fov = 500.0           # diameter of the reconstruction field-of-view (mm)
 recon.imageSize = 512       # number of columns and rows to be reconstructed (square)
 recon.sliceCount = 1        # number of slices to reconstruct
-recon.sliceThickness = 1.0  # reconstruction inter-slice interval (in mm)
-recon.centerOffset = [0.0,0.0,0.0] # reconstruction offset relative to center of rotation (in mm)
+recon.sliceThickness = 1.0  # reconstruction inter-slice interval (mm)
+recon.centerOffset = [0.0,0.0,0.0] # reconstruction offset relative to center of rotation (mm)
