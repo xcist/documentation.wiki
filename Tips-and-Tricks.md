@@ -16,6 +16,9 @@
 - [Define a simulation experiment](https://github.com/xcist/documentation/wiki/Define-a-simulation-experiment)
 - [Configuration parameter definitions](https://github.com/xcist/documentation/wiki/Configuration-parameter-definitions)
 
+**Materials**
+- [Materials](https://github.com/xcist/documentation/wiki/Materials)
+
 **Phantoms**
 - [Phantoms and projectors](https://github.com/xcist/documentation/wiki/Phantoms-and-projectors)
 
