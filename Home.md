@@ -25,41 +25,20 @@ The flat-panel-based imaging system models are developed by Dr. Web Stayman and 
 
 XCIST represents an important first step toward the creation of a virtual platform from which to conduct imaging trials efficiently and realistically, accelerating development and clinical translation of new cancer imaging technologies. As a foundation, XCIST is designed to incorporate fundamental capabilities that apply to all X-ray-based modalities and includes key models to allow researchers to immediately begin simulating X-ray/CT images. It will also enable researchers to develop their own models of CT, X-ray and mammographic systems utilizing the underlying capabilities of XCIST.
 
+## System requirements
+The pre-built executable runs on Windows 7 and Windows 10 64-bit.
+The pre-built libraries that are called from python run on Windows 7, Windows 10 64-bit and Linux 64-bit.
+CatSim uses Python3 syntax.
+
+If you are not using the executable, install Python and setup an IDE.
+* [Python setup](setup/Python-setup.md)
+
 ## How to install CatSim
-### Download the executable version
-
-Download the software as a [zip file](https://github.com/xcist/main/archive/master.zip), including an executable file and configuration files. _(Supported OS: Windows 7 and Windows 10 64-bit.)_ After downloading, extract the Zip file to a location of your choice - directly under C:\ might be easiest. Please rename the top-level extracted folder to simply CatSim (it might be named main-master, or main-master (1), or the like). For information about running the executable, see [Tips and tricks: Running the Windows executable](Running-the-Windows-executable)
-
-### Download the Python code
-You can download the software as Python code and associated data files, via git. _(Supported OS: Windows 7 and Windows 10 64-bit; Linux 64-bit)._
-
-If you're familiar with git, use:
-```
-git clone https://github.com/xcist/CatSim.git
-```
-
-If you're unfamiliar with git, you might find the [GitHub Desktop](Installing-GitHub-Desktop-for-Windows) helpful.
-
-#### Python setup _(not required if you only use the executable version)_
-
-**Minimum needs:** A Python 3 distribution, such as Miniconda, download from [here](https://docs.conda.io/en/latest/miniconda.html).
-_Additional Python libraries will be installed with CatSim (next step)._
-
-**Advanced:** A Python development environment, such as PyCharm, download from [here](https://www.jetbrains.com/pycharm/).
-
-#### CatSim installation _(not required if you only use the executable version)_
-
-In a Python command window, navigate to the CatSim directory and type:
-```
-pip install .
-```
-If you don't have administrator rights on the account, you can try:
-```
-pip install . --user
-```
+* [Executable](setup/Download-Windows-executable.md)
+* [Python](setup/CatSim-Python-setup.md)
 
 ## How to run a simulation
-You will need a top-level Python script that specifies your simulation experiment. In the following examples, the file is named my_experiment.py. (You can create multiple uniquely-named scripts and invoke them as below). For more details, please see:
+Create a Python script that specifies your simulation experiment. In the following examples, the file is named my_experiment.py. (You can create multiple uniquely-named scripts and invoke them as below). For more details, please see:
 * [Define a simulation experiment](https://github.com/xcist/documentation/wiki/Define-a-simulation-experiment)
 * [Configuration parameter definitions](https://github.com/xcist/documentation/wiki/Configuration-parameter-definitions)
 
@@ -67,5 +46,5 @@ To run the experiment using the CatSim executable (on Windows only), see [Tips a
 
 To run the experiment using the installed Python version of CatSim, type (in a Python command window):
 ```
-Python my_experiment.py
+python my_experiment.py
 ```
