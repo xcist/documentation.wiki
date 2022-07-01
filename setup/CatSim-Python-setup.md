@@ -46,7 +46,7 @@ Choose one of the following options to setup your CatSim project. This should be
 
 When the packages have all been installed the list of packages will look like:
 
-![pycharm-installed-catsim-dependencies.png](/images/pycharm-installed-catsim-dependencies.png)
+![pycharm-installed-catsim-dependencies.png](../images/pycharm-installed-catsim-dependencies.png)
 
 ### Option 2 - CatSim installation - Command line
 See https://packaging.python.org/en/latest/tutorials/installing-packages/ for more details about installing packages from the command-line.
