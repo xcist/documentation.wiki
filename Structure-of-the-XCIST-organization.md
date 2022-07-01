@@ -9,7 +9,7 @@ XCIST includes the following repositories
 
 * [main](https://github.com/xcist/main) includes
   * a [README](https://github.com/xcist/main/blob/master/README.md) file with acknowledgements
-  * [licence](https://github.com/xcist/main/tree/master/license) files
+  * [license](https://github.com/xcist/main/tree/master/license) files
   * all code and associated files, including
     * [primary CatSim Python code](https://github.com/xcist/main/tree/master/catsim)
     * simulation experiment [configuration files](https://github.com/xcist/main/tree/master/catsim/cfg), [input data files](https://github.com/xcist/main/tree/master/catsim/data), and [run-time libraries](https://github.com/xcist/main/tree/master/catsim/lib)
