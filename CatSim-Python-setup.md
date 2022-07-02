@@ -10,7 +10,7 @@ If you're familiar with git, use:
 git clone https://github.com/xcist/CatSim.git
 ```
 
-If you're unfamiliar with git, you might find the [GitHub Desktop](Installing-GitHub-Desktop-for-Windows.md) helpful.
+If you're unfamiliar with git, you might find the [GitHub Desktop](Installing-GitHub-Desktop-for-Windows) helpful.
 
 ## Setup CatSim
 Choose one of the following options to setup your CatSim project. This should be the setup that you plan to work in for running CatSim.

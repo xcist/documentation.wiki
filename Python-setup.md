@@ -11,6 +11,6 @@ _Additional Python packages will be installed with CatSim (next step)._
 **Recommended:** A Python development environment, such as PyCharm. If you are familiar with other environments such as Spyder, Jupyter notebooks, VS Code, etc. those can also be used, but these instructions do not provide any details.
 
 * Download from [https://www.jetbrains.com/pycharm/](https://www.jetbrains.com/pycharm/). 
-* After downloading, follow [Setting up Pycharm](Pycharm-setup.md) to set up your environment.
+* After downloading, follow [Setting up Pycharm](Pycharm-setup) to set up your environment.
 
 _If you do not use a full IDE, use an editor that provides python syntax checking, such as Notepad++._ 

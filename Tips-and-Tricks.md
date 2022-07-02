@@ -5,11 +5,11 @@
 
 **General topics**
 - [How to use "Tips and Tricks"](How-to-use-Tips-and-Tricks)
-- [Installing GitHub Desktop for Windows](Installing-GitHub-Desktop-for-Windows.md)
+- [Installing GitHub Desktop for Windows](Installing-GitHub-Desktop-for-Windows)
 - [Running the Windows executable](Running-the-Windows-executable)
 
 **Python (versions, installation, etc.)**
-- [Installing Python](Pycharm-setup.md)
+- [Installing Python](Pycharm-setup)
 - [Packaging-XCIST-using-PyInstaller](Packaging-XCIST-using-PyInstaller)
 
 **Simulation**
