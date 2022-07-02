@@ -10,7 +10,7 @@ If you're familiar with git, use:
 git clone https://github.com/xcist/CatSim.git
 ```
 
-If you're unfamiliar with git, you might find the [GitHub Desktop](Installing-GitHub-Desktop-for-Windows.md) helpful.
+If you're unfamiliar with git, you might find the [GitHub Desktop](Installing-GitHub-Desktop-for-Windows) helpful.
 
 ## Setup CatSim
 Choose one of the following options to setup your CatSim project. This should be the setup that you plan to work in for running CatSim.
@@ -30,12 +30,12 @@ Choose one of the following options to setup your CatSim project. This should be
 * Under the File menu, select Settings.  
 * In the Settings dialog, expand the "Project:<name>" section and click on Project Interpreter.
 
-![pycharm-setup-interpreter.png](../images/pycharm-setup-interpreter.png)
+![pycharm-setup-interpreter.png](./images/pycharm-setup-interpreter.png)
 
 * You will see a list of Python packages which initially may include only pip and setuptools.
 * Click the + on the right to add a package.  The Available Packages dialog displays.
 
-![pycharm-install-packages.png](../images/pycharm-install-packages.png)
+![pycharm-install-packages.png](./images/pycharm-install-packages.png)
 
 * Find the package you need (e.g. numpy) in the list by scrolling or by typing its name in the search bar.
 * Click the Install Package button.
@@ -46,7 +46,7 @@ Choose one of the following options to setup your CatSim project. This should be
 
 When the packages have all been installed the list of packages will look like:
 
-![pycharm-installed-catsim-dependencies.png](../images/pycharm-installed-catsim-dependencies.png)
+![pycharm-installed-catsim-dependencies.png](./images/pycharm-installed-catsim-dependencies.png)
 
 ### Option 2 - CatSim installation - Command line
 See https://packaging.python.org/en/latest/tutorials/installing-packages/ for more details about installing packages from the command-line.
@@ -71,7 +71,7 @@ Run one or more of the example programs to confirm that you have the python depe
 
 Output will be written to the Run window. A plot window will be opened. Click to close it after review.
 
-![catsim-sim-sample-result.png](../images/catsim-sim-sample-result.png)
+![catsim-sim-sample-result.png](./images/catsim-sim-sample-result.png)
 
 ### Option 2 - Command line
 

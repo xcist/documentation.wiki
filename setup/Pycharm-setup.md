@@ -31,26 +31,26 @@ install public Python packages.
 
 When the "Welcome to PyCharm" dialog is shown, click on Customize-> All Settings.
 
-![pycharm-welcome.png](../images/pycharm-welcome.png)
+![pycharm-welcome.png](./images/pycharm-welcome.png)
 
 * Expand the Appearance & Behavior section
 * Expand the System Settings section
 * Click on HTTP Proxy.
 * Enter the correct settings for your site. Many people find using manual settings easiest. The Automatic settings may be easy to copy from your browser settings.
 
-![pycharm-proxy-settings.png](../images/pycharm-proxy-settings.png)
+![pycharm-proxy-settings.png](./images/pycharm-proxy-settings.png)
 
 * Use the Check connection to confirm you can access sites inside your corporate network and on the Internet. 
 
-![pycharm-check-proxy-settings.png](../images/pycharm-check-proxy-settings.png)
+![pycharm-check-proxy-settings.png](./images/pycharm-check-proxy-settings.png)
 
 Successful connection:
 
-![pycharm-successful-test-connection.png](../images/pycharm-successful-test-connection.png)
+![pycharm-successful-test-connection.png](./images/pycharm-successful-test-connection.png)
 
 Failed connection:
 
-![pycharm-fail-test-connection.png](../images/pycharm-fail-test-connection.png)
+![pycharm-fail-test-connection.png](./images/pycharm-fail-test-connection.png)
   * If your internal sites cannot be reached, adjust the items in the in "No proxy for" entry.
   * If external sites cannot be reached, contact your IT network team to get the correct settings. You may want to inspect your browser settings.
   * Click OK on the Settings dialog.
@@ -62,7 +62,7 @@ _Users behind corporate firewalls may periodically get (frequent) dialogs about 
 
 Back on the "Welcome to Pycharm" dialog, click on "Create New Project."
 
-![pycharm-new-project.png](../images/pycharm-new-project.png)
+![pycharm-new-project.png](./images/pycharm-new-project.png)
 
 Enter the location for your new project by editing the provided path.
 
@@ -90,14 +90,14 @@ print("Hello, python user")
 ```
 * Right-click on your filename and find the "Run myfile.py" in the menu.
 
-![pycharm-helloproject-run-start.png](../images/pycharm-helloproject-run-start.png)
+![pycharm-helloproject-run-start.png](./images/pycharm-helloproject-run-start.png)
 
   * If the Run item does not exist in the menu, then Python may still be doing some background tasks to initialize the environment - especially the first time you use python or a new python interpreter. Look for background tasks in the lower right status bar.
 
-![pycharm-background-startup.png](../images/pycharm-background-startup.png)
+![pycharm-background-startup.png](./images/pycharm-background-startup.png)
     
 This should run your python program and show any output in the "Run" window.
 
-![pycharm-helloproject-run-results.png](../images/pycharm-helloproject-run-results.png)
+![pycharm-helloproject-run-results.png](./images/pycharm-helloproject-run-results.png)
 
 ### Congratulations! You have got PyCharm set up and can start working with Python programs.

@@ -28,8 +28,8 @@ I installed a new [version of PyCharm that works specifically with Anaconda](htt
 
 Then, run Pycharm.
 
-_**Note:**_ If you're behind a firewall, you might get an [error message like this](../images/PyCharm-error-message-01.png). You might need to change your proxy setting - contact your system administrator for the correct settings. The place to change it (in PyCharm) is File -> Settings... -> Appearance & Behavior -> System Settings -> HTTP Proxy.
-After changing the settings, you can test using the "Check Connection" button. You might then get an [error message like this](../images/PyCharm-error-message-02.png). I clicked "Accept" and all was good.
+_**Note:**_ If you're behind a firewall, you might get an [error message like this](./images/PyCharm-error-message-01.png). You might need to change your proxy setting - contact your system administrator for the correct settings. The place to change it (in PyCharm) is File -> Settings... -> Appearance & Behavior -> System Settings -> HTTP Proxy.
+After changing the settings, you can test using the "Check Connection" button. You might then get an [error message like this](./images/PyCharm-error-message-02.png). I clicked "Accept" and all was good.
 
 I then went to Help -> Getting Started. There are videos and tutorials to help you get started with Python and PyCharm.
 

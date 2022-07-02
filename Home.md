@@ -31,11 +31,11 @@ The pre-built libraries that are called from python run on Windows 7, Windows 10
 CatSim uses Python3 syntax.
 
 If you are not using the executable, install Python and setup an IDE.
-* [Python setup](setup/Python-setup.md)
+* [Python setup](setup/Python-setup)
 
 ## How to install CatSim
-* [Executable](setup/Download-Windows-executable.md)
-* [Python](setup/CatSim-Python-setup.md)
+* [Executable](setup/Download-Windows-executable)
+* [Python](setup/CatSim-Python-setup)
 
 ## How to run a simulation
 Create a Python script that specifies your simulation experiment. In the following examples, the file is named my_experiment.py. (You can create multiple uniquely-named scripts and invoke them as below). For more details, please see:
