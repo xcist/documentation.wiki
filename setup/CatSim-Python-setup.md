@@ -19,7 +19,7 @@ Choose one of the following options to setup your CatSim project. This should be
 * From the CatSim directory, create a new PyCharm project. 
 * When prompted that files exist in the directory, choose "Create from existing sources"
 
-![pycharm-existing-directory.png](../images/pycharm-existing-directory.png)
+![pycharm-existing-directory.png](./images/pycharm-existing-directory.png)
 
 #### Add python packages
 * Install the following public python packages:
