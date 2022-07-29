@@ -34,7 +34,6 @@ If you are not using the executable, install Python and setup an IDE.
 * [Python setup](Python-setup)
 
 ## How to install CatSim
-* [Executable](Download-Windows-executable)
 * [Python](CatSim-Python-setup)
 
 ## How to run a simulation
