@@ -16,7 +16,7 @@ The X-ray-based cancer imaging simulation toolkit (XCIST) project is supported b
 This toolkit includes software developed by Members of the Geant4 Collaboration ( http://cern.ch/geant4 ). Specifically it builds on the X-ray attenuation cross-sections produced by Geant4.
 
 ## What is XCIST ? What is CatSim ?
-The open-source XCIST project for X-ray-based cancer imaging aims to develop a simulation tool (CatSim) for accurate simulation of the X-ray and CT imaging process, including state-of-the-art CT reconstruction algorithms, detailed and realistic digital representations of patients (“phantoms”) with and without realistic tumors, and a dose estimation tool.
+The open-source XCIST project for X-ray-based cancer imaging aims to develop a simulation tool (CatSim) for accurate simulation of the X-ray and CT imaging process, including state-of-the-art CT reconstruction algorithms, detailed and realistic digital representations of patients (“phantoms”) with and without realistic tumors, and a dose estimation tool. More details in our publication: https://doi.org/10.1088/1361-6560/ac9174
 
 The simulation software contained within XCIST is a new, Python version of CatSim. CatSim stands for “computer assisted tomography simulator”. CatSim is software for simulating X-ray projections, including those for computed tomography (CT). CatSim is a simple customizable set of functions that incorporates many of the physical phenomena underlying X-ray projection formation. Its flexibility allows the user to define new features and components, resulting in an improvement and enlargement of its main purposes.
 The reconstruction software is developed by Dr. Hengyong Yu and team (University of Massachusetts Lowell).
