@@ -76,7 +76,7 @@ phantom.centerOffset = [0, 0, 0]                  # offset of phantom center rel
 
 #* Geometric and energy sampling
 physics.energyCount = 12
-physics.monochromatic = -1
+physics.monochromatic = -1 # monochromatic energy in kVp. if negative, means polychromatic.
 physics.colSampleCount = 2
 physics.rowSampleCount = 2
 physics.srcXSampleCount = 2
