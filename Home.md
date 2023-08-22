@@ -35,6 +35,7 @@ If you are not using the executable, install Python and setup an IDE.
 
 ## How to install CatSim
 * [Python](CatSim-Python-setup)
+* `pip install gecatsim`
 
 ## How to run a simulation
 Create a Python script that specifies your simulation experiment. In the following examples, the file is named my_experiment.py. (You can create multiple uniquely-named scripts and invoke them as below). For more details, please see:
