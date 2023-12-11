@@ -1,4 +1,4 @@
-## Welcome to the XCIST Wiki!
+## Welcome to the XCIST Wiki! 
 * [Acknowledgements](https://github.com/xcist/documentation/wiki#Acknowledgements)
 * [The software license](https://github.com/xcist/code/blob/master/LICENSE)
 * [What is XCIST ? What is CatSim ?](https://github.com/xcist/documentation/wiki#what-is-xcist--what-is-catsim-)
