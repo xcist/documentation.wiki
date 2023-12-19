@@ -38,6 +38,14 @@ If you are not using the executable, install Python and setup an IDE.
 * [Python](CatSim-Python-setup)
 * `pip install gecatsim`
 
+## Getting started
+The gecatsim/examples directory contains several sample programs that you can experiment with. To run any of them, you can 
+* Double-click on the icon. Alternatively, right click on the icon and choose Run.
+* To run from the command line, you can specify the name of the program, e.g.:
+```
+python Sim_Sample.py
+```
+
 ## How to run a simulation
 Create a Python script that specifies your simulation experiment. In the following examples, the file is named my_experiment.py. (You can create multiple uniquely-named scripts and invoke them as below). For more details, please see:
 * [Define a simulation experiment](https://github.com/xcist/documentation/wiki/Define-a-simulation-experiment)
@@ -49,10 +57,4 @@ To run the experiment using the installed Python version of CatSim, type (in a P
 ```
 python my_experiment.py
 ```
-## Getting started
-The gecatsim/examples directory contains several sample programs that you can experiment with. To run any of them, you can 
-* Double-click on the icon. Alternatively, right click on the icon and choose Run.
-* To run from the command line, you can specify the name of the program, e.g.:
-```
-python Sim_Sample.py
-```
+
