@@ -7,7 +7,7 @@ You can download the software as Python code and associated data files, via git.
 
 If you're familiar with git, use:
 ```
-git clone https://github.com/xcist/CatSim.git
+git clone https://github.com/xcist/main.git
 ```
 
 If you're unfamiliar with git, you might find the [GitHub Desktop](Installing-GitHub-Desktop-for-Windows) helpful.
