@@ -27,7 +27,7 @@ XCIST represents an important first step toward the creation of a virtual platfo
 
 ## System requirements
 The pre-built executable runs on Windows 7 and Windows 10 64-bit.
-The pre-built libraries that are called from python run on Windows 7, Windows 10 64-bit and Linux 64-bit.
+The pre-built libraries that are called from python run on Windows 7, Windows 10 64-bit, Linux 64-bit, and Mac OS (x86-64).
 CatSim uses Python3 syntax.
 
 If you are not using the executable, install Python and setup an IDE.
@@ -47,4 +47,11 @@ To run the experiment using the CatSim executable (on Windows only), see [Tips a
 To run the experiment using the installed Python version of CatSim, type (in a Python command window):
 ```
 python my_experiment.py
+```
+## Where to start
+The gecatsim/examples directory contains several sample programs that you can experiment with. To run any of them, you can 
+* Double-click on the icon. Alternatively, right click on the icon and choose Run.
+* To run from the command line, you can specify the name of the program, e.g.:
+```
+python Sim_Sample.py
 ```
