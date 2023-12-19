@@ -1,9 +1,9 @@
 ## Download the CatSim Python code
 _(not required if you only use the executable version)_
 
-_(Supported OS: Windows 7 and Windows 10 64-bit; Linux 64-bit)._
+_(Supported OS: Windows 7 and Windows 10 64-bit; Linux 64-bit, Mac OS 13.5)._
 
-You can download the software as Python code and associated data files, via git. 
+You can download the software as Python code and associated data files via git. 
 
 If you're familiar with git, use:
 ```
@@ -61,6 +61,15 @@ If you don't have administrator rights on the account, you can try:
 ```
 pip install . --user --use-feature=in-tree-build
 ```
+
+### Option 3 - Install directly from PyPI server
+CatSim is now hosted on the PyPI server at https://pypi.org/project/gecatsim/.
+To install it on your computer, it is recommended to create a virtual environment and then run this command:
+```
+pip install gecatsim
+```
+
+
 ## Test CatSim
 
 Run one or more of the example programs to confirm that you have the python dependencies setup correctly.
@@ -118,6 +127,11 @@ If you are using the command-line, rebuild catsim before rerunning. This will up
 pip install . --use-feature=in-tree-build
 ```
 
+If you are using the PyPI installation, you can run this command to upgrade:
+```
+pip install -U gecatsim
+```
+
 If you have changes to share back to GitHub, create a branch and the submit a GitHub pull request.
 Please increment the version in setup.py and catsim/__init__.py.
 
@@ -142,7 +156,7 @@ The .catsim file can also be placed in the user's home directory.
 If you write your own python script, you can also call the add_search_path function with code like:
 
 ```python
-import catsim as xc
+import gecatsim as xc
 ##--------- Initialize
 my_path = xc.pyfiles.CommonTools.my_path
 # add any additional search directories
