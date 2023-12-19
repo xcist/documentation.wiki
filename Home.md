@@ -4,6 +4,7 @@
 * [What is XCIST ? What is CatSim ?](https://github.com/xcist/documentation/wiki#what-is-xcist--what-is-catsim-)
 * [Software release note](Release-Note)
 * [How to install CatSim](https://github.com/xcist/documentation/wiki#how-to-install-catsim)
+* [Getting started](https://github.com/xcist/documentation/wiki#getting-started)
 * [How to run a simulation](https://github.com/xcist/documentation/wiki#how-to-run-a-simulation)
 * [About us](https://xcist.github.io/documentation/Developers.html)
 * [Publications and citing](https://xcist.github.io/documentation/Publications-about-XCIST-and-citing-XCIST.html)
@@ -48,7 +49,7 @@ To run the experiment using the installed Python version of CatSim, type (in a P
 ```
 python my_experiment.py
 ```
-## Where to start
+## Getting started
 The gecatsim/examples directory contains several sample programs that you can experiment with. To run any of them, you can 
 * Double-click on the icon. Alternatively, right click on the icon and choose Run.
 * To run from the command line, you can specify the name of the program, e.g.:
