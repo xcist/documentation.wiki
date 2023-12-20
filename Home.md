@@ -6,6 +6,7 @@
 * [How to install CatSim](https://github.com/xcist/documentation/wiki#how-to-install-catsim)
 * [Getting started](https://github.com/xcist/documentation/wiki#getting-started)
 * [How to run a simulation](https://github.com/xcist/documentation/wiki#how-to-run-a-simulation)
+* [FAQ](https://github.com/xcist/documentation/wiki#faq)
 * [About us](https://xcist.github.io/documentation/Developers.html)
 * [Publications and citing](https://xcist.github.io/documentation/Publications-about-XCIST-and-citing-XCIST.html)
 
@@ -58,3 +59,7 @@ To run the experiment using the installed Python version of CatSim, type (in a P
 python my_experiment.py
 ```
 
+## FAQ
+
+1. Does CatSim work on an Apple M1 computer?
+* The pre-compiled lib_catsim_macos.so is for Apple x86_64 (Intel CPU). For the Apple M1, you will need to compile the library on your M1 computer. You can do so by using the MakeMacOS makefile in the gecatsim/clib_build directory.
