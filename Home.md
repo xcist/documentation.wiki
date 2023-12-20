@@ -39,7 +39,7 @@ If you are not using the executable, install Python and setup an IDE.
 * `pip install gecatsim`
 
 ## Getting started
-The gecatsim/examples directory contains several sample programs that you can experiment with. To run any of them, you can 
+The gecatsim/examples directory contains several sample programs that you can experiment with. These files are designed to facilitate the execution of simulation experiments. You can utilize these scripts as a starting point for your experiments, taking advantage of predefined elements and structures. (For more details on how to define the simulation experiments, see the next section below.) To run any of them, you can 
 * Double-click on the icon. Alternatively, right click on the icon and choose Run.
 * To run from the command line, you can specify the name of the program, e.g.:
 ```
