@@ -1,0 +1,1 @@
+Unit tests can be found in the gecatsim/tests directory. There are two separate sub-directories named test_catsim and test_recon.
