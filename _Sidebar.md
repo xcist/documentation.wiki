@@ -13,3 +13,5 @@
 [Viewing XCIST image files using ImageJ](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ)
 
 [Tips and Tricks](https://github.com/xcist/documentation/wiki/Tips-and-Tricks)
+
+[Unit tests](https://github.com/xcist/documentation/wiki/Unit-tests)
