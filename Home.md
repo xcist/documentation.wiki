@@ -32,10 +32,12 @@ The pre-built executable runs on Windows 7 and Windows 10 64-bit.
 The pre-built libraries that are called from python run on Windows 7, Windows 10 64-bit, Linux 64-bit, and Mac OS (x86-64).
 CatSim uses Python3 syntax.
 
-If you are not using the executable, install Python and setup an IDE.
-* [Python setup](Python-setup)
+## You will need to:
+* [Setup Python environment](Python-setup)
+* [Install CatSim Python package](Python-setup)
+* (Optional) [Setup Python IDE](Python-setup)
 
-## How to install CatSim
+### How to install CatSim Python package
 * In your Python environment, run<br>
 `pip install gecatsim`
 * Alternatively, for more advanced users: [CatSim-Python-setup](CatSim-Python-setup)
