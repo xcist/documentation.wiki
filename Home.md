@@ -34,7 +34,7 @@ CatSim uses Python3 syntax.
 
 ## You will need to:
 * [Setup Python environment](Python-setup)
-* [Install CatSim Python package](Python-setup)
+* [Install CatSim Python package](How-to-install-CatSim-Python-package)
 * (Optional) [Setup Python IDE](Python-setup)
 
 ### How to install CatSim Python package
