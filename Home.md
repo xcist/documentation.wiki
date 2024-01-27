@@ -32,15 +32,10 @@ The pre-built executable runs on Windows 7 and Windows 10 64-bit.
 The pre-built libraries that are called from python run on Windows 7, Windows 10 64-bit, Linux 64-bit, and Mac OS (x86-64).
 CatSim uses Python3 syntax.
 
-## You will need to:
+## How to install CatSim:
 * [Setup Python environment](Python-setup)
 * [Install CatSim Python package](How-to-install-CatSim-Python-package)
-* (Optional) [Setup Python IDE](Python-setup)
-
-### How to install CatSim Python package
-* In your Python environment, run<br>
-`pip install gecatsim`
-* Alternatively, for more advanced users: [CatSim-Python-setup](CatSim-Python-setup)
+* (Optional) [Setup Python IDE](CatSim-Python-setup)
 
 ## Getting started
 The gecatsim/examples directory contains several sample programs that you can experiment with. These files are designed to facilitate the execution of simulation experiments. You can utilize these scripts as a starting point for your experiments, taking advantage of predefined elements and structures. (For more details on how to define the simulation experiments, see the next section below.) To run any of them, you can 
