@@ -15,7 +15,12 @@ If you're unfamiliar with git, you might find the [GitHub Desktop](Installing-Gi
 ## Setup CatSim
 Choose one of the following options to setup your CatSim project. This should be the setup that you plan to work in for running CatSim.
 
-### Option 1 - CatSim installation - PyCharm
+### Option 1a - VSCode (Visual Studio Code)
+* Install VSCode: https://code.visualstudio.com/download
+* Open VSCode, install Python Extensions
+* Open your Python file in VSCode, from the bottom right, select your Python interpreter
+
+### Option 1b - PyCharm
 * From the CatSim directory, create a new PyCharm project. 
 * When prompted that files exist in the directory, choose "Create from existing sources"
 
