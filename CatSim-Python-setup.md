@@ -1,26 +1,9 @@
-## Download the CatSim Python code
-_(not required if you only use the executable version)_
-
-_(Supported OS: Windows 7 and Windows 10 64-bit; Linux 64-bit, Mac OS 13.5)._
-
-You can download the software as Python code and associated data files via git. 
-
-If you're familiar with git, use:
-```
-git clone https://github.com/xcist/main.git
-```
-
-If you're unfamiliar with git, you might find the [GitHub Desktop](Installing-GitHub-Desktop-for-Windows) helpful.
-
-## Setup CatSim
-Choose one of the following options to setup your CatSim project. This should be the setup that you plan to work in for running CatSim.
-
-### Option 1a - VSCode (Visual Studio Code)
+## Option 1 - VSCode (Visual Studio Code)
 * Install VSCode: https://code.visualstudio.com/download
 * Open VSCode, install Python Extensions
 * Open your Python file in VSCode, from the bottom right, select your Python interpreter
 
-### Option 1b - PyCharm
+## Option 2 - PyCharm
 * From the CatSim directory, create a new PyCharm project. 
 * When prompted that files exist in the directory, choose "Create from existing sources"
 
@@ -53,33 +36,11 @@ When the packages have all been installed the list of packages will look like:
 
 ![pycharm-installed-catsim-dependencies.png](./images/pycharm-installed-catsim-dependencies.png)
 
-### Option 2 - CatSim installation - Command line
-See https://packaging.python.org/en/latest/tutorials/installing-packages/ for more details about installing packages from the command-line.
-
-If you are behind a corporate firewall, you may need to add proxy variable arguments on the pip install command-line.
-
-In a Python command window, navigate to the CatSim directory and type:
-```
-pip install . --use-feature=in-tree-build
-```
-If you don't have administrator rights on the account, you can try:
-```
-pip install . --user --use-feature=in-tree-build
-```
-
-### Option 3 - Install directly from PyPI server
-CatSim is now hosted on the PyPI server at https://pypi.org/project/gecatsim/.
-To install it on your computer, it is recommended to create a virtual environment and then run this command:
-```
-pip install gecatsim
-```
-
-
 ## Test CatSim
 
 Run one or more of the example programs to confirm that you have the python dependencies setup correctly.
 
-### Option 1 - Pycharm
+### Option 1 - IDE (e.g., Pycharm)
 
 * Right click on the ```examples/Sim_Sample.py``` file and click Run 'Sim_Sample'.
 
