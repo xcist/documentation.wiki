@@ -4,6 +4,7 @@
 * Open your Python file in VSCode, from the bottom right, select your Python interpreter
 
 ## Option 2 - PyCharm
+* Download from [https://www.jetbrains.com/pycharm/](https://www.jetbrains.com/pycharm/). After downloading, follow [Setting up Pycharm](Pycharm-setup) to set up your environment.
 * From the CatSim directory, create a new PyCharm project. 
 * When prompted that files exist in the directory, choose "Create from existing sources"
 
