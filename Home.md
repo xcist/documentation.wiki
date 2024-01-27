@@ -35,7 +35,7 @@ CatSim uses Python3 syntax.
 ## How to install CatSim:
 * [Setup Python environment](Python-setup)
 * [Install CatSim Python package](How-to-install-CatSim-Python-package)
-* (Optional) [Setup Python IDE](CatSim-Python-setup)
+* (Optional) [Setup Python IDE](CatSim-Python-IDE-setup)
 
 ## Getting started
 The gecatsim/examples directory contains several sample programs that you can experiment with. These files are designed to facilitate the execution of simulation experiments. You can utilize these scripts as a starting point for your experiments, taking advantage of predefined elements and structures. (For more details on how to define the simulation experiments, see the next section below.) To run any of them, you can 
