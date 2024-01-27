@@ -33,7 +33,7 @@ The pre-built libraries that are called from python run on Windows 7, Windows 10
 CatSim uses Python3 syntax.
 
 ## How to install CatSim:
-* [Setup Python environment](Python-setup)
+* [Setup Python environment](Python-environment-setup)
 * [Install CatSim Python package](How-to-install-CatSim-Python-package)
 * (Optional) [Setup Python IDE](CatSim-Python-IDE-setup)
 
