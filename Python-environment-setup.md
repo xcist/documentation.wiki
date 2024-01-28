@@ -1,6 +1,4 @@
-
-#### Python setup _(not required if you only use the executable version)_
-
+_(not required if you only use the executable version)_<br><br>
 **Minimum needs:** A Python 3 distribution, such as:
 
 * Python standard version: [https://www.python.org/downloads/](https://www.python.org/downloads/).  We recommend using Python 3.7 or later.  
