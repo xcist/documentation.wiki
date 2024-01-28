@@ -1,7 +1,7 @@
 ## Option 1 - VSCode (Visual Studio Code)
 * Install VSCode: https://code.visualstudio.com/download
 * Open VSCode, install Python Extensions
-* Open your Python file in VSCode, from the bottom right, select your Python interpreter
+* When you open your Python file in VSCode, from the bottom right, select your Python interpreter
 
 ## Option 2 - PyCharm
 * Download from [https://www.jetbrains.com/pycharm/](https://www.jetbrains.com/pycharm/). After downloading, follow [Setting up Pycharm](Pycharm-setup) to set up your environment.
