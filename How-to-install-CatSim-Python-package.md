@@ -1,4 +1,4 @@
-## Option 1: Install directly from PyPI server
+## Option 1: Install by "pip install" command (directly from PyPI server)
 ####  In your Python command line window or console, run<br>
 `pip install gecatsim`
 <br><br>
