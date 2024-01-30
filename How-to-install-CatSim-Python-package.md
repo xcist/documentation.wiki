@@ -3,6 +3,8 @@
 `pip install gecatsim`
 <br><br>
 
+Note: If you are installing this while behind a company firewall, you might need to specify your company proxy information to the pip command using the "--proxy" option, e.g., pip --proxy <http://your-company-proxy-info> install gecatsim. Ask your IT for your proxy information.
+
 ## Option 2 (for developers): Get source code from GitHub.com
 _(Supported OS: Windows 7 and Windows 10 64-bit; Linux 64-bit, Mac OS 13.5)._
 #### 1. Set up [Git](https://docs.github.com/en/get-started/getting-started-with-git/set-up-git) (skip if you already have Git)
