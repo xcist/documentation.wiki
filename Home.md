@@ -7,7 +7,6 @@
 * [Getting started](https://github.com/xcist/documentation/wiki#getting-started)
 * [How to run a simulation](https://github.com/xcist/documentation/wiki#how-to-run-a-simulation)
 * [FAQ](https://github.com/xcist/documentation/wiki#faq)
-* [About us](https://xcist.github.io/documentation/Developers.html)
 * [Publications and citing](https://github.com/xcist/documentation/wiki/Publications-and-citing)
 
 ***
