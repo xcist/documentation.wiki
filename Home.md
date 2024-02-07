@@ -1,6 +1,6 @@
 ## Welcome to the XCIST Wiki! 
 * [Acknowledgements](https://github.com/xcist/documentation/wiki#Acknowledgements)
-* [The software license](https://github.com/xcist/code/blob/master/LICENSE)
+* [Software license](https://github.com/xcist/code/blob/master/LICENSE)
 * [What is XCIST? What is CatSim?](https://github.com/xcist/documentation/wiki#what-is-xcist-what-is-catsim)
 * [Software release note](Release-Note)
 * [How to install CatSim](https://github.com/xcist/documentation/wiki#how-to-install-catsim)
