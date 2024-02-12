@@ -5,37 +5,6 @@
 
 ## Option 2 - PyCharm
 * Download from [https://www.jetbrains.com/pycharm/](https://www.jetbrains.com/pycharm/). After downloading, follow [Setting up Pycharm](Pycharm-setup) to set up your environment.
-* From the CatSim directory, create a new PyCharm project. 
-* When prompted that files exist in the directory, choose "Create from existing sources"
-
-![pycharm-existing-directory.png](./images/pycharm-existing-directory.png)
-
-#### Add python packages
-* Install the following public python packages:
-  * numpy
-  * scipy
-  * matplotlib
-
-* Under the File menu, select Settings.  
-* In the Settings dialog, expand the "Project:<name>" section and click on Project Interpreter.
-
-![pycharm-setup-interpreter.png](./images/pycharm-setup-interpreter.png)
-
-* You will see a list of Python packages which initially may include only pip and setuptools.
-* Click the + on the right to add a package.  The Available Packages dialog displays.
-
-![pycharm-install-packages.png](./images/pycharm-install-packages.png)
-
-* Find the package you need (e.g. numpy) in the list by scrolling or by typing its name in the search bar.
-* Click the Install Package button.
-* Repeat for each package. You do not need to wait for the previous one to finish.
-* You can close the Available Packages dialog.
-* There may be a short delay while the requested packages and any of its dependencies are loaded.  It should soon appear on the list of packages.
-* Click OK on the settings dialog.
-
-When the packages have all been installed the list of packages will look like:
-
-![pycharm-installed-catsim-dependencies.png](./images/pycharm-installed-catsim-dependencies.png)
 
 ## Test CatSim
 
