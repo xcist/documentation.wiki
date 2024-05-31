@@ -89,3 +89,15 @@ MA HAJOMAR, NN ALHRBI… - Chelonian Research …, 2022 - acgpublishing.com
 
 [Improving proton therapy planning with photon-counting spectral computed tomography](https://www.diva-portal.org/smash/record.jsf?pid=diva2:1766559)
 K Larsson - 2023 - diva-portal.org
+
+[Xcist—an open access x-ray/ct simulation toolkit](https://iopscience.iop.org/article/10.1088/1361-6560/ac9174/meta)
+[M Wu](https://scholar.google.com/citations?user=OVxiJhUAAAAJ&hl=en&oi=sra), P FitzGerald, [J Zhang](https://scholar.google.com/citations?user=Yl0AHP4AAAAJ&hl=en&oi=sra), [WP Segars](https://scholar.google.com/citations?user=bO6W8PgAAAAJ&hl=en&oi=sra)… - Physics in Medicine …, 2022 - iopscience.iop.org
+
+[Spectral calibration of photon‐counting detectors at high photon flux](https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.15942)
+[EY Sidky](https://scholar.google.com/citations?user=78_u7kUAAAAJ&hl=en&oi=sra), ER Paul, [T Gilat‐Schmidt](https://scholar.google.com/citations?user=82zHogEAAAAJ&hl=en&oi=sra), X Pan - Medical physics, 2022 - Wiley Online Library
+
+[High-energy X-ray spectrum reconstruction: solving the inverse problem from optimized multi-material transmission measurements](https://arxiv.org/abs/2307.06204)
+A Walker, A Friou, K Ginsburger - arXiv preprint arXiv:2307.06204, 2023 - arxiv.org
+
+[Validation and study of different parameters in the simulation of diagnostic X-ray spectra using the MCNPX code](https://bjrs.org.br/revista/index.php/revista/article/view/2119)
+KCW Consatti, [WS Santos](https://scholar.google.com/citations?user=YNV_bv0AAAAJ&hl=en&oi=sra), JVB Valença… - Brazilian Journal of …, 2023 - bjrs.org.br
