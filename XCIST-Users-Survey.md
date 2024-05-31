@@ -14,7 +14,7 @@ Q2. Institute name
 Q3. How many CatSim users are you representing? (including yourself but excluding team members who also take this survey)
 
 Q4. Your position (multiple choice)
-Undergraduate student
+* Undergraduate student
 * Graduate student
 * Postdoc
 * Professor
