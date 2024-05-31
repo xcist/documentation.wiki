@@ -20,10 +20,7 @@ Z Yin, [P Wu](https://scholar.google.com/citations?user=rqVKrwYAAAAJ&hl=en&oi=sr
 
 [Photon-counting CT using a Conditional Diffusion Model for Super-resolution and Texture-preservation](https://arxiv.org/abs/2402.16212)
 [C Wiedeman](https://scholar.google.com/citations?user=LHxYDBgAAAAJ&hl=en&oi=sra), [C Niu](https://scholar.google.com/citations?user=aoud5NgAAAAJ&hl=en&oi=sra), [M Li](https://scholar.google.com/citations?user=Xb9Bp2oAAAAJ&hl=en&oi=sra), [B De Man](https://scholar.google.com/citations?user=ATJT5oUAAAAJ&hl=en&oi=sra), [JS Maltz](https://scholar.google.com/citations?user=nLDzUGUAAAAJ&hl=en&oi=sra)… - arXiv preprint arXiv …, 2024 - arxiv.org
-96 days ago - Ultra-high resolution images are desirable in photon counting CT (PCCT), but
-resolution is physically limited by interactions such as charge sharing. Deep learning is a …
-[Save](javascript:void(0)) [Cite](javascript:void(0)) [Related articles](https://scholar.google.com/scholar?q=related:oVzuO_lJSUsJ:scholar.google.com/&scioq=&hl=en&scisbd=2&as_sdt=5,33&sciodt=0,33) [All 2 versions](https://scholar.google.com/scholar?cluster=5424948560945634465&hl=en&scisbd=2&as_sdt=5,33&sciodt=0,33) 
-[PDF] arxiv.org
+
 [MACE CT Reconstruction for Modular Material Decomposition from Energy Resolving Photon-Counting Data](https://arxiv.org/abs/2402.00967)
 NM Jadue, [M Nagare](https://scholar.google.com/citations?user=erf-KAQAAAAJ&hl=en&oi=sra), [JS Maltz](https://scholar.google.com/citations?user=nLDzUGUAAAAJ&hl=en&oi=sra), [GT Buzzard](https://scholar.google.com/citations?user=pwAeFV4AAAAJ&hl=en&oi=sra)… - arXiv preprint arXiv …, 2024 - arxiv.org
 
