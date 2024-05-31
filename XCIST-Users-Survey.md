@@ -7,9 +7,9 @@ The XCIST users' survey results are shown in the following graph:
 
 The survey questions are listed below, for reference:
 
-Q1. First and last name:
+Q1. First and last name
 
-Q2. Institute name:
+Q2. Institute name
 
 Q3. How many CatSim users are you representing? (including yourself but excluding team members who also take this survey)
 
@@ -23,7 +23,7 @@ Undergraduate student
 * Other (Please specify)
 
 Q5. Clinical CT applications of your research (multiple choice)
-Onco* logy
+* Oncology
 * Cardiology
 * Neurology
 * Musculoskeletal
