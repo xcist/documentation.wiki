@@ -47,3 +47,45 @@ M Larsson - 2023 - diva-portal.org
 
 [Improving proton therapy planning with photon-counting spectral computed tomography](https://www.diva-portal.org/smash/record.jsf?pid=diva2:1766559)
 K Larsson - 2023 - diva-portal.org
+
+[Pds-mar: a fine-grained projection-domain segmentation-based metal artifact reduction method for intraoperative cbct images with guidewires](https://iopscience.iop.org/article/10.1088/1361-6560/ad00fc/meta)
+T Lyu, [Z Wu](https://scholar.google.com/citations?user=ZPr_A2QAAAAJ&hl=en&oi=sra), [G Ma](https://scholar.google.com/citations?user=6pAv8aUAAAAJ&hl=en&oi=sra), C Jiang, X Zhong, [Y Xi](https://scholar.google.com/citations?user=mwt3vBwAAAAJ&hl=en&oi=sra)… - Physics in Medicine …, 2023 - iopscience.iop.org
+
+[Pediatric evaluations for deep learning CT denoising](https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.16901)
+[BJ Nelson](https://scholar.google.com/citations?user=Z_FIdEUAAAAJ&hl=en&oi=sra), P Kc, [A Badal](https://scholar.google.com/citations?user=VpX_U04AAAAJ&hl=en&oi=sra), L Jiang, SC Masters… - Medical …, 2024 - Wiley Online Library
+
+[Virtual cone-beam computed tomography simulator with human phantom library and its application to the elemental material decomposition](https://www.sciencedirect.com/science/article/pii/S1120179723001254)
+T Shimomura, D Fujiwara, Y Inoue, A Takeya, T Ohta… - Physica Medica, 2023 - Elsevier
+
+[Development, validation, and simplification of a scanner‐specific CT simulator](https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.16679)
+[SAM Tunissen](https://scholar.google.com/citations?user=84nF_YwAAAAJ&hl=en&oi=sra), LJ Oostveen, [N Moriakov](https://scholar.google.com/citations?user=iTVHO5oAAAAJ&hl=en&oi=sra)… - Medical …, 2024 - Wiley Online Library
+
+[Deep-silicon photon-counting x-ray projection denoising through reinforcement learning](https://content.iospress.com/articles/journal-of-x-ray-science-and-technology/xst230278)
+[MS Tanveer](https://scholar.google.com/citations?user=r7_LAU8AAAAJ&hl=en&oi=sra), [C Wiedeman](https://scholar.google.com/citations?user=LHxYDBgAAAAJ&hl=en&oi=sra), [M Li](https://scholar.google.com/citations?user=Xb9Bp2oAAAAJ&hl=en&oi=sra), [Y Shi](https://scholar.google.com/citations?user=rJxOiJEAAAAJ&hl=en&oi=sra)… - Journal of X-Ray …, 2024 - content.iospress.com
+
+[Development and tuning of models for accurate simulation of CT spatial resolution using CatSim](https://iopscience.iop.org/article/10.1088/1361-6560/ad2122/meta)
+[J Zhang](https://scholar.google.com/citations?user=Yl0AHP4AAAAJ&hl=en&oi=sra), [M Wu](https://scholar.google.com/citations?user=OVxiJhUAAAAJ&hl=en&oi=sra), P FitzGerald, S Araujo… - Physics in Medicine & …, 2024 - iopscience.iop.org
+
+[Photon-counting CT using a Conditional Diffusion Model for Super-resolution and Texture-preservation](https://arxiv.org/abs/2402.16212)
+[C Wiedeman](https://scholar.google.com/citations?user=LHxYDBgAAAAJ&hl=en&oi=sra), [C Niu](https://scholar.google.com/citations?user=aoud5NgAAAAJ&hl=en&oi=sra), [M Li](https://scholar.google.com/citations?user=Xb9Bp2oAAAAJ&hl=en&oi=sra), [B De Man](https://scholar.google.com/citations?user=ATJT5oUAAAAJ&hl=en&oi=sra), [JS Maltz](https://scholar.google.com/citations?user=nLDzUGUAAAAJ&hl=en&oi=sra)… - arXiv preprint arXiv …, 2024 - arxiv.org
+
+[A Dual-Energy Metal Artifact Redcution Method for DECT Image Reconstruction](https://ieeexplore.ieee.org/abstract/document/10340221/)
+T Lyu, [W Zhao](https://scholar.google.com/citations?user=DVWGOJsAAAAJ&hl=en&oi=sra), W Gao, J Zhu, [Y Xi](https://scholar.google.com/citations?user=mwt3vBwAAAAJ&hl=en&oi=sra)… - 2023 45th Annual …, 2023 - ieeexplore.ieee.org
+
+[Coronary Atherosclerotic Plaque Characterization with Photon-counting CT: a Simulation-based Feasibility Study](https://arxiv.org/abs/2312.01566)
+[M Li](https://scholar.google.com/citations?user=Xb9Bp2oAAAAJ&hl=en&oi=sra), [M Wu](https://scholar.google.com/citations?user=OVxiJhUAAAAJ&hl=en&oi=sra), [J Pack](https://scholar.google.com/citations?user=OOj3kBcAAAAJ&hl=en&oi=sra), [P Wu](https://scholar.google.com/citations?user=rqVKrwYAAAAJ&hl=en&oi=sra), [B De Man](https://scholar.google.com/citations?user=ATJT5oUAAAAJ&hl=en&oi=sra), [A Wang](https://scholar.google.com/citations?user=-YkSTCkAAAAJ&hl=en&oi=sra)… - arXiv preprint arXiv …, 2023 - arxiv.org
+
+[CT metal artifacts simulation under x-ray total absorption](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13072/130720Z/CT-metal-artifacts-simulation-under-x-ray-total-absorption/10.1117/12.3023491.short)
+M Shutov, M Gilmanov, [D Polevoy](https://scholar.google.com/citations?user=vmYuYHIAAAAJ&hl=en&oi=sra)… - … on Machine Vision …, 2024 - spiedigitallibrary.org
+
+[Proton-stopping power ratio prediction using photon-counting computed tomography and deep learning](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12925/129252P/Proton-stopping-power-ratio-prediction-using-photon-counting-computed-tomography/10.1117/12.3006363.short)
+K Larsson, D Hein, R Huang, D Collin… - … 2024: Physics of …, 2024 - spiedigitallibrary.org
+
+[Segmentation of x-ray images using deep learning trained on synthetic data](https://www.diva-portal.org/smash/record.jsf?pid=diva2:1768414)
+M Larsson - 2023 - diva-portal.org
+
+[COMPREHENSIVE ANALYSIS OF IMPORTANCE OF X-RAY INTERACTIONS WITH MATTER IN DIAGNOSTIC EXAMINATIONS](http://acgpublishing.com/index.php/CCB/article/view/388)
+MA HAJOMAR, NN ALHRBI… - Chelonian Research …, 2022 - acgpublishing.com
+
+[Improving proton therapy planning with photon-counting spectral computed tomography](https://www.diva-portal.org/smash/record.jsf?pid=diva2:1766559)
+K Larsson - 2023 - diva-portal.org
