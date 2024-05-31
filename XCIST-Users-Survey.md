@@ -33,10 +33,10 @@ Survey questions are listed below, for reference:
 
 
 
+
 **How useful/impactful would each of the following CatSim/XCIST new features be for you?**
 
-The XCIST users' survey results are shown in the following graph:
-
+The XCIST users' survey results for this question are shown in the following graph:
 
 ![XCIST_User_Survey_2](https://github.com/xcist/documentation/assets/158295876/24ec7287-b5c6-4b67-91be-75d634b4afe7)
 
@@ -64,10 +64,65 @@ The XCIST users' survey results are shown in the following graph:
 1. Realistic CT scanner models across multiple vendors
 1. Other (Please specify)
 
+
 **What barriers are preventing you from using CatSim/XCIST, if any? (e.g., software license, coding language)**
+
+Summary of the responses are as following:
+
+Difficulties
+Lack of user-friendly tutorials and documentation.
+* Difficulty in learning to use the code, especially for short-term interns.
+* Obscure documentation.
+* Time-consuming to get started.
+* Challenging to compile the code.
+
+Usability
+* Needs a more comprehensive documentation that explains various variables and how they affect the generated data.
+* It would be helpful if it were easier to discover capabilities.
+
+Functionality
+* Lacks features like helical reconstruction methods.
+* Potential gap between the actual CT system and CatSim.
+
+Performance
+* The CPU-based version is very slow.
+
+Other answers
+* More examples, simulations and training resources.
+* Hardware acceleration for faster simulations.
+* Porting more features from the proprietary version to the open-source version.
+
+
 
 **Do you have any other suggestions for CatSim/XCIST?**
 
+Summary of the suggestions are as following:
 
+Usability
+* Make CatSim user friendly with minimal coding required. 
+* Create video tutorials to teach people how to use CatSim.
+* Develop a user interface (UI) using AppDesigner from Matlab.
+* Provide more detailed descriptions of configuration parameters.
+* Create a database of archived simulation setups.
+
+Functionality
+* Expand CatSim's capabilities to include simulating tissue/organ motion and angiogenesis/neovacularization related to anthrosclerosis and/or neoplasma.
+* Add a GPU-powered monte-carlo capability and embrace large scale distributed computing.
+* Develop next generation CT scanner modeling and validate these scanner models with actual experimental data.
+* Include tomosythesis recon.
+* Add more photon interaction processes.
+
+Documentation
+* Improve documentation with more examples and detailed instructions.
+* Create a link from the GitHub repository to "marketing material" (publications describing use cases, web page highlighting its use wish pictures, etc.) Performance
+* Improve speed by making CatSim more modular and by prioritizing hardware.
+* acceleration/parallelization/GPU computational capabilities.
+
+Open Source
+* Integrate algorithms developed by various non-computer science engineers/researchers into one code base.
+
+Other
+* Run CatSim on a cloud system. 
+* Develop an interface to large models and foundation models.
 
 
