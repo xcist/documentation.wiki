@@ -67,7 +67,7 @@ The XCIST users' survey results for this question are shown in the following gra
 
 **What barriers are preventing you from using CatSim/XCIST, if any? (e.g., software license, coding language)**
 
-Summary of the responses are as following:
+Summary of the responses are as follows:
 
 Difficulties
 Lack of user-friendly tutorials and documentation.
@@ -96,7 +96,7 @@ Other answers
 
 **Do you have any other suggestions for CatSim/XCIST?**
 
-Summary of the suggestions are as following:
+Summary of the suggestions are as follows:
 
 Usability
 * Make CatSim user friendly with minimal coding required. 
