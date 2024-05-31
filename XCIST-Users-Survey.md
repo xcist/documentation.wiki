@@ -1,5 +1,3 @@
-# XCIST Users Survey Results
-
 The XCIST users' survey results are shown in the following graph.
 
 
