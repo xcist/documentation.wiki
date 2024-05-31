@@ -9,7 +9,7 @@ M Shutov, M Gilmanov, [D Polevoy](https://scholar.google.com/citations?user=vmYu
 [Iodine K-edge imaging in photon counting CT through multiple two-basis decompositions and deep learning](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12925/129252T/Iodine-K-edge-imaging-in-photon-counting-CT-through-multiple/10.1117/12.3006727.short)
 [SSM Tehrani](https://scholar.google.com/citations?user=_JTm6JAAAAAJ&hl=en&oi=sra), K Larsson, F Grönberg… - … 2024: Physics of …, 2024 - spiedigitallibrary.org
 
-Deep-learning-based motion artifact reduction for photon-counting spectral cardiac CT
+[Deep-learning-based motion artifact reduction for photon-counting spectral cardiac CT](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12925/1292507/Deep-learning-based-motion-artifact-reduction-for-photon-counting-spectral/10.1117/12.3006362.short)
 R Huang, K Larsson… - Medical Imaging 2024 …, 2024 - spiedigitallibrary.org
 
 [Proton-stopping power ratio prediction using photon-counting computed tomography and deep learning](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12925/129252P/Proton-stopping-power-ratio-prediction-using-photon-counting-computed-tomography/10.1117/12.3006363.short)
