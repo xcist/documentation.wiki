@@ -1,7 +1,5 @@
 XCIST citations can be found in the following links:
 
-XCIST citations can be found in the following links:
-
 1. [Deep learning for tomographic image reconstruction](https://www.nature.com/articles/s42256-020-00273-z.)
 [G Wang](https://scholar.google.com/citations?user=pjK2mQwAAAAJ&hl=en&oi=sra), [JC Ye](https://scholar.google.com/citations?user=HNMjoNEAAAAJ&hl=en&oi=sra), [B De Man](https://scholar.google.com/citations?user=ATJT5oUAAAAJ&hl=en&oi=sra) - Nature machine intelligence, 2020 - nature.com
 Deep-learning-based tomographic imaging is an important application of artificial
@@ -953,11 +951,11 @@ quality based virtual clinical trials in computed tomography. The developed tool
 [Related articles](https://scholar.google.com/scholar?q=related:8BTco3Rf6v8J:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 3 versions](https://scholar.google.com/scholar?cluster=18440656578791871728&hl=en&as_sdt=5,33&sciodt=0,33)
 
 
-1. Optimisation of low dose computed tomography protocol for diagnostics of developmental dysplasia of the hip using a phantom based noise simulation …
+1. [PDF] [Optimisation of low dose computed tomography protocol for diagnostics of developmental dysplasia of the hip using a phantom based noise simulation …](https://epubl.ktu.edu/object/elaba:22741378/22741378.pdf)
 M Astrauskas - 2017 - epubl.ktu.edu
 Abstract [eng] There is a number of different diagnostic imaging modalities used for
 diagnostics and postoperative control of developmental dysplasia of the hip (DDH). One of …
-[Related articles](https://scholar.google.com/scholar?q=related:h2fDdkyWJ9wJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 2 versions](https://scholar.google.com/scholar?cluster=15863813467590059911&hl=en&as_sdt=5,33&sciodt=0,33) 
+[Save](javascript:void(0)) [Cite](javascript:void(0)) [Related articles](https://scholar.google.com/scholar?q=related:h2fDdkyWJ9wJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 2 versions](https://scholar.google.com/scholar?cluster=15863813467590059911&hl=en&as_sdt=5,33&sciodt=0,33)
 
 1. [Ultra-low-dose CT-based attenuation correction for respiratory motion compensation in PET/CT imaging](https://digital.lib.washington.edu/researchworks/handle/1773/40846)
 TC Lee - 2017 - digital.lib.washington.edu
