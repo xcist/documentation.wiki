@@ -66,7 +66,7 @@ Objective. X-ray-based imaging modalities including mammography and computed
 tomography (CT) are widely used in cancer screening, diagnosis, staging, treatment …
 [Save](javascript:void(0)) [Cite](javascript:void(0)) [Cited by 14](https://scholar.google.com/scholar?cites=3212749558271573482&as_sdt=5,33&sciodt=0,33&hl=en) [Related articles](https://scholar.google.com/scholar?q=related:6v0RjbP6lSwJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 7 versions](https://scholar.google.com/scholar?cluster=3212749558271573482&hl=en&as_sdt=5,33&sciodt=0,33)
 
-1. CT Image Contrast of High-Z Elements: Phantom Imaging Studies and Clinical Implications
+1. [CT Image Contrast of High-Z Elements: Phantom Imaging Studies and Clinical Implications](https://pubs.rsna.org/doi/abs/10.1148/radiol.2015150577)
 PF FitzGerald, [RE Colborn](https://scholar.google.com/citations?user=WeZ6eLsAAAAJ&hl=en&oi=sra), PM Edic, [JW Lambert](https://scholar.google.com/citations?user=WE6GA5AAAAAJ&hl=en&oi=sra)… - Radiology, 2016 - pubs.rsna.org
 Purpose To quantify the computed tomographic (CT) image contrast produced by potentially
 useful contrast material elements in clinically relevant imaging conditions. Materials and …
@@ -131,7 +131,8 @@ enable protocol optimization by quantifying the trade-off between patient dose a
 Purpose Material‐specific imaging and virtual monochromatic imaging/analysis are the two
 forms of spectral imaging in CT implemented via either energy‐integration or photon …
 [Save](javascript:void(0)) [Cite](javascript:void(0)) [Cited by 18](https://scholar.google.com/scholar?cites=1679821528114427050&as_sdt=5,33&sciodt=0,33&hl=en) [Related articles](https://scholar.google.com/scholar?q=related:qnRQncfsTxcJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 4 versions](https://scholar.google.com/scholar?cluster=1679821528114427050&hl=en&as_sdt=5,33&sciodt=0,33)
-[Spatially Addressable Multiplex Biodetection by Calibrated Micro/Nanostructured Surfaces](https://pubs.acs.org/doi/abs/10.1021/acssensors.2c01939)
+
+1. [Spatially Addressable Multiplex Biodetection by Calibrated Micro/Nanostructured Surfaces](https://pubs.acs.org/doi/abs/10.1021/acssensors.2c01939)
 S Dobroiu, [FC van Delft](https://scholar.google.com/citations?user=u1wHyHoAAAAJ&hl=en&oi=sra), [A Sudalaiyadum Perumal](https://scholar.google.com/citations?user=TCxqu5gAAAAJ&hl=en&oi=sra)… - ACS …, 2023 - ACS Publications
 A challenge of any biosensing technology is the detection of very low concentrations of
 analytes. The fluorescence interference contrast (FLIC) technique improves the fluorescence …
@@ -216,9 +217,8 @@ reconstruction and related inverse problems such as image restoration. I emphasi
 X-ray computed tomography is a powerful medical imaging device. It allows high-resolution
 3-D visualization of the human body. However, one drawback is the health risk associated …
 [Save](javascript:void(0)) [Cite](javascript:void(0)) [Cited by 52](https://scholar.google.com/scholar?cites=11247425232550000428&as_sdt=5,33&sciodt=0,33&hl=en) [Related articles](https://scholar.google.com/scholar?q=related:LHfoV6jhFpwJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 5 versions](https://scholar.google.com/scholar?cluster=11247425232550000428&hl=en&as_sdt=5,33&sciodt=0,33)
-[Multi-source inverse geometry CT: a new system concept for X-ray computed tomography](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/6510/1/Multi-source-inverse-geometry-CT--a-new-system-concept/10.1117/12.712854.short)
 
-1. [B De Man](https://scholar.google.com/citations?user=ATJT5oUAAAAJ&hl=en&oi=sra), S Basu, D Bequé, B Claus… - … 2007: Physics of …, 2007 - spiedigitallibrary.org
+1. [Multi-source inverse geometry CT: a new system concept for X-ray computed tomography](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/6510/1/Multi-source-inverse-geometry-CT--a-new-system-concept/10.1117/12.712854.short)[B De Man](https://scholar.google.com/citations?user=ATJT5oUAAAAJ&hl=en&oi=sra), S Basu, D Bequé, B Claus… - … 2007: Physics of …, 2007 - spiedigitallibrary.org
 Third-generation CT architectures are approaching fundamental limits. Spatial resolution is
 limited by the focal spot size and the detector cell size. Temporal resolution is limited by …
 [Save](javascript:void(0)) [Cite](javascript:void(0)) [Cited by 59](https://scholar.google.com/scholar?cites=16829223665754708798&as_sdt=5,33&sciodt=0,33&hl=en) [Related articles](https://scholar.google.com/scholar?q=related:PhvoSsJpjekJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 4 versions](https://scholar.google.com/scholar?cluster=16829223665754708798&hl=en&as_sdt=5,33&sciodt=0,33)
