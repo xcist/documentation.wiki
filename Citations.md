@@ -1040,10 +1040,12 @@ RS de La Rosa - 2019 - pastel.hal.science
 Contrast Enhanced Spectral Mammography (CESM) and Contrast Enhanced Digital Breast
 Tomosynthesis (CEDBT) sont des techniques d'imagerie par rayons X à double énergie …
 [Related articles](https://scholar.google.com/scholar?q=related:GAtbKkDihDoJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 4 versions](https://scholar.google.com/scholar?cluster=4216743916342020888&hl=en&as_sdt=5,33&sciodt=0,33) 
-[CITATION] Deep neural network for CT metal artifact reduction with a perceptual loss function
+
+1. [CITATION] Deep neural network for CT metal artifact reduction with a perceptual loss function
 [L Gjesteby](https://scholar.google.com/citations?user=HywyRwoAAAAJ&hl=en&oi=sra), [H Shan](https://scholar.google.com/citations?user=RYfSzKwAAAAJ&hl=en&oi=sra), [Q Yang](https://scholar.google.com/citations?user=PLRz03kAAAAJ&hl=en&oi=sra), [Y Xi](https://scholar.google.com/citations?user=mwt3vBwAAAAJ&hl=en&oi=sra), B Claus, [Y Jin](https://scholar.google.com/citations?user=o7uQrLEAAAAJ&hl=en&oi=sra)… - … on image formation in X-ray …, 2018
 [Cited by 41](https://scholar.google.com/scholar?cites=14510207338934807785&as_sdt=5,33&sciodt=0,33&hl=en) [Related articles](https://scholar.google.com/scholar?q=related:6ax5RrKcXskJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33)
-[CITATION] Materialselektive CT-Bildgebung mittels Röntgendiffraktometrie
+
+1. [CITATION] Materialselektive CT-Bildgebung mittels Röntgendiffraktometrie
 S Schlesinger - 2017 - Dissertation, Wuppertal, Bergische …
 [Related articles](https://scholar.google.com/scholar?q=related:d2BtR5RHbB8J:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 2 versions](https://scholar.google.com/scholar?cluster=2264263414839599223&hl=en&as_sdt=5,33&sciodt=0,33) 
 
