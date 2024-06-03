@@ -11,9 +11,8 @@ intelligence and a new frontier of machine learning. Deep learning has been wide
 The accelerating complexity and variety of medical imaging devices and methods have
 outpaced the ability to evaluate and optimize their design and clinical use. This is a …
 [Save](javascript:void(0)) [Cite](javascript:void(0)) [Cited by 157](https://scholar.google.com/scholar?cites=7204864449917682746&as_sdt=5,33&sciodt=0,33&hl=en) [Related articles](https://scholar.google.com/scholar?q=related:OgQvUAvS_GMJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 15 versions](https://scholar.google.com/scholar?cluster=7204864449917682746&hl=en&as_sdt=5,33&sciodt=0,33)
-[A perspective on deep imaging](https://ieeexplore.ieee.org/abstract/document/7733110/)
 
-1. [G Wang](https://scholar.google.com/citations?user=pjK2mQwAAAAJ&hl=en&oi=sra) - IEEE access, 2016 - ieeexplore.ieee.org
+1. [A perspective on deep imaging](https://ieeexplore.ieee.org/abstract/document/7733110/) [G Wang](https://scholar.google.com/citations?user=pjK2mQwAAAAJ&hl=en&oi=sra) - IEEE access, 2016 - ieeexplore.ieee.org
 The combination of tomographic imaging and deep learning, or machine learning in
 general, promises to empower not only image analysis but also image reconstruction. The …
 [Save](javascript:void(0)) [Cite](javascript:void(0)) [Cited by 526](https://scholar.google.com/scholar?cites=9807099348812263458&as_sdt=5,33&sciodt=0,33&hl=en) [Related articles](https://scholar.google.com/scholar?q=related:InDrwuXQGYgJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 6 versions](https://scholar.google.com/scholar?cluster=9807099348812263458&hl=en&as_sdt=5,33&sciodt=0,33)
