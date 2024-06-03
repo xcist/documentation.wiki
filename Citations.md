@@ -1059,10 +1059,9 @@ X-ray computed tomography (CT) is a imaging modality for high-resolution visuali
 the human anatomy. Its drawback is the increased health risk due to the ionizing radiation …
 [Save](javascript:void(0)) [Cite](javascript:void(0)) [Related articles](https://scholar.google.com/scholar?q=related:xMsFgXrii-oJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 4 versions](https://scholar.google.com/scholar?cluster=16900851042416446404&hl=en&as_sdt=5,33&sciodt=0,33) 
 [CITATION] Detector Blur and Correlated Noise Modeling for Digital Breast Tomosynthesis Reconstruction Supplementary Material
-1. [J Zheng](https://scholar.google.com/citations?user=hxDjd9sAAAAJ&hl=en&oi=sra), [JA Fessler](https://scholar.google.com/citations?user=J5f4Gq8AAAAJ&hl=en&oi=sra), [HP Chan](https://scholar.google.com/citations?user=sMAYcEcAAAAJ&hl=en&oi=sra)
+[J Zheng](https://scholar.google.com/citations?user=hxDjd9sAAAAJ&hl=en&oi=sra), [JA Fessler](https://scholar.google.com/citations?user=J5f4Gq8AAAAJ&hl=en&oi=sra), [HP Chan](https://scholar.google.com/citations?user=sMAYcEcAAAAJ&hl=en&oi=sra)
 [Save](javascript:void(0)) [Cite](javascript:void(0)) [Related articles](https://scholar.google.com/scholar?q=related:QZee5N5dwLIJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33)
-[CITATION] OpenRecon Reference Manual
-1. [KS Sharma](https://scholar.google.com/citations?user=erNTDjMAAAAJ&hl=en&oi=sra), X Jin, Z Chen, [L Li](https://scholar.google.com/citations?user=Yh9EivwAAAAJ&hl=en&oi=sra), [H Yu](https://scholar.google.com/citations?user=wQcl7k8AAAAJ&hl=en&oi=sra), [G Wang](https://scholar.google.com/citations?user=pjK2mQwAAAAJ&hl=en&oi=sra)
+[CITATION] OpenRecon Reference Manual [KS Sharma](https://scholar.google.com/citations?user=erNTDjMAAAAJ&hl=en&oi=sra), X Jin, Z Chen, [L Li](https://scholar.google.com/citations?user=Yh9EivwAAAAJ&hl=en&oi=sra), [H Yu](https://scholar.google.com/citations?user=wQcl7k8AAAAJ&hl=en&oi=sra), [G Wang](https://scholar.google.com/citations?user=pjK2mQwAAAAJ&hl=en&oi=sra)
 [Save](javascript:void(0)) [Cite](javascript:void(0)) [Related articles](https://scholar.google.com/scholar?q=related:Yv8RhK5LuR4J:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33)
 [CITATION] Modélisation biomécanique du sein pour l'évaluation de la compression et de la perception d'inconfort en mammographie.
 M Anna
