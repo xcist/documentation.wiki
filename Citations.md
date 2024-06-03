@@ -1058,13 +1058,17 @@ méthode de calcul de densité volumique du sein (VBD), et b) la proposition d'u
 X-ray computed tomography (CT) is a imaging modality for high-resolution visualization of
 the human anatomy. Its drawback is the increased health risk due to the ionizing radiation …
 [Related articles](https://scholar.google.com/scholar?q=related:xMsFgXrii-oJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 4 versions](https://scholar.google.com/scholar?cluster=16900851042416446404&hl=en&as_sdt=5,33&sciodt=0,33) 
-[CITATION] Detector Blur and Correlated Noise Modeling for Digital Breast Tomosynthesis Reconstruction Supplementary Material [J Zheng](https://scholar.google.com/citations?user=hxDjd9sAAAAJ&hl=en&oi=sra), [JA Fessler](https://scholar.google.com/citations?user=J5f4Gq8AAAAJ&hl=en&oi=sra), [HP Chan](https://scholar.google.com/citations?user=sMAYcEcAAAAJ&hl=en&oi=sra)
+
+1. [CITATION] Detector Blur and Correlated Noise Modeling for Digital Breast Tomosynthesis Reconstruction Supplementary Material [J Zheng](https://scholar.google.com/citations?user=hxDjd9sAAAAJ&hl=en&oi=sra), [JA Fessler](https://scholar.google.com/citations?user=J5f4Gq8AAAAJ&hl=en&oi=sra), [HP Chan](https://scholar.google.com/citations?user=sMAYcEcAAAAJ&hl=en&oi=sra)
 [Related articles](https://scholar.google.com/scholar?q=related:QZee5N5dwLIJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33)
-[CITATION] OpenRecon Reference Manual [KS Sharma](https://scholar.google.com/citations?user=erNTDjMAAAAJ&hl=en&oi=sra), X Jin, Z Chen, [L Li](https://scholar.google.com/citations?user=Yh9EivwAAAAJ&hl=en&oi=sra), [H Yu](https://scholar.google.com/citations?user=wQcl7k8AAAAJ&hl=en&oi=sra), [G Wang](https://scholar.google.com/citations?user=pjK2mQwAAAAJ&hl=en&oi=sra)
+
+1. [CITATION] OpenRecon Reference Manual [KS Sharma](https://scholar.google.com/citations?user=erNTDjMAAAAJ&hl=en&oi=sra), X Jin, Z Chen, [L Li](https://scholar.google.com/citations?user=Yh9EivwAAAAJ&hl=en&oi=sra), [H Yu](https://scholar.google.com/citations?user=wQcl7k8AAAAJ&hl=en&oi=sra), [G Wang](https://scholar.google.com/citations?user=pjK2mQwAAAAJ&hl=en&oi=sra)
 [Related articles](https://scholar.google.com/scholar?q=related:Yv8RhK5LuR4J:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33)
-[CITATION] Modélisation biomécanique du sein pour l'évaluation de la compression et de la perception d'inconfort en mammographie.
+
+1. [CITATION] Modélisation biomécanique du sein pour l'évaluation de la compression et de la perception d'inconfort en mammographie.
 M Anna
 [Related articles](https://scholar.google.com/scholar?q=related:Dvu6g0PL5YIJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33)
-[CITATION] THESE POUR LE DOCTORAT EN MEDECINE
+
+1. [CITATION] THESE POUR LE DOCTORAT EN MEDECINE
 D DELACOUR - 2018
 [Related articles](https://scholar.google.com/scholar?q=related:ldvOOVU6UYEJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33)
