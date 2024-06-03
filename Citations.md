@@ -951,7 +951,7 @@ quality based virtual clinical trials in computed tomography. The developed tool
 [Related articles](https://scholar.google.com/scholar?q=related:8BTco3Rf6v8J:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 3 versions](https://scholar.google.com/scholar?cluster=18440656578791871728&hl=en&as_sdt=5,33&sciodt=0,33)
 
 
-1. [PDF] [Optimisation of low dose computed tomography protocol for diagnostics of developmental dysplasia of the hip using a phantom based noise simulation …](https://epubl.ktu.edu/object/elaba:22741378/22741378.pdf)
+1. [Optimisation of low dose computed tomography protocol for diagnostics of developmental dysplasia of the hip using a phantom based noise simulation …](https://epubl.ktu.edu/object/elaba:22741378/22741378.pdf)
 M Astrauskas - 2017 - epubl.ktu.edu
 Abstract [eng] There is a number of different diagnostic imaging modalities used for
 diagnostics and postoperative control of developmental dysplasia of the hip (DDH). One of …
