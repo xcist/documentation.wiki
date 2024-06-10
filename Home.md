@@ -41,8 +41,9 @@ The gecatsim/examples directory contains several sample programs that you can ex
 * Double-click on the icon. Alternatively, right click on the icon and choose Run.
 * To run from the command line, you can specify the name of the program, e.g.:
 ```
-python Sim_Sample.py
+python Sim_Recon_Sample.py
 ```
+You may find all the examples in gecatsim/examples. <br>
 
 ## How to run a simulation
 Create a Python script that specifies your simulation experiment. In the following examples, the file is named my_experiment.py. (You can create multiple uniquely-named scripts and invoke them as below). For more details, please see:
