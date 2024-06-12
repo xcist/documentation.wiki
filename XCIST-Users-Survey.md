@@ -16,6 +16,11 @@ Survey questions are listed below, for reference:
 
 
 **How relevant and important are the following CatSim/XCIST use cases for you?**
+
+The XCIST users' survey results for this question are shown in the following graph:
+
+![image](https://github.com/xcist/documentation/assets/158295876/d1669fef-46ed-4058-b994-79e4ea655c0a)
+
 (Respondents had five choices for five topics):
 
 * is essential, My research would not be possible without CatSim/XCIST.
