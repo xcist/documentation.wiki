@@ -17,7 +17,7 @@ Survey questions are listed below, for reference:
 
 **How relevant and important are the following CatSim/XCIST use cases for you?**
 
-The XCIST users' survey results for this question are shown in the following graph:
+The XCIST users' survey results for this question are shown in the following graph, ranked in descending average score order:
 
 ![image](https://github.com/xcist/documentation/assets/158295876/d1669fef-46ed-4058-b994-79e4ea655c0a)
 
@@ -41,7 +41,7 @@ The XCIST users' survey results for this question are shown in the following gra
 
 **How useful/impactful would each of the following CatSim/XCIST new features be for you?**
 
-The XCIST users' survey results for this question are shown in the following graph:
+The XCIST users' survey results for this question are shown in the following graph, ranked in descending average score order:
 
 ![XCIST_User_Survey_2](https://github.com/xcist/documentation/assets/158295876/24ec7287-b5c6-4b67-91be-75d634b4afe7)
 
