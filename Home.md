@@ -49,6 +49,7 @@ You may find all the examples in gecatsim/examples. <br>
 Create a Python script that specifies your simulation experiment. In the following examples, the file is named my_experiment.py. (You can create multiple uniquely-named scripts and invoke them as below). For more details, please see:
 * [Define a simulation experiment](https://github.com/xcist/documentation/wiki/Define-a-simulation-experiment)
 * [Configuration parameter definitions](https://github.com/xcist/documentation/wiki/Configuration-parameter-definitions)
+* [What are the CatSim output / simulation results](https://github.com/xcist/documentation/wiki/Simulation-results-explained)
 
 To run the experiment using the CatSim executable (on Windows only), see [Tips and tricks: Running the Windows executable](Running-the-Windows-executable).
 
