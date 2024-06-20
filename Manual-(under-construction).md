@@ -51,5 +51,30 @@ Owners will be the primary go-to people when there are questions or issues with 
 Owners will also “own” (i.e. coordinate) any documentation, verification, and validation effort related to that component.<br>
 **Important**: Everyone’s work on CatSim is funded by the projects that they are using CatSim for – there is very little funding for general CatSim effort. All of our projects are under financial and time pressure. We all need to “push back” to be sure to reserve some project effort to “finish the job” – submit our CatSim work back into CatSim, so that others may benefit. CatSim is championed by leadership, and they are expecting us to continue to improve it. Please make contributions (code, documentation, verification, and validation) part of your project plan & deliverables.
 
+## 4.2	CatSim programming “style guide”
+CatSim was originally developed in a somewhat ad hoc manner, without any formal attempt at consistency in programming style. Clearly, there are many different and entirely valid styles. However, to make it easier to understand and revise the code, an initiative was taken with version 5.1 to improve consistency in programming style. Please attempt to conform to the following.<br>
+
+A.   Comments<br>
+Rather than a cryptic reminder to yourself, take a minute to write enough information that someone other than you will understand your point.<br>
+
+B. Dead code<br>
+If you’re editing code, don’t copy it and comment it out, then revise. We have a revision-control system and we can always recover older versions. Commented-out code can be confusing and distracting, especially as it accumulates over time.<br>
+
+C. Code replication<br>
+It’s a wide standard in programming to avoid replicating the same or similar functionality in multiple places (copy-paste programming). Much replicated m-code was reduced in CatSim 5.2. Please attempt to:<br><br>
+     <u>Avoid replicating code<br>
+
+   If you need functionality that already exists as part of another function,
+  1.	Create a new function (use the naming conventions below).
+  2.	Move the code you need into your new function.
+  3.	Call the new function from the original place that you moved the code from.
+  4.	Test the original application for identical functionality with your new function.
+  5.	Implement your new code with a call to your new function.<br>
+
+   If you need functionality that is very similar to what already exists in another function,
+  1.	Do the above.
+  2.	Add your variation to the new function, perhaps with an argument or with a “cfg” variable.
+  3.	Test the original application for identical functionality with your new function (with variation disabled).
+  4.	Implement your new code with a call your new function, with your variation enabled.
 
 
