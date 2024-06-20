@@ -1,0 +1,16 @@
+# 1.	Acknowledgements
+CatSim was developed by Samit Basu, Jed Pack and Bruno DeMan at the CT and X-ray Laboratory in GE Global Research (Niskayuna, NY). Many other people at GE Global Research, GE Healthcare and collaborating academic institutions contributed by means of code, feedback, and validation experiments. A generic version of CatSim (excluding project-specific data files) is shared with academic collaborators under a license agreement.
+CatSim includes material files developed by Members of the Geant4 Collaboration (http://cern.ch/geant4).
+CatSim includes spectra produced using XSPECT (http://www.engin.umich.edu/class/ners580/ners-bioe_580/index580.html).
+
+# 2.	Document Use and Maintenance
+This document contains many hyperlinks – in the Table of Contents, the Table of Figures, and many cross-references to sections and figures. To navigate the document conveniently, the reader can use these links as well as Word 2003’s  and  buttons (on the “Web” toolbar) or Word 2010’s   and   buttons (customize, select “All Commands”, select “Back” and “Forward”).
+Any user may revise this document. If you find an error or omission, please fix it! If you do so, please summarize your revisions in section 41: Document revision log, increment the last field of this document’s revision number (in the document filename), and commit it to the SVN code repository under “Documents”.
+If you find an error in the document but you don’t want to revise it yourself, please contact [Paul FitzGerald](mailto:fitzgerald@ge.com) and he will make the revision.
+
+# 3.	Introduction: what is CatSim?
+CatSim stands for “Computer Assisted Tomography SIMulator” and is a simulation tool for Computed Tomography. The CatSim imperatives are:
+Accuracy: CatSim incorporates many physics effects: polychromaticity, bowtie, non-linear partial volume, detector cross-talk, electronic noise, quantum noise, scatter, detector efficiency, ... CatSim has been validated relative to VCT measurements to some extent [[1]](https://github.com/xcist/documentation/wiki/_new#_References). We are continuously trying to improve the physical models and data files.
+Efficiency: One of the primary requirements for CatSim is to be computationally efficient. While modeling numerous complex phenomena, researchers need a practical tool to simulate large datasets with a high degree of oversampling in a reasonable time frame. Efficiency is achieved by performing the inner loops in optimized C code, by using bounding boxes, by running multiple threads, etc.
+Customizability: Everybody has different research goals, simulating different geometries, different phantoms, interested in different aspects of the physics, and therefore CatSim needs to have a high degree of flexibility. This is achieved by using a modular approach using callback functions. CatSim has a number of standard routines for every stage in the simulation. A beginning user can use these standard routines. More advanced users can use callback functions to define their own routines to define the acquisition geometry, protocol, phantom, detection process, etc.
+Simplicity: We make every effort to keep the CatSim code as simple and elegant as possible, provided no severe penalty is paid in terms of the other three imperatives. This makes the code easier to maintain and upgrade, especially for future CatSim developers.
