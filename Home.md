@@ -6,7 +6,7 @@
 * [How to install CatSim](https://github.com/xcist/documentation/wiki#how-to-install-catsim)
 * [Getting started](https://github.com/xcist/documentation/wiki#getting-started)
 * [How to run a simulation](https://github.com/xcist/documentation/wiki#how-to-run-a-simulation)
-* [How to add large phantom files to LFS](https://github.com/xcist/documentation/wiki#how-to-add-large-phantom-files-to-lfs)
+* [How to add large phantom files to LFS](https://github.com/xcist/documentation/wiki/How-to-add-large-phantom-files-to-LFS)
 * [FAQ](https://github.com/xcist/documentation/wiki#faq)
 * [Publications and citing](https://github.com/xcist/documentation/wiki/Publications-and-citing)
 
