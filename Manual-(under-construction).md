@@ -15,12 +15,12 @@ Efficiency: One of the primary requirements for CatSim is to be computationally 
 Customizability: Everybody has different research goals, simulating different geometries, different phantoms, interested in different aspects of the physics, and therefore CatSim needs to have a high degree of flexibility. This is achieved by using a modular approach using callback functions. CatSim has a number of standard routines for every stage in the simulation. A beginning user can use these standard routines. More advanced users can use callback functions to define their own routines to define the acquisition geometry, protocol, phantom, detection process, etc.
 Simplicity: We make every effort to keep the CatSim code as simple and elegant as possible, provided no severe penalty is paid in terms of the other three imperatives. This makes the code easier to maintain and upgrade, especially for future CatSim developers.
 
-# CatSim Development Process
-## CatSim Users and Roles
+# 4.	CatSim Development Process
+## 4.1 CatSim Users and Roles
 All CatSim users have been invited to visit a Wiki that’s based on a GE “Library”.
-http://libraries.ge.com/LibrariesWiki/16946499101/Home
+http://libraries.ge.com/LibrariesWiki/16946499101/Home<br>
 In the Catsim Library there’s a spreadsheet that lists all users.
-http://libraries.ge.com/download?fileid=164776924101&entity_id=16949873101&sid=101
+http://libraries.ge.com/download?fileid=164776924101&entity_id=16949873101&sid=101<br>
 Users are grouped by organization/location. Each user’s name is a hyperlink to that person’s e-mail address. Each site has a designated leader; the leader’s name is in bold.
 Also in this spreadsheet is a list of all CatSim “Components”. The idea is that each “component” should have an “owner” who is familiar with that code, and through whom code changes should be coordinated.
 In the spreadsheet, owners are indicated by a green cell at the intersection between the owner and the component. People who are contributors to that component are indicated with a yellow cell.
@@ -43,8 +43,13 @@ If you revise code or perform any sort of testing/validation in any component (e
 Why should you agree to be an owner?
 In order to coordinate effort in each component of CatSim, We feel there needs to be a primary owner of each component.
 As an owner, you can make a significant contribution by ensuring the overall integrity of that component.
-What does it mean to be an owner?
-Owners will probably make contributions, but will also need to coordinate with others, to help streamline everyone’s effort.
-Owners will be the primary go-to people when there are questions or issues with that component.
-Owners will also “own” (i.e. coordinate) any documentation, verification, and validation effort related to that component.
-Important: Everyone’s work on CatSim is funded by the projects that they are using CatSim for – there is very little funding for general CatSim effort. All of our projects are under financial and time pressure. We all need to “push back” to be sure to reserve some project effort to “finish the job” – submit our CatSim work back into CatSim, so that others may benefit. CatSim is championed by leadership, and they are expecting us to continue to improve it. Please make contributions (code, documentation, verification, and validation) part of your project plan & deliverables.
+
+<u>What does it mean to be an owner?
+
+Owners will probably make contributions, but will also need to coordinate with others, to help streamline everyone’s effort.<br>
+Owners will be the primary go-to people when there are questions or issues with that component.<br>
+Owners will also “own” (i.e. coordinate) any documentation, verification, and validation effort related to that component.<br>
+**Important**: Everyone’s work on CatSim is funded by the projects that they are using CatSim for – there is very little funding for general CatSim effort. All of our projects are under financial and time pressure. We all need to “push back” to be sure to reserve some project effort to “finish the job” – submit our CatSim work back into CatSim, so that others may benefit. CatSim is championed by leadership, and they are expecting us to continue to improve it. Please make contributions (code, documentation, verification, and validation) part of your project plan & deliverables.
+
+
+
