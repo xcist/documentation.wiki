@@ -250,4 +250,4 @@ The Z axis is defined as the axis of rotation of the source-detector assembly, o
 
 The patient table, when withdrawn from the scanner, lies along the positive Z axis.<br>
 
-The view angle is the angle from the positive Y axis to the central ray. Therefore, for a view angle of 90°, the source is at (X = -SID, Y = 0).
+The view angle is the angle from the positive Y axis to the central ray. Therefore, for a view angle of 90°, the source is at <br>(X = -SID, Y = 0).
