@@ -150,3 +150,21 @@ Example: C_Phantom_Analytic_SetBoundary.m<br>
 -	<u>**C functions**</u><br>
 These are not always consistently or clearly named, but have not been changed.<br>
 All C functions should be called from a clearly named “wrapper” function.<br>
+
+# 5. Installation and Configuration
+CatSim is supported under Linux and Windows, for both 32-bit and 64-bit machines.<br>
+CatSim must be run under Matlab.<br>
+Freemat-based CatSim (Releases 4.x and earlier) is not supported.<br>
+
+Note: For 32- and 64-bit Linux installations, and 32-bit Windows installations,
+single- and multi-thread processing is supported. For 64-bit Windows, only single-
+thread processing is supported. This will only affect processing speed, not
+functionality or accuracy. This is due to an issue with “pthreadGC2_x64.dll” –
+Matlab has been found to crash when this is used. However, “pthreadGC2.dll” (the
+32-bit version) seems to work fine. Currently, this issue is avoided by limiting
+64-bit Windows execution to single-thread processing. Resolving this issue would
+take some effort, since the “pthread” dll comes from open-source software. At this
+time, there is no plan to resolve this, since very few CatSim users are running on
+64-bit Windows machines.
+
+Installation instructions
