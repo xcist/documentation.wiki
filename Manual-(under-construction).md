@@ -98,3 +98,29 @@ Example:<br>
 is hard on old eyes. This is better:<br>
 
 ```alphas = (double(1:n_modules) - double(n_modules+1)/2.0)*dalpha + offset;```<br>
+
+E.	Variable names<br>
+In general, it’s better to use verbose names – this can improve readability and document functionality. A common practice is to use simple but unique names when developing (e.g. a1 or xx), then use search-and-replace to document your code with verbose names. Using a too-simple name like i makes it harder to replace with a more meaningful name.<br>
+
+There are a number of commonly-used structures, structure fields, and values for fields in these structures. The names of these structures, and fields of these, are typically all lower case, with underscores between words. However, there is some inconsistency, as sometimes field names use upper case characters; these were all left unchanged. These include:<br>
+```
+cfg     contains many configuration parameters for the simulation
+src     contains source information
+spec    contains spectrum information
+det     contains detector information
+```
+Examples of structure field names (existing names kept)
+
+```
+cfg.callback_flux
+src.corners
+det.modcoords
+spec.Evec
+```
+
+To set other variables apart from these, we’ve named many variables using the convention that all words begin with upper case, and underscores are used only occasionally. Examples of other variable names:<br>
+```
+ViewNumber
+SourceRotation
+NumberOfMaterials
+```
