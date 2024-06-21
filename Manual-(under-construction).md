@@ -274,3 +274,8 @@ However, for some functions, it’s more efficient to operate on the transform, 
 ### 7.3.2	Image volumes
 When a phantom is defined, the orientation of the phantom within the system is determined by the coordinate system shown in Figure 2. If the phantom is voxelized, then the ordering of the elements in the voxelized matrix is also determined by this system: increasing matrix indices correspond to increasing voxel coordinates, as shown in Figure 4. The same convention also applies to images produced using CatSimRecon. The actual coordinate of each voxel is determined by the voxel’s indices, combined with variables that define the origin and voxel size in each dimension.
 
+![CatSim_Manual_Figure_4](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_4.png)
+
+**Figure 4: CatSim's "internal" image volume data storage**
+
+From inside Matlab, we reference the voxels within an image volume matrix by applying the voxel’s indices in the order (X, Y, Z). Be careful to distinguish between this and the Matlab concept of referencing by (row, column). A Matlab “row” corresponds to a CatSim X index, and a Matlab “column” corresponds to a CatSim Y index. Therefore, a “row” of voxels in Figure 4 is <b><u>not</u></b> a Matlab “row”!!! This is confusing but correct, and necessary. The reason for this is that we want our data to be in “Z major, X minor” order, i.e. we want data to be stored in memory such that the fastest-changing dimension of our array to be the X dimension, and the slowest-changing to be the Z dimension. Mathematically stated, we want the data to be stored (in computer memory) in the sequence
