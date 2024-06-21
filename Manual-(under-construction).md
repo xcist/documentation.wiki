@@ -251,3 +251,24 @@ The Z axis is defined as the axis of rotation of the source-detector assembly, o
 The patient table, when withdrawn from the scanner, lies along the positive Z axis.<br>
 
 The view angle is the angle from the positive Y axis to the central ray. Therefore, for a view angle of 90°, the source is at <br>(X = -SID, Y = 0).
+
+# 7.3	Data storage within Matlab variables
+We feel that the convention described below makes things conceptually easier when programming within Matlab, because the direction of the indices is the same as the direction of the coordinates. However, this does cause some issues, as discussed in section 7.4: Data storage in files.<br>
+
+### 7.3.1	Projection images
+From Figure 2, we can see that detector rows are numbered in the same direction as the Z coordinates, and, when the source is at 0°, the detector columns are numbered in the same direction as the X axis. When projection data are produced in CatSim, these data are stored in internal Matlab matrices as shown in Figure 3.
+
+![CatSim_Manual_Figure_3](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_3.png)
+
+**Figure 3: CatSim's "internal" projection image data storage**
+
+From inside Matlab, we reference the pixels within a projection image matrix by applying the pixel’s indices in the order (DetectorColumn, DetectorRow). Be careful to distinguish between this and the Matlab concept of referencing by (row, column). A Matlab “row” corresponds to a CatSim DetectorColumn index, and a Matlab “column” corresponds to a CatSim DetectorRow index. Therefore, a “row” of pixels in Figure 3 is <u>**not**</u> a Matlab “row”!!! This is confusing but correct, and necessary. The reason for this is that we want our data to be stored (in computer memory) in “DetectorRow major” order, i.e. we want data to be stored in memory such that the fastest-changing dimension of our array to be the DetectorColumn dimension.<br>
+
+Within the Matlab level of CatSim, one should <i>**primarily**</i> think in terms of Figure 3, and reference matrices using the convention:<br>
+```
+PixelValue = DetectorProjection(DetectorColumn, DetectorRow);
+```
+
+However, for some functions, it’s more efficient to operate on the transform, so <u>be aware of situations where the detector projection is transformed!</u>
+
+
