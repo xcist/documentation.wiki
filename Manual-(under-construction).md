@@ -278,4 +278,17 @@ When a phantom is defined, the orientation of the phantom within the system is d
 
 **Figure 4: CatSim's "internal" image volume data storage**
 
-From inside Matlab, we reference the voxels within an image volume matrix by applying the voxel’s indices in the order (X, Y, Z). Be careful to distinguish between this and the Matlab concept of referencing by (row, column). A Matlab “row” corresponds to a CatSim X index, and a Matlab “column” corresponds to a CatSim Y index. Therefore, a “row” of voxels in Figure 4 is <b><u>not</u></b> a Matlab “row”!!! This is confusing but correct, and necessary. The reason for this is that we want our data to be in “Z major, X minor” order, i.e. we want data to be stored in memory such that the fastest-changing dimension of our array to be the X dimension, and the slowest-changing to be the Z dimension. Mathematically stated, we want the data to be stored (in computer memory) in the sequence
+From inside Matlab, we reference the voxels within an image volume matrix by applying the voxel’s indices in the order (X, Y, Z). Be careful to distinguish between this and the Matlab concept of referencing by (row, column). A Matlab “row” corresponds to a CatSim X index, and a Matlab “column” corresponds to a CatSim Y index. Therefore, a “row” of voxels in Figure 4 is <b><u>not</u></b> a Matlab “row”!!! This is confusing but correct, and necessary. The reason for this is that we want our data to be in “Z major, X minor” order, i.e. we want data to be stored in memory such that the fastest-changing dimension of our array to be the X dimension, and the slowest-changing to be the Z dimension. Mathematically stated, we want the data to be stored (in computer memory) in the sequence:
+
+![](https://github.com/xcist/documentation/blob/master/images/CatSim%20Manual%20Section%207.3.2%20Slice%20Description.PNG)
+
+In this way, we can reference a single image “slice” (an XY plane at constant Z) using the Matlab syntax
+```
+ImageXYPlane = ImageVolume(:,:,k);
+```
+
+We can pass this image to another Matlab function or to a C function by reference, and the entire image slice will be stored in contiguous memory.
+For some CatSim functions, in particular C functions that use the Distance-Driven concept for forward or back-projection, it’s more efficient to operate on each XZ plane, rather than XY planes. In that case, the matrix must be reordered to be in Y-major, Z-minor order. This reordering is performed in the Matlab functions that act as “wrappers” to the C functions. Therefore, this housekeeping is generally transparent at the Matlab level; mention is made here primarily for informational purposes. Within the Matlab level of CatSim, one should think in terms of Figure 4, and reference matrices using the convention
+```
+VoxelValue = ImageVolme(X, Y, Z)
+```
