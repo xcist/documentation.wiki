@@ -2,7 +2,7 @@
 Install XCIST using pip install gecatsim.
 
 ****How the recon code works:****
-The XCIST reconstruction code utilizes the FDK-type algorithm and supports both axial and helical scan modes. Implemented in C/C++ for enhanced performance, it can be accessed via a Python interface. In axial reconstruction, a ramp filter is applied first, followed by back projection. For helical reconstruction, the process involves fan-to-parallel rebinning of the sinogram data, followed by ramp filtering and then back projection. For further details, please refer to [1,2].
+The XCIST reconstruction code utilizes the FDK-type algorithm and supports both axial and helical scan modes. Implemented in C/C++ for enhanced performance, it can be accessed via a Python interface. In axial reconstruction, a ramp filter is applied first, followed by back projection. For helical reconstruction, the process involves fan-to-parallel rebinning of the sinogram data, followed by ramp filtering and then back projection. For further details, please refer to references shown below [1,2].
 
 **Tunable Parameters:**
 The following parameters can be specified in XCIST to control the reconstruction process:<br>
@@ -26,7 +26,7 @@ recon.saveImagePictureFiles = False     # Flag to save the recon results as .png
 recon.displayImagePictureAxes = False   # Flag to display the axes on the .png images<br>
 recon.displayImagePictureTitles = False # Flag to display the titles on the .png images<br>
 
-How to run recon in python:
+**How to run recon in python:**
 Here is an example Python script to run the reconstruction, assuming the desired sinogram file “{ct.resultxName}.prep” is already in the same folder. The “{ct.resultxName}.prep” file should contain binary float32 data in little endian format with dimensions [number of views, number of detector rows, number of detector columns]. Example configuration files can be downloaded from: https://github.com/xcist/example/tree/main/AAPM_datachallenge/simulation_scripts.<br>
 
 ```
@@ -36,8 +36,8 @@ from gecatsim.reconstruction.pyfiles import recon
 ct = xc.CatSim("AAPM_MAR_phantom",
                          "AAPM_MAR_protocol",
                          "AAPM_MAR_physics",
-                        "AAPM_MAR_scanner",
-                        "AAPM_MAR_recon")
+                         "AAPM_MAR_scanner",
+                         "AAPM_MAR_recon")
 ct.resultsName = "out"
 
 # reconstruction
