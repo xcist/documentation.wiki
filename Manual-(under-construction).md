@@ -282,13 +282,13 @@ From inside Matlab, we reference the voxels within an image volume matrix by app
 
 ![](https://github.com/xcist/documentation/blob/master/images/CatSim%20Manual%20Section%207.3.2%20Slice%20Description.PNG)
 
-In this way, we can reference a single image “slice” (an XY plane at constant Z) using the Matlab syntax
+In this way, we can reference a single image “slice” (an XY plane at constant Z) using the Matlab syntax:
 ```
 ImageXYPlane = ImageVolume(:,:,k);
 ```
 
 We can pass this image to another Matlab function or to a C function by reference, and the entire image slice will be stored in contiguous memory.
-For some CatSim functions, in particular C functions that use the Distance-Driven concept for forward or back-projection, it’s more efficient to operate on each XZ plane, rather than XY planes. In that case, the matrix must be reordered to be in Y-major, Z-minor order. This reordering is performed in the Matlab functions that act as “wrappers” to the C functions. Therefore, this housekeeping is generally transparent at the Matlab level; mention is made here primarily for informational purposes. Within the Matlab level of CatSim, one should think in terms of Figure 4, and reference matrices using the convention
+For some CatSim functions, in particular C functions that use the Distance-Driven concept for forward or back-projection, it’s more efficient to operate on each XZ plane, rather than XY planes. In that case, the matrix must be reordered to be in Y-major, Z-minor order. This reordering is performed in the Matlab functions that act as “wrappers” to the C functions. Therefore, this housekeeping is generally transparent at the Matlab level; mention is made here primarily for informational purposes. Within the Matlab level of CatSim, one should think in terms of Figure 4, and reference matrices using the convention:
 ```
 VoxelValue = ImageVolme(X, Y, Z)
 ```
