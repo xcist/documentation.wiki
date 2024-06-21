@@ -168,3 +168,46 @@ time, there is no plan to resolve this, since very few CatSim users are running 
 64-bit Windows machines.
 
 Installation instructions
+
+1.   include:
+ ```
+     base/mfiles
+     base/phantoms
+     base/samples
+     base/mfiles/unittest
+     base/mfiles/test_util
+     base_prop/mfiles
+     HD/mfiles
+     LS16/mfiles
+     NCAT/phantoms
+     VCT/mfiles
+     VCT/spectrum
+```
+
+   Save your new path, and close pathtool.
+ 
+2. Set permissions on the Windows run-time library to execute. If CatSim is
+   installed on a Linux drive, type from a Linux prompt:
+```
+     chmod -c 755 <InstalledPath>/mcatsim/base/bin/libcatsim.dll
+``` 
+   Note that this is only required if you’re running Matlab from Windows but your
+   CatSim code is installed on a Linux drive.
+ 
+3. Go to the base/samples directory and review:
+ ```
+     readme.txt
+     test_all.m
+ ```
+   For more examples, see base/samples/test_orientation,
+   base/samples/test_uniformity, and base/samples/test_NCAT.
+
+4. The Linux run-time Libraries included with the distribution were compiled on
+   the HPC at GRC. They will probably work for most systems/users. However, it may
+   be necessary to re-compile for your specific Linux system. If so, do this:
+ ```
+     cp make_dist/Make* base_prop/src
+     cd base_prop/src
+     make clean
+     make
+```
