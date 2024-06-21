@@ -131,20 +131,22 @@ There are a few different types of functions found in CatSim code:
 -	Built-in Matlab functions
 -	Catsim’s Matlab functions
 -	Catsim’s Matlab functions that are “wrappers” for calls to C functions
--	C functions (compiled and part of CatSim’s run-time library)
-In pre-5.2 versions, as one reviewed the code, it wasn’t obvious which type of function was being called, or what aspect of the model was being affected by the function call. Therefore, we have initiated the following standards. Many m-files have been re-named to conform to this.
--	Built-in Matlab functions
-Named by Matlab, typically using all lower case.
--	Catsim’s Matlab functions
-Begin words with upper case character
-Names begin with component of model that is affected.
-Then, type of projector is identified.
-Then, action is identified.
-Example: Phantom_Analytic_BoundObjects.m
--	Catsim’s Matlab functions that are “wrappers” for calls to C functions
-Names begin with C_.
-Then, conform to rules for other CatSim Matlab functions. 
-Example: C_Phantom_Analytic_SetBoundary.m
--	C functions
-These are not always consistently or clearly named, but have not been changed.
-All C functions should be called from a clearly named “wrapper” function.
+-	C functions (compiled and part of CatSim’s run-time library)<br>
+
+In pre-5.2 versions, as one reviewed the code, it wasn’t obvious which type of function was being called, or what aspect of the model was being affected by the function call. Therefore, we have initiated the following standards. Many m-files have been re-named to conform to this. <br>
+
+-	<u>**Built-in Matlab functions**</u><br>
+Named by Matlab, typically using all lower case.<br>
+-	<u>**Catsim’s Matlab functions**</u><br>
+Begin words with upper case character<br>
+Names begin with component of model that is affected.<br>
+Then, type of projector is identified.<br>
+Then, action is identified.<br>
+Example: Phantom_Analytic_BoundObjects.m<br>
+-	<u>**Catsim’s Matlab functions that are “wrappers” for calls to C functions**</u><br>
+Names begin with C_.<br>
+Then, conform to rules for other CatSim Matlab functions.**</u><br>
+Example: C_Phantom_Analytic_SetBoundary.m<br>
+-	<u>**C functions**</u><br>
+These are not always consistently or clearly named, but have not been changed.<br>
+All C functions should be called from a clearly named “wrapper” function.<br>
