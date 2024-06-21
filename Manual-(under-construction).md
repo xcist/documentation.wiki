@@ -169,7 +169,7 @@ time, there is no plan to resolve this, since very few CatSim users are running 
 
 Installation instructions
 
-1.   include:
+1. include:
  ```
      base/mfiles
      base/phantoms
@@ -184,23 +184,23 @@ Installation instructions
      VCT/spectrum
 ```
 
-   Save your new path, and close pathtool.
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Save your new path, and close pathtool.
  
 2. Set permissions on the Windows run-time library to execute. If CatSim is
    installed on a Linux drive, type from a Linux prompt:
 ```
      chmod -c 755 <InstalledPath>/mcatsim/base/bin/libcatsim.dll
 ``` 
-   Note that this is only required if you’re running Matlab from Windows but your
-   CatSim code is installed on a Linux drive.
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note that this is only required if you’re running Matlab from Windows but your
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CatSim code is installed on a Linux drive.
  
 3. Go to the base/samples directory and review:
  ```
      readme.txt
      test_all.m
  ```
-   For more examples, see base/samples/test_orientation,
-   base/samples/test_uniformity, and base/samples/test_NCAT.
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For more examples, see base/samples/test_orientation,
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;base/samples/test_uniformity, and base/samples/test_NCAT.
 
 4. The Linux run-time Libraries included with the distribution were compiled on
    the HPC at GRC. They will probably work for most systems/users. However, it may
