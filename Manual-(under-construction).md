@@ -77,4 +77,24 @@ It’s a wide standard in programming to avoid replicating the same or similar f
   3.	Test the original application for identical functionality with your new function (with variation disabled).
   4.	Implement your new code with a call your new function, with your variation enabled.
 
+D.	Whitespace in code
+Young people: old eyes have a hard time enough time already. Please give us a break. 
+Leave space before and after:
 
+```
+= signs
++ and – operators
+comparison operators (e.g. ~=)
+“dot” matrix operators (e.g. ./)
+: characters (array range delimiters)
+```
+
+Leave space after commas in argument lists (as if writing a sentence).<br>
+_Some people like <u>not</u> to leave spaces around * and / operators, because this serves as a reminder of order of precedence – this is ok. Similarly, sometimes it’s clearer to not leave spaces around a delimiter. The idea is to make it easy to read, and easy to see the sequence of operations_.<br>
+
+Example:<br>
+```alphas=(double(1:n_modules)-double(n_modules+1)/2.0)*dalpha+offset;```<br>
+
+is hard on old eyes. This is better:<br>
+
+```alphas = (double(1:n_modules) - double(n_modules+1)/2.0)*dalpha + offset;```<br>
