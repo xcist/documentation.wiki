@@ -226,7 +226,7 @@ The intersection lengths <i>l<sub>iso</i> are computed in the projector. This is
 The CT architecture, physics and acquisition are written in Matlab. The design is highly modular, so that – for example – different detector models can be readily applied to the spectrum present at the surface of the detector. In particular, CatSim uses the notion of "callbacks", which are user-provided scripts that can be inserted into the processing chain. These callbacks allow CatSim to simulate any acquisition geometry of interest, as well as to model any focal spots, detector geometries, etc.
 The two levels (Matlab and C-code) are talking to each other through a clearly defined interface, which makes it straightforward to plug in new phantom types and the corresponding projector. 
 
-![Figure 1: Software architecture](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_1.png)
+![CatSim_Manual_Figure_1](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_1.png)
 
 **Figure 1: Software architecture**
 
@@ -252,7 +252,7 @@ The patient table, when withdrawn from the scanner, lies along the positive Z ax
 
 The view angle is the angle from the positive Y axis to the central ray. Therefore, for a view angle of 90°, the source is at <br>(X = -SID, Y = 0).
 
-# 7.3	Data storage within Matlab variables
+## 7.3	Data storage within Matlab variables
 We feel that the convention described below makes things conceptually easier when programming within Matlab, because the direction of the indices is the same as the direction of the coordinates. However, this does cause some issues, as discussed in section 7.4: Data storage in files.<br>
 
 ### 7.3.1	Projection images
