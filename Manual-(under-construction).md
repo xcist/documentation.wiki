@@ -271,4 +271,6 @@ PixelValue = DetectorProjection(DetectorColumn, DetectorRow);
 
 However, for some functions, it’s more efficient to operate on the transform, so <u>be aware of situations where the detector projection is transformed!</u>
 
+### 7.3.2	Image volumes
+When a phantom is defined, the orientation of the phantom within the system is determined by the coordinate system shown in Figure 2. If the phantom is voxelized, then the ordering of the elements in the voxelized matrix is also determined by this system: increasing matrix indices correspond to increasing voxel coordinates, as shown in Figure 4. The same convention also applies to images produced using CatSimRecon. The actual coordinate of each voxel is determined by the voxel’s indices, combined with variables that define the origin and voxel size in each dimension.
 
