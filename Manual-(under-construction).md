@@ -167,7 +167,7 @@ take some effort, since the “pthread” dll comes from open-source software. A
 time, there is no plan to resolve this, since very few CatSim users are running on
 64-bit Windows machines.
 
-Installation instructions
+**Installation instructions:**
 
 1. include:
  ```
@@ -191,16 +191,22 @@ Installation instructions
 ```
      chmod -c 755 <InstalledPath>/mcatsim/base/bin/libcatsim.dll
 ``` 
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note that this is only required if you’re running Matlab from Windows but your
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CatSim code is installed on a Linux drive.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note that this is only required if you’re running Matlab from Windows but your<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CatSim code is installed on a Linux drive.
  
 3. Go to the base/samples directory and review:
  ```
      readme.txt
      test_all.m
  ```
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For more examples, see base/samples/test_orientation,
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;base/samples/test_uniformity, and base/samples/test_NCAT.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For more examples, see the following: 
+
+```
+base/samples/test_orientation
+base/samples/test_uniformity
+base/samples/test_NCAT
+```
 
 4. The Linux run-time Libraries included with the distribution were compiled on
    the HPC at GRC. They will probably work for most systems/users. However, it may
