@@ -229,3 +229,25 @@ The two levels (m- and c-code) are talking to each other through a clearly defin
 ![Figure 1: Software architecture](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_1.png)
 
 **Figure 1: Software architecture**
+
+# 7.	Units and conventions
+## 7.1	Units<br>
+
+Unless specified otherwise, the standard units in CatSim are<br>
+•	mm for length<br>
+•	s for time<br>
+•	degrees for angles<br>
+
+## 7.2	Coordinate system<br>
+Figure 2 shows CatSim’s coordinate system, as viewed from the back of the gantry. Note that we use a left-handed system!
+
+![Figure 2: Schematic of CatSim coordinate system and conventions](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_2.png)
+
+**Figure 2: Schematic of CatSim coordinate system and conventions**
+
+
+The Z axis is defined as the axis of rotation of the source-detector assembly, or the axis of rotation of the subject. The "central ray" is defined as the ray originating at the source (the center of the x-ray focal spot) and perpendicular to the Z axis. The origin of the coordinate system is defined as the intersection of the Z axis and the central ray. This is often referred to as "isocenter". The distance from the x-ray source to the origin is defined as the Source to-Isocenter Distance, (SID). The intersection of the central ray and the detector surface is defined as the "pierce point", and the distance from the origin to the pierce point is defined as the Detector-to-Isocenter Distance (DID). The distance from the source to the pierce point is defined as the Source-to-Detector Distance (SDD). SDD = SID + DID.<br>
+
+The patient table, when withdrawn from the scanner, lies along the positive Z axis.<br>
+
+The view angle is the angle from the positive Y axis to the central ray. Therefore, for a view angle of 90°, the source is at (X = -SID, Y = 0).
