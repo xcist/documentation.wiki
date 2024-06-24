@@ -427,7 +427,18 @@ A typical CatSim simulation model is given by:
 
 ![](https://github.com/xcist/documentation/blob/master/images/CatSim%20Manual%20Section%2010%20Equation.PNG)
 
-where _yi_ is the detector signal at sinogram index i, k is the energy index, s is the beam sub-sampling index, Aik is the number of photons arriving at the detector without attenuator for energy bin k, liso is the intersection length between the line with index is and the object with index o, ok is the linear attenuation coefficient of object o at energy k, yikscatter is the scatter signal, for example computed by the Monte Carlo simulation, DQE is the detector quantum efficiency (fraction of photons absorbed), fCONV is a factor to convert from keV to the number of electrons, and electronic is the standard deviation of the electronic noise.<br>
+where:<br>
+* <i>y<sub>i</i> is the detector signal at sinogram index <i>i</i>,<br>
+* <i>k</i> is the energy index, <i>s</i> is the beam sub-sampling index,<br>
+* <i>A<sub>ik</i> is the number of photons arriving at the detector without attenuator for energy bin <i>k</i>, <br>
+* <i>I<sub>iso</i> is the intersection length between the line with index is and the object with index <i>o</i>,<br>
+* <i>mu<sub>ok</i> is the linear attenuation coefficient of object <i>o</i> at energy <i>k</i>, <br>
+* <i>y<sub>ik</sub><sup>scatter</sup></i> is the scatter signal, for example computed by the Monte Carlo simulation, <br>
+* <i>DQE</i> is the detector quantum efficiency (fraction of photons absorbed),<br>
+* <i>f<sub>CONV</i> is a factor to convert from keV to the number of electrons, and <br>
+* <i>sigma<sub>electronic</i> is the standard deviation of the electronic noise.<br>
+
+
 
 Performing all of these requires many different models, applied at different steps in the simulation process. Here we summarize the most commonly-used simulation modes and the output files they produce. <br>
 
