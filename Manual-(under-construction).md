@@ -4,8 +4,10 @@ CatSim includes material files developed by Members of the Geant4 Collaboration 
 CatSim includes spectra produced using XSPECT (http://www.engin.umich.edu/class/ners580/ners-bioe_580/index580.html).
 
 # 2.	Document Use and Maintenance
-This document contains many hyperlinks – in the Table of Contents, the Table of Figures, and many cross-references to sections and figures. To navigate the document conveniently, the reader can use these links as well as Word 2003’s  and  buttons (on the “Web” toolbar) or Word 2010’s   and   buttons (customize, select “All Commands”, select “Back” and “Forward”).
-Any user may revise this document. If you find an error or omission, please fix it! If you do so, please summarize your revisions in section 41: Document revision log, increment the last field of this document’s revision number (in the document filename), and commit it to the SVN code repository under “Documents”.
+This document contains many hyperlinks – in the Table of Contents, the Table of Figures, and many cross-references to sections and figures. To navigate the document conveniently, the reader can use these links as well as Word 2003’s left-arrow and right-arrow buttons (on the “Web” toolbar) or Word 2010’s left-arrow and right-arrow buttons (customize, select “All Commands”, select “Back” and “Forward”).<br>
+
+Any user may revise this document. If you find an error or omission, please fix it! If you do so, please summarize your revisions in section 41: Document revision log, increment the last field of this document’s revision number (in the document filename), and commit it to the SVN code repository under “Documents”.<br>
+
 If you find an error in the document but you don’t want to revise it yourself, please contact [Paul FitzGerald](mailto:fitzgerald@ge.com) and he will make the revision.
 
 # 3.	Introduction: what is CatSim?
@@ -388,6 +390,30 @@ For all of the above commands, the adjust flag is optionally used to pass a stri
 adjust='cfg.phantom_filename=W20.pp; cfg.phantom_scale=10;'
 catsim('test.cfg', '', adjust);
 ```
-This makes it possible to run a simulation as specified in a cfg-file, but with a few adjusted parameters. This makes it possible to produce variations of simulations that are invoked by a script. This is convenient for some experiments, however in general this approach has the disadvantage that the actual configuration for each variation is undocumented. For most situations, defining a new cfg-file for every single CatSim experiment will ensure that each simulation experiment is uniquely defined by its configuration file.
+This makes it possible to run a simulation as specified in a cfg-file, but with a few adjusted parameters. This makes it possible to produce variations of simulations that are invoked by a script. This is convenient for some experiments, however in general this approach has the disadvantage that the actual configuration for each variation is undocumented. For most situations, defining a new cfg-file for every single CatSim experiment will ensure that each simulation experiment is uniquely defined by its configuration file.<br>
 
+
+## 9.2	Level 2: configuring a CatSim simulation
+Each simulation experiment is defined by a configuration file. This configuration file contains a number of user parameters (e.g. number of detector channels), data filenames (e.g. name of the file describing the phantom to be simulated), and names of callback functions (e.g. the name of a gantry geometry generation routine, or the scatter generation routine). The user can customize their configuration file using a text editor. Look in the samples/ directory for some sample configuration files. When running CatSim, any missing fields will either result in an ERROR, or a default value will be assigned accompanied by a WARNING. The next sections give a detailed description of all the fields in the configuration structure.
+When a configuration file is edited and run, you can verify intended operation by changing cfg.verbose* parameters. These are listed in section 36.1: Console output. You can enable them individually, or you can enable them all by setting 
+```
+cfg.verbose_default = 1
+```
+and then disable the ones you don’t want enabled.<br>
+
+## 9.3	Level 3: modifying or creating a new CatSim data file
+CatSim contains a number of data files, including the spectrum files, the material files, the bowtie files, and the phantom files. CatSim users can add their own data file and use them by specifying them in the cfg file. The detailed syntax of these data files is presented in the corresponding sections. CatSim has a utility to view, modify, or create a new phantom file. This utility is called PhantaSee and runs only in Matlab (preferably under windows). In many cases, users may find it easier to create or modify phantom files in a text editor. PhantaSee is documented in more detail in section 20: PhantaSee.<br>
+
+If you modify or create CatSim data file(s), please contribute your work back into CatSim, so that others may benefit. See section 3: Level 4: modifying or creating a new CatSim user routine.<br>
+
+This section is reserved for more advanced users. <br>
+
+The user can write his own m-files to be used by CatSim, and store them in a separate directory (e.g. user_mfiles). The user can add his own mfiles, for instance to generate a custom detector geometry, a custom detection process, a custom focal spot shape, a custom DAS model, a custom acquisition protocol, etc ... By specifying the corresponding callback functions in the configuration file, CatSim will use these user-defined functions instead of the standard CatSim routines.<br>
+
+For example, CatSim currently only has a uniform or a Performix focal spot. If the user wants to add his own focal spot routine, he has to write an m-file, e.g. MyFocalSpot.m, make sure it is in the user-mfiles directory, and – in the cfg file – define
+```
+callback_source ='MyFocalSpot'
+```
+If a certain capability is missing in CatSim, users can also submit a request for enhancement via the primary contacts or via catsim.openge.ge.com.
+If you modify or create routine(s), **_please_** contribute your work back into CatSim, so that others may benefit. See section 4: CatSim Development Process.
 
