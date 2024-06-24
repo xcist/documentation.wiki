@@ -361,26 +361,24 @@ The following sections describe different levels of using CatSim, ranging from t
 ## 9.1	Level 1: running a CatSim simulation
 Matlab is started by clicking on the Matlab icon (Windows) or by typing Matlab (Linux). If the installation is performed correctly and completely, CatSim is run from within Matlab using
 
-```
-catsim ConfigFilename;
-```
+<code>catsim *ConfigFilename*;</code>
+
 or
-```
-catsim('ConfigFilename');
-```
+
+<code>catsim('*ConfigFilename*');</code>
 
 where _ConfigFilename_ is the name of the configuration file: either including the full path, or relative to the current working directory. In general, the configuration file contains a list of “tags”, or keywords, that are set to either a string or a numeric value. The contents of the configuration file are discussed in detail in the next sections. The result of the simulation is written to a file specified in the configuration file, using a write routine specified in the configuration file (see section 10: Simulation modes & output).<br>
 
 CatSim can pre-compute a Monte Carlo scatter sinogram using
-```
-catscatter ConfigFilename;
-```
-This has to be done before the actual CatSim simulation. The result can be added to a CatSim simulation by using the callback routine _CatScatterCallback_. See section 29: Scatter.<br>
+
+<code>catscatter *ConfigFilename*;</code>
+
+This has to be done before the actual CatSim simulation. The result can be added to a CatSim simulation by using the callback routine <code>CatScatterCallback </code>. See section 29: Scatter.<br>
 
 Similarly, CatSim can generate an absorbed dose map using
-```
-catdose ConfigFilename;
-```
+
+<code>catdose *ConfigFilename*;</code>
+
 See section 31: CatDose.<br>
 
 For all of the above commands, note the terminating semicolon (;). This is used because these applications return the configuration (cfg) structure, which can be quite large. Matlab prints this to the console unless the semicolon is used. If you want to see the contents of cfg when the application exits, remove the trailing semicolon on the command line.<br>
@@ -446,9 +444,8 @@ In general, these can be invoked after running catsim, and the same configuratio
 
 All results of CatSim and related commands are written to files for which the base name is specified in the cfg structure:
 
-```
-cfg.results_basename = 'Basename';
-```
+<code>cfg.results_basename = *'Basename'*;</code>
+
 <i>Basename</i> can (optionally) include a full path. If a <i>Basename</i> is provided without a full path, then the <i>Basename</i> will be interpreted relative to the current Matlab working directory.<br>
 
 CatSim will automatically add an extension to complete the file name:
