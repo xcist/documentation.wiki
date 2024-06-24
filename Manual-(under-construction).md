@@ -404,7 +404,7 @@ and then disable the ones you don’t want enabled.<br>
 ## 9.3	Level 3: modifying or creating a new CatSim data file
 CatSim contains a number of data files, including the spectrum files, the material files, the bowtie files, and the phantom files. CatSim users can add their own data file and use them by specifying them in the cfg file. The detailed syntax of these data files is presented in the corresponding sections. CatSim has a utility to view, modify, or create a new phantom file. This utility is called PhantaSee and runs only in Matlab (preferably under windows). In many cases, users may find it easier to create or modify phantom files in a text editor. PhantaSee is documented in more detail in section 20: PhantaSee.<br>
 
-If you modify or create CatSim data file(s), please contribute your work back into CatSim, so that others may benefit. See section 3: Level 4: modifying or creating a new CatSim user routine.<br>
+If you modify or create CatSim data file(s), **_please_** contribute your work back into CatSim, so that others may benefit. See section 3: Level 4: modifying or creating a new CatSim user routine.<br>
 
 This section is reserved for more advanced users. <br>
 
@@ -416,4 +416,24 @@ callback_source ='MyFocalSpot'
 ```
 If a certain capability is missing in CatSim, users can also submit a request for enhancement via the primary contacts or via catsim.openge.ge.com.
 If you modify or create routine(s), **_please_** contribute your work back into CatSim, so that others may benefit. See section 4: CatSim Development Process.
+
+## 9.4	Level 4: modifying or creating a new CatSim core routine
+This is reserved for CatSim developers. Please visit catsim.openge.ge.com to report bugs or request any additional features. And please become a developer! See section 4: CatSim Development Process.
+
+# 10.	Simulation modes & output
+See the cfg variable summary in section 36.2.<br>
+
+A typical CatSim simulation model is given by:
+
+![](https://github.com/xcist/documentation/blob/master/images/CatSim%20Manual%20Section%2010%20Equation.PNG)
+
+where _yi_ is the detector signal at sinogram index i, k is the energy index, s is the beam sub-sampling index, Aik is the number of photons arriving at the detector without attenuator for energy bin k, liso is the intersection length between the line with index is and the object with index o, ok is the linear attenuation coefficient of object o at energy k, yikscatter is the scatter signal, for example computed by the Monte Carlo simulation, DQE is the detector quantum efficiency (fraction of photons absorbed), fCONV is a factor to convert from keV to the number of electrons, and electronic is the standard deviation of the electronic noise.<br>
+
+Performing all of these requires many different models, applied at different steps in the simulation process. Here we summarize the most commonly-used simulation modes and the output files they produce. <br>
+
+CatSim was originally developed to produce sinograms to be used in the process of developing new reconstruction algorithms. Therefore, the focus is on simulation, rather than reconstruction. However, CatSim is also used by non-reconstruction experts, for producing reconstructed images following simulation. Therefore, some basic “prep” and reconstruction functionality is included with CatSim.<br>
+
+In general, these can be invoked after running catsim, and the same configuration file can be used for prep and reconstruction as was used for the simulation itself, provided that the fields required by catprep and catsimrecon are specified in the configuration file.<br>
+
+All results of CatSim and related commands are written to files for which the base name is specified in the cfg structure:
 
