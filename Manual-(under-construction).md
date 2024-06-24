@@ -4,7 +4,7 @@ CatSim includes material files developed by Members of the Geant4 Collaboration 
 CatSim includes spectra produced using XSPECT (http://www.engin.umich.edu/class/ners580/ners-bioe_580/index580.html).
 
 # 2.	Document Use and Maintenance
-This document contains many hyperlinks. To navigate the document conveniently, the reader can use these hyperlinks, the subheadings in the GitHub Wiki Pages menu as well as "Page Up" and "Page Down" keys and mouse scrolling.<br>
+This document contains many hyperlinks. To navigate the document conveniently, the reader can use these hyperlinks, the subheadings in the GitHub Wiki Pages menu under "Manual", "Page Up" and "Page Down" keys, and mouse scrolling.<br>
 
 
 Any user may revise this document. If you find an error or omission, please fix it! If you do so, please summarize your revisions in section 41: Document revision log, increment the last field of this document’s revision number (in the document filename), and commit it to the SVN code repository under “Documents”.<br>
@@ -515,9 +515,8 @@ The detector bounding box computation is specified using<br>
 
 where 1 means that only v limits are computed for the detector bounding box, and 2 means that both u and v limits are used.
 
-![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_Table_1.png)
-
 **Table 1: Phantom types and associated callback functions** 
+![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_Table_1.png)
 
 ## 11.1	The voxelized projector
 ## 11.1.1	Voxelized projector usage
@@ -549,3 +548,64 @@ If the required memory size can fit in available RAM, then the entire phantom ca
 <code>cfg.enough_memory_for_voxelized_phantom = <i>Flag</i>;</code>
 
 If the flag is set to 1, CatSim will attempt to load the entire phantom, and a fatal error will occur if there is insufficient memory. In that case, the flag must be set to 0 in order to perform the simulation.
+
+### 11.1.2	Voxelized projector validation
+To validate the voxelized projector when using multiple materials and a polychromatic spectrum, we ran two experiments, using multiple variations in each. One experiment used an analytic phantom and the analytic and voxelized projectors; the second experiment used an NCAT phantom and the NCAT and voxelized projectors. In each experiment, we compared the results of the two projectors after reconstructing images using identical reconstruction parameters.<br>
+
+For the configuration files used for these experiments, see <br>
+
+```
+/base/samples/test_uniformity/readme.txt
+/base/samples/test_NCAT/readme.txt
+```
+
+
+All experiments were performed under the following conditions:
+1.	Multi-material phantoms were used.
+2.	A 120 kVp spectrum was applied, using (12) 10 keV bins.
+3.	“LightSpeed VCT” system and detector geometry were used. For some of Experiment 2, the detector pixels were binned 4X and the number of views was reduced 4X.
+4.	<u>No source or detector oversampling</u> was used for the analytic and NCAT projectors.
+5.	Oversampling of 11 was used when voxelizing the phantoms.<br.
+
+
+<b><u>Experiment 1: Methods</u></b><br>
+For this experiment, water cylinders of 100 mm and 400 mm diameter were used. Only 2D simulations were performed. The phantoms were voxelized using different pixel sizes, but constant voxelized phantom volume sizes were used for all pixel sizes: 120 mm for the 100 mm cylinder, and 480 mm for the 400 mm cylinder. The phantoms were voxelized using a Z voxel size of 10X the XY voxel size. All simulations were reconstructed using a pixel size of (1 mm)2, using a reconstructed FOV the same size as the phantom volume size (120 mm for the 100 mm cylinder, and 480 mm for the 400 mm cylinder). Table 2 summarizes all relevant simulation parameters.
+
+**Table 2: Simulation parameters (uniformity phantoms)**
+![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_Table_2.png)
+
+<b><u>Experiment 1: Results and Discussion</u></b>
+See Figure 7: Analytic and Voxelized simulation results (uniformity phantoms).<br>
+
+The 100 mm phantom is in the left three columns, and the 400 mm phantom is in the right three columns. Within each group, the voxelized phantom pixel size decreases from 1.25 mm, to 1 mm, to 0.5 mm. Note that given the 1 mm reconstructed pixel size, the Nyquist frequency at isocenter is 0.5 mm, which suggests that the phantom pixel size should ideally be less than 0.5 mm. However, for best simulation performance, one might want to compromise on that. This experiment was intended to evaluate the effect of such a compromise.<br>
+
+The top row of images contains the reconstructions from the analytic phantoms/projector. Within each group of three, the images are identical (the analytic results are independent of the voxelized phantom’s pixel size); the image is duplicated for clarity.<br>
+
+The second row of images contains the reconstructions from the voxelized phantoms/projector, displayed with the same window and level as the first row (level = 0 HU, window = 20 HU).<br>
+
+The third row is the difference between the two, displayed with level = 0 HU, window = 10 HU.<br>
+
+The bottom row is a histogram of the difference.<br>
+
+Note that r the analytic simulation isn’t considered to be “ground truth”, in part because no oversampling was used. In principle, for a small enough phantom voxel size, the voxelized simulation should produce more precise edges than the analytic simulation.<br>
+
+In the 100 mm cylinder images, we can see some subtle aliasing artifacts, which reduce as the phantom pixel size decreases, and are “mostly” gone when a 0.5 mm phantom pixel is used. The width of the histogram of the difference image decreases accordingly.<br>
+
+In the 400 mm phantom images, we see the same trend, however the artifacts are more severe, and the distribution is broader.<br>
+
+Note that for both phantoms, for the pixel sizes used, we see continued reductions in artifacts. Therefore, even using a relatively small phantom pixel size, we get better results with the analytic simulation, with no oversampling. Further evaluation might be interesting, using “ultra-fine” voxels of perhaps 0.25 mm or less.
+ 
+<b><u>Experiment 2: Methods</u></b>
+This experiment has a few purposes:<br>
+
+1.	Evaluate the voxelized projector using a realistic, anatomical phantom containing biological materials.
+2.	Evaluate the voxelized projector using a two dimensional (2D) phantom and an equivalent three dimensional (3D) phantom.
+3.	Evaluate the voxelized projector’s 3D performance at the center and edge of the cone angle (i.e. center and first slices).
+4.	Verify the results from Experiment 1, applied to an anatomical phantom, at the center and first slices.<br>
+
+An NCAT thoracic phantom of <600 mm diameter was used. One 2D and three 3D simulations were performed. The phantom was voxelized using different pixel sizes, but a voxelized phantom volume size of (600 mm)<sup>2</sup> × 60 mm was used for all pixel sizes. Simulations were reconstructed using a voxel size of either (5 mm)<sup>2</sup>, (5 mm)<sup>3</sup>, or (1 mm)<sup>3</sup>, always using a (500 mm)<sup>2</sup> reconstructed FOV. Table 3 summarizes all relevant simulation parameters.<br>
+
+<b>Table 3: Simulation parameters (NCAT phantoms)</b>
+![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_Table_3.png)
+
+
