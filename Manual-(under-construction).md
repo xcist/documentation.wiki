@@ -448,3 +448,38 @@ In general, these can be invoked after running catsim, and the same configuratio
 
 All results of CatSim and related commands are written to files for which the base name is specified in the cfg structure:
 
+```
+cfg.results_basename = 'Basename';
+```
+<i>Basename</i> can (optionally) include a full path. If a <i>Basename</i> is provided without a full path, then the <i>Basename</i> will be interpreted relative to the current Matlab working directory.<br>
+
+CatSim will automatically add an extension to complete the file name:
+```
+.scan	regular scan, without prep
+.offset	offset scan
+.air	air scan
+.prep	prepped scan
+.recon	reconstructed image or volume
+```
+
+A number of fields are used to define what type of simulation catsim should perform. 
+```
+cfg.this_is_an_airscan = 0;
+cfg.this_is_an_offsetscan = 0;
+```
+These fields define whether the current simulation experiment is an air scan or offset scan (yes=1; no=0). An air scan is a scan without phantom, so any phantom will be ignored. An offset scan is a scan without X-rays and without phantom, so any mA settings and phantoms will be ignored. The number of views to be used for an air or offset scan is defined in the scan protocol (see section 13: Scan protocol). Air and offset scans are written to files with extension .air and .offset.
+```
+cfg.compute_airscan = 1;
+cfg.compute_offsetscan = 1;
+```
+These fields define whether CatSim should also compute the air and offset scans, along with the regular scan. This is required if the convert_to_prep flag is set and no air scan or offset scan has been computed yet.
+```
+cfg.convert_to_prep = 1;
+```
+This field defines whether the prep steps should be performed. (See section 26: Prep)
+For most simulations it is desired to write the entire sinogram to a single file. For very large simulations it may be desired to write the data in separate files per view. This is decided by changing a flag in the cfg structure:
+```cfg.split_files_per_view = 0
+```
+The default value is 0, in which case all results are appended to the same file. 
+
+
