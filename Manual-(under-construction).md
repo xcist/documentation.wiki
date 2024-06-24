@@ -313,3 +313,44 @@ When CatSim writes image volumes to file, they’re written by first flipping th
 
 We made this choice to be compatible with the format used by image viewers, and so that phantoms and images appear as most users would expect, with positive Y “up”.
 
+![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_6.png)
+
+**Figure 6: CatSim's "external" image volume data storage**
+
+## 7.5	Examples
+There is a set of phantoms, and corresponding configuration files, which can be used to further understand these concepts. See
+```
+/base/samples/test_orientation/readme.txt
+```
+# 8.	File types and directories
+In the Open GE repository and in the primary directory of your local CatSim installation, the following subdirectories exist:
+
+```
+base/	* non-GE-proprietary common files (independent of system model)
+LS16/	* Files that were first created to model the LightSpeed 16 specifically
+VCT/	* Files that were first created to model the LightSpeed VCT specifically
+obsolete/	* not recommended for use – provided for compatibility
+base_prop/	GE-proprietary common files (independent of system model)
+HD/	Files that were first created to model the Discovery CT750 HD specifically
+Future/	Files that were first created to model a future revision of GEHC CT
+IGCT/	Files that were created to model inverse geometry CT source and system technology
+PCED/	Files that were created to model photon-counting energy-discriminating detector technology
+NCAT/	* Files associated with Paul Segars’ proprietary NCAT software
+make_dist/	Files used to package up CatSim for distribution
+```
+Note that since some content within CatSim is GE-proprietary or restricted, permission to access each directory is granted on an individual basis. Everyone should have access to the directories designated by (*) above. If you don’t have access to these directories or if you think you need access to a restricted directory, please contact: [catsim_admins@ge.com](mailto:catsim_admins@ge.com). <br>
+
+CatSim uses a number of different input and output files, which by default (but not necessarily) are located in the different sub-directories, beneath the above-listed directories.
+```
+bin/	compiled C-code
+bowtie/	bowtie files
+docs/	documentation
+materials/	material definitions
+phantoms/	software phantom definitions
+spectrum/	spectrum data files
+mfiles/	core CatSim mfiles – do not modify !
+samples/	sample configuration scripts
+src/	C source code
+```
+The syntax of the different file types is discussed in subsequent sections.
+
