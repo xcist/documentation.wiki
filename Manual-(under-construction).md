@@ -4,7 +4,8 @@ CatSim includes material files developed by Members of the Geant4 Collaboration 
 CatSim includes spectra produced using XSPECT (http://www.engin.umich.edu/class/ners580/ners-bioe_580/index580.html).
 
 # 2.	Document Use and Maintenance
-This document contains many hyperlinks – in the Table of Contents, the Table of Figures, and many cross-references to sections and figures. To navigate the document conveniently, the reader can use these links as well as Word 2003’s left-arrow and right-arrow buttons (on the “Web” toolbar) or Word 2010’s left-arrow and right-arrow buttons (customize, select “All Commands”, select “Back” and “Forward”).<br>
+This document contains many hyperlinks – in the Table of Contents, the Table of Figures, and many cross-references to sections and figures. To navigate the document conveniently, the reader can use these links as well as "Page Up" and "Page Down".<br>
+
 
 Any user may revise this document. If you find an error or omission, please fix it! If you do so, please summarize your revisions in section 41: Document revision log, increment the last field of this document’s revision number (in the document filename), and commit it to the SVN code repository under “Documents”.<br>
 
