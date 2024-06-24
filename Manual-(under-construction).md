@@ -513,3 +513,7 @@ The detector bounding box computation is specified using<br>
 <code>cfg.detector_bounding_box_strategy=2;</code>
 
 where 1 means that only v limits are computed for the detector bounding box, and 2 means that both u and v limits are used.
+
+![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_Table_1.png)
+
+**Table 1: Phantom types and associated callback functions** 
