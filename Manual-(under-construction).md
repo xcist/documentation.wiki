@@ -432,13 +432,11 @@ where:<br>
 * <i>k</i> is the energy index, <i>s</i> is the beam sub-sampling index,<br>
 * <i>A<sub>ik</i> is the number of photons arriving at the detector without attenuator for energy bin <i>k</i>, <br>
 * <i>I<sub>iso</i> is the intersection length between the line with index is and the object with index <i>o</i>,<br>
-* <i>mu<sub>ok</i> is the linear attenuation coefficient of object <i>o</i> at energy <i>k</i>, <br>
+* <i>&#956;<sub>ok</i> is the linear attenuation coefficient of object <i>o</i> at energy <i>k</i>, <br>
 * <i>y<sub>ik</sub><sup>scatter</sup></i> is the scatter signal, for example computed by the Monte Carlo simulation, <br>
 * <i>DQE</i> is the detector quantum efficiency (fraction of photons absorbed),<br>
 * <i>f<sub>CONV</i> is a factor to convert from keV to the number of electrons, and <br>
-* <i>sigma<sub>electronic</i> is the standard deviation of the electronic noise.<br>
-
-
+* <i>&#963;<sub>electronic</i> is the standard deviation of the electronic noise.<br>
 
 Performing all of these requires many different models, applied at different steps in the simulation process. Here we summarize the most commonly-used simulation modes and the output files they produce. <br>
 
@@ -476,9 +474,11 @@ These fields define whether CatSim should also compute the air and offset scans,
 ```
 cfg.convert_to_prep = 1;
 ```
-This field defines whether the prep steps should be performed. (See section 26: Prep)
+This field defines whether the prep steps should be performed. (See section 26: Prep)<br>
+
 For most simulations it is desired to write the entire sinogram to a single file. For very large simulations it may be desired to write the data in separate files per view. This is decided by changing a flag in the cfg structure:
-```cfg.split_files_per_view = 0
+```
+cfg.split_files_per_view = 0
 ```
 The default value is 0, in which case all results are appended to the same file. 
 
