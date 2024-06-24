@@ -326,31 +326,68 @@ There is a set of phantoms, and corresponding configuration files, which can be 
 In the Open GE repository and in the primary directory of your local CatSim installation, the following subdirectories exist:
 
 ```
-base/	* non-GE-proprietary common files (independent of system model)
-LS16/	* Files that were first created to model the LightSpeed 16 specifically
-VCT/	* Files that were first created to model the LightSpeed VCT specifically
-obsolete/	* not recommended for use – provided for compatibility
-base_prop/	GE-proprietary common files (independent of system model)
-HD/	Files that were first created to model the Discovery CT750 HD specifically
-Future/	Files that were first created to model a future revision of GEHC CT
-IGCT/	Files that were created to model inverse geometry CT source and system technology
-PCED/	Files that were created to model photon-counting energy-discriminating detector technology
-NCAT/	* Files associated with Paul Segars’ proprietary NCAT software
-make_dist/	Files used to package up CatSim for distribution
+base/	    * non-GE-proprietary common files (independent of system model)
+LS16/	    * Files that were first created to model the LightSpeed 16 specifically
+VCT/	    * Files that were first created to model the LightSpeed VCT specifically
+obsolete    * not recommended for use – provided for compatibility
+base_prop/    GE-proprietary common files (independent of system model)
+HD/	      Files that were first created to model the Discovery CT750 HD specifically
+Future/	      Files that were first created to model a future revision of GEHC CT
+IGCT/	      Files that were created to model inverse geometry CT source and system technology
+PCED/	      Files that were created to model photon-counting energy-discriminating detector technology
+NCAT/	    * Files associated with Paul Segars’ proprietary NCAT software
+make_dist/    Files used to package up CatSim for distribution
 ```
 Note that since some content within CatSim is GE-proprietary or restricted, permission to access each directory is granted on an individual basis. Everyone should have access to the directories designated by (*) above. If you don’t have access to these directories or if you think you need access to a restricted directory, please contact: [catsim_admins@ge.com](mailto:catsim_admins@ge.com). <br>
 
 CatSim uses a number of different input and output files, which by default (but not necessarily) are located in the different sub-directories, beneath the above-listed directories.
 ```
-bin/	compiled C-code
-bowtie/	bowtie files
-docs/	documentation
-materials/	material definitions
-phantoms/	software phantom definitions
-spectrum/	spectrum data files
-mfiles/	core CatSim mfiles – do not modify !
-samples/	sample configuration scripts
-src/	C source code
+bin/	      compiled C-code
+bowtie/	      bowtie files
+docs/	      documentation
+materials/    material definitions
+phantoms/     software phantom definitions
+spectrum/     spectrum data files
+mfiles/	      core CatSim mfiles – do not modify !
+samples/      sample configuration scripts
+src/	      C source code
 ```
 The syntax of the different file types is discussed in subsequent sections.
+
+# 9.	Getting started
+The following sections describe different levels of using CatSim, ranging from the most elementary usage (level 1) to reprogramming of the CatSim core routines (level 5).
+## 9.1	Level 1: running a CatSim simulation
+Matlab is started by clicking on the Matlab icon (Windows) or by typing Matlab (Linux). If the installation is performed correctly and completely, CatSim is run from within Matlab using
+
+```
+catsim ConfigFilename;
+```
+or
+```
+catsim('ConfigFilename');
+```
+
+where _ConfigFilename_ is the name of the configuration file: either including the full path, or relative to the current working directory. In general, the configuration file contains a list of “tags”, or keywords, that are set to either a string or a numeric value. The contents of the configuration file are discussed in detail in the next sections. The result of the simulation is written to a file specified in the configuration file, using a write routine specified in the configuration file (see section 10: Simulation modes & output).<br>
+
+CatSim can pre-compute a Monte Carlo scatter sinogram using
+```
+catscatter ConfigFilename;
+```
+This has to be done before the actual CatSim simulation. The result can be added to a CatSim simulation by using the callback routine _CatScatterCallback_. See section 29: Scatter.<br>
+
+Similarly, CatSim can generate an absorbed dose map using
+```
+catdose ConfigFilename;
+```
+See section 31: CatDose.<br>
+
+For all of the above commands, note the terminating semicolon (;). This is used because these applications return the configuration (cfg) structure, which can be quite large. Matlab prints this to the console unless the semicolon is used. If you want to see the contents of cfg when the application exits, remove the trailing semicolon on the command line.<br>
+
+For all of the above commands, the adjust flag is optionally used to pass a string with commands to adjust the configuration specified by the configfile. For example
+```
+adjust='cfg.phantom_filename=W20.pp; cfg.phantom_scale=10;'
+catsim('test.cfg', '', adjust);
+```
+This makes it possible to run a simulation as specified in a cfg-file, but with a few adjusted parameters. This makes it possible to produce variations of simulations that are invoked by a script. This is convenient for some experiments, however in general this approach has the disadvantage that the actual configuration for each variation is undocumented. For most situations, defining a new cfg-file for every single CatSim experiment will ensure that each simulation experiment is uniquely defined by its configuration file.
+
 
