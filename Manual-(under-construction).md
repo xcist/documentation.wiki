@@ -292,3 +292,24 @@ For some CatSim functions, in particular C functions that use the Distance-Drive
 ```
 VoxelValue = ImageVolme(X, Y, Z)
 ```
+
+## 7.4	Data storage in files
+A long-standing convention in image display is to write from the top left corner of the display – the display columns are therefore written from left to right (like Figure 3), but the display rows are written from top to bottom (unlike Figure 3). Television works this way, and therefore a great number of image display software standards assume this format by default (such as the DICOM standard, and commonly-used utilities like ImageJ). Therefore, if we write data to files in the CatSim’s “internal” format as defined above, the lowest index (and therefore lowest coordinate) gets written first. When such a files is displayed, the lowest index (coordinate) gets written first, at the top of the display. Therefore, the image appears to be flipped top-to-bottom.<br>
+
+Fortunately, the common display conventions are the same as CatSim’s conventions when it comes to which dimension is fastest-changing and which is slowest. In television “raster scanning” sweeps across all columns along a row (sweep X’s left to right, at constant Y) and then increments the row to create a 2D image. Subsequent images (in time) can be thought of as subsequent “slices”, or increasing Z. Therefore, our convention of “DetectorRow major” works out fine to display detector projections, and our convention of “Z major, X minor” works out fine to display image volumes.<br>
+
+### 7.4.1	Projection images
+When CatSim writes projection images to file, they’re written in CatSim’s “internal” format. When displayed, these images appear as shown in Figure 5. <br>
+We made this choice to be compatible with the format written by actual scanners, and because people who are familiar with working with projection images expect this format.
+
+![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_5.png)
+
+**Figure 5: CatSim's "external" projection image data storage, as displayed**
+
+### 7.4.2	Image volumes<br>
+CatSim writes image volumes when CatVoxel writes a voxelized phantom, when CatSimRecon writes a reconstructed volume, or when CatDose, CatMC, or CatScatter produce their output volumes. CatSim reads image volumes when CatSim, CatDose, CatMC, or CatScatter reads a voxelized phantom.<br>
+
+When CatSim writes image volumes to file, they’re written by first flipping the Y index of CatSim’s “internal” format. When displayed, these images appear as shown in Figure 6. When CatSim reads image volumes from file, the Y index is “flipped” to put it into CatSim’s “internal” format.<br>
+
+We made this choice to be compatible with the format used by image viewers, and so that phantoms and images appear as most users would expect, with positive Y “up”.
+
