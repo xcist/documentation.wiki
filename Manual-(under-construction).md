@@ -479,4 +479,37 @@ cfg.split_files_per_view = 0
 ```
 The default value is 0, in which case all results are appended to the same file. 
 
+# 11.	Projector<br>
+See the cfg variable summary in section 36.3.<br>
+As explained in section 6: Software architecture, CatSim is in principle able to use different phantom types, provided a C library is provided to perform the corresponding projection operations. The projector is specified by the field<br>
 
+<code>cfg.callback_projector = *'ProjectorCallbackFunctionName'*;</code><br>
+
+Where _ProjectorCallbackFunctionName_ is one of
+```
+'C_Projector_Analytic'
+'C_Projector_NCAT'
+'C_Projector_Polygon'
+'C_Projector_Voxelized'
+```
+These all have been reasonable well tested, with the exception of the polygon projector. Prior to Release 5.7, the voxelized projector was limited to a monochromatic spectrum and a single material (water). With Release 5.7, we extended the voxelized projector to perform polychromatic simulations of multi-material voxelized phantoms.<br>
+
+The core <code>catsim.m</code> routine has only a few calls to the C libraries. The various components in the projection process are parsed and passed to C in the following sequence, via the routines specified by these variables:
+```
+cfg.callback_getphantom
+cfg.callback_setMaterial
+cfg.callback_setSource
+cfg.callback_setDetector
+cfg.callback_projector
+```
+The type of phantom that is used determines the projector callback required, which in turn determines the callback that will be used for each of the others. This relationship is summarized in Table 1: Phantom types and associated callback functions. Also see section 36: Summary of cfg structure parameters for details of these dependencies.<br>
+
+Some projectors also use the following fields:<br>
+
+The maximum number of threads is specified using<br>
+<code>cfg.n_threads=1;</code>
+
+The detector bounding box computation is specified using<br>
+<code>cfg.detector_bounding_box_strategy=2;</code>
+
+where 1 means that only v limits are computed for the detector bounding box, and 2 means that both u and v limits are used.
