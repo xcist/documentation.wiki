@@ -608,4 +608,44 @@ An NCAT thoracic phantom of <600 mm diameter was used. One 2D and three 3D simul
 <b>Table 3: Simulation parameters (NCAT phantoms)</b>
 ![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_Table_3.png)
 
+<b><u>Experiment 2: Results and Discussion</u></b><br>
+
+See Figure 8: NCAT and Voxelized simulation results (NCAT phantom, center slice) and Figure 9: NCAT and Voxelized simulation results (NCAT phantom, first slice).<br>
+
+The “coarse” simulations (5 mm reconstructed pixels) are in the left two columns, and the “medium” and “fine” simulations (1 mm reconstructed pixels) are in the next two columns.<br>
+
+The “coarse” simulations include one 2D example and one 3D example. The purpose of these was to compare 2D and 3D functionality, and to evaluate the utility of using fairly coarse resolution to produce quick results. The purpose of the “fine” examples was to compare different phantom resolutions (an extension of Experiment 1).<br>
+
+The top row of images contains the reconstructions from the NCAT phantoms/projector. Within each group of two, the images are identical (the NCAT results are independent of the voxelized phantom’s pixel size); the image is duplicated for clarity. The image at the far right in this row is the difference between the two images to the left; its zero values verify that these are the same image.<br>
+
+The second row of images contains the reconstructions from the voxelized phantoms/projector, displayed with the same window and level as the first row (level = 0 HU, window = 100 HU).<br>
+
+The third row is the difference between the two, displayed with level = 0 HU, window = 50 HU.<br>
+
+<b><u>Experiment 2, center slice results</u></b> (see Figure 8)<br>
+
+In the “coarse” images, we can see substantial aliasing artifacts, due to the substantial undersampling. Even with these artifacts, it seems that these results might be of some use in some applications. Perhaps a more optimal performance/quality tradeoff can be found through further experimentation. The results seem very similar between the 2D and 3D examples, with the exception of the feature in the right lung (left side of image). This was not investigated.<br>
+
+In the “medium” and “fine” images, we can see greatly reduced aliasing artifacts, especially with the “fine” results (using the phantom containing 0.5 mm voxels). The image in the middle row of the far right column is the difference between the two images to the left. This shows that reducing the phantom voxel size is affecting the results at the edges of features in the phantom. This is entirely consistent with our Experiment 1 results. As was found with Experiment 1, it might be interesting to try an even smaller phantom voxel size.<br>
+
+In both the “coarse” and “fine” images, we see a curious difference between the NCAT and voxelized results, in the form of an asymmetry. The streak artifact in the difference images emanating from the patient’s left arm (right side of the image) is a residue of the “truncation artifact” that exists in the images both the NCAT and voxelized projectors. The truncation artifact itself is as expected. The mystery is: why does the voxelized result agree with the NCAT result better on one side than the other?<br>
+
+<b><u>Experiment 2, first slice results</u></b> (see Figure 9) <br>
+
+In terms of aliasing, the results for all images are consistent with the center slice results, and are as expected.<br>
+
+Note the large object in all images in the right lung (left side of images). This is assumed to be a tumor.<br>
+
+As expected, the results from both the NCAT and voxelized simulations contain what appear to be cone-beam artifacts. Comparing the results from the NCAT and voxelized phantoms/projectors, we see a difference in the degree of cone-beam artifacts. This is attributed to the phantom voxel size, since the disagreement is reduced when the phantom voxel size is reduced from (1.0 mm)<sup>2</sup> to (0.5 mm)<sup>2</sup>.<br>
+
+Finally, note the substantial artifacts in the difference images, at the spine and in the left lung (right side of images). These were not investigated.
+
+![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_7.png)<br>
+**Figure 7: Analytic and Voxelized simulation results (uniformity phantoms)**<br>
+
+![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_8.png)<br>
+**Figure 8: NCAT and Voxelized simulation results (NCAT phantom, center slice)**<br>
+
+
+
 
