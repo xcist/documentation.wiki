@@ -1018,13 +1018,12 @@ Files in the .ppm file syntax are read in by executing them as Matlab scripts. A
 
 <table>
 <tr>
-<td>object.material</td>
+<td><code>object.material</code></td>
 <td>filename that describes the material or an index into the <code>materialList</code> (for example, if the <code>materialList</code> contains <code>‘water’</code>, and <code>‘bone’</code>, one could use the number 2 instead of the string <code>‘bone’</code>.</td>
 </tr>
 
 <tr>
-<td>
-object.density</td>
+<td><code>object.density</code></td>
 <td>A density relative to the default density of the material.</td>
 
 </table>
@@ -1033,12 +1032,12 @@ object.density</td>
 
 <table>
 <tr>
-<td>object.vertices</td>
+<td><code>object.vertices</code></td>
 <td>The vertices of the polygon</td>
 </tr>
 
 <tr>
-<td>object.tri_inds</td>
+<td><code>object.tri_inds</code></td>
 <td>The indices of the vertices of each triangular face.  Faces with more than three vertices should be subdivided into triangles.</td>
 </tr>
 </table>
@@ -1048,57 +1047,57 @@ object.density</td>
 
 <table>
 <tr>
-<td>object.center</td>
+<td><code>object.center</code></td>
 <td>The center of the object</td>
 </tr>
 
 <tr>
-<td>object.half_axes</td>
+<td><code>object.half_axes</code></td>
 <td>The size of the object along 3 object axes</td>
 </tr>
 
 <tr>
-<td>object.euler_angs</td>
+<td><code>object.euler_angs</code></td>
 <td>Three rotation angles that are applied sequentially (about z, y, and z axes respectively) in order to rotate the object to the desired orientation</td>
 </tr>
 
 <tr>
-<td>object.type</td>
+<td><code>object.type</code></td>
 <td>can be any of the following: <code>Ellipsoid, Cylinder, Torus, Cone, Hyperboloid2, Hyperboloid1, VesselSeg, Box</code></td>
 </tr>
 
 <tr>
-<td>object.axial_lims</td>
+<td><code>object.axial_lims</code></td>
 <td>Simple way to establish two basic clipping planes for cones and hyperboloids</td>
 </tr>
 
 <tr>
-<td>object.shape</td>
+<td><code>object.shape</code></td>
 <td>Used only for the torus object to define the thickness relative to the radius of curvature</td>
 </tr>
 
 <tr>
-<td>object.clip</td>
+<td><code>object.clip</code></td>
 <td>A set of clipping planes specified as a vector and a distance</td>
 </tr>
 
 <tr>
-<td>object.name</td>
+<td><code>object.name</code></td>
 <td>object name (optional... used in PhantaSee)</td>
 </tr>
 
 <tr>
-<td>object.color</rd>
+<td><code>object.color</code></rd>
 <td>optional... used only in PhantaSee</td>
 </tr>
 
 <tr>
-<td>object.group</td>
+<td><code>object.group</code></td>
 <td>optional... used only in PhantaSee</td>
 </tr>
 
 <tr>
-<td>object.transparency</td>
+<td><code>object.transparency</code></td>
 <td>optional... used only in PhantaSee</td>
 </tr>
 
