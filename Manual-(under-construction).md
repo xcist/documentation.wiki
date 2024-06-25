@@ -924,5 +924,32 @@ The ASCII text-files for the material composition and constants are located in a
 
 The mass attenuation coefficients of the materials are determined from files that are stored in subdirectories under <code>catsim/materials</code>. These files separate the energy-dependent Compton, photoelectric, and Rayleigh absorption processes for each element. These files were obtained from Geant4, and are used under the Geant4 Software License, found at http://geant4.cern.ch/license/LICENSE.html.
 
+# 18.	Phantom
+See the <code>cfg</code> variable summary in section 36.11.<br>
+
+CatSim accepts three different phantom syntaxes, as well as voxelized phantoms. These are described in sections 18.1: FORBILD syntax, 18.2: CatSim syntax, and 18.3: NURB syntax.<br>
+
+Any of the phantoms can be converted to a voxelized phantom using the function <code>catvoxel.m</code>. This will produce output that can be used by <code>catdose.m</code> and <code>catscatter.m</code> as well as by <code>catsim.m</code>.<br>
+
+The routine that reads and parses the phantom is specified using
+<code>cfg.callback_phantom = '<i>PhantomCallback</i>';</code><br>
+where '<i>PhantomCallback</i>' is one of
+```
+'Phantom_Analytic'
+'Phantom_NCAT'
+'Phantom_Voxelized'
+```
+<br>
+This is set according to which type of phantom file is used, and which projector callback is specified. For details of these dependencies see Table 1: Phantom types and associated callback functions, and section 36: Summary of cfg structure parameters.<br>
+
+The phantom file is given by<br>
+
+<code>cfg.phantom_filename = '<i>FileName</i>';</code><br>
+
+where <i>FileName</i> is a file with extension <code>.pp</code> (FORBILD syntax), <code>.ppm </code>(CatSim syntax), or <code>.nrb</code> (NCAT syntax). These can be located in the phantoms directory, but a full path can be included optionally, or the file can be specified relative to the current working directory.<br>
+
+<code>cfg.phantom_scale = <i>ScaleFactor</i>;<br>
+
+is an optional scale factor to be applied to the phantom. Generally CatSim uses mm for all dimensions. Since a lot of the FORBILD phantoms are defined in cm, they need to be combined with a scale factor of 10 in order to represent the correct phantom sizes in mm. Similarly, any phantom can be scaled up and down to represent the same phantom with different sizes.
 
 
