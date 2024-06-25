@@ -1286,7 +1286,7 @@ For voxels that are intersected by an analytic shape, the value of that voxel fo
 
 The precision with which partial voxels are calculated is determined by <code>cfg.vol_os</code>. To explain this requires a brief summary of the inner workings of CatVoxel. The 3D image is formed by computing object intersection points along a series of parallel rays through the phantom. If <code>cfg.vol_os</code> is 1, there is one ray for each (x,y) pair in your 3D grid (or in other words, for each 1-D stack of voxels in the z direction). CatVoxel outputs for each of these voxels the average linear attenuation coefficient on the line segment formed by the intersection of the ray and the voxel. If <code>cfg.vol_os</code> is N, there are N<sup>2</sup> rays used (a uniform N by N grid) for each stack of voxels. In this case, the average is taken over the intersection between a voxel and all N<sup>2</sup> rays. The higher N is, the better the estimate of the average linear attenuation coefficient in each voxel will be, and the longer CatVoxel will take to run.<br>
 
-If you want to use these voxelized phantoms for catdose, you need to also write a .vp file (i.e., set <code>cfg.write_vp = 1</code>). Alternatively, you can use an analytic phantom directly as input to catdose or catscatter and these programs will convert them to voxelized phantoms internally. <br>
+If you want to use these voxelized phantoms for catdose, you need to also write a <code>.vp</code> file (i.e., set <code>cfg.write_vp = 1</code>). Alternatively, you can use an analytic phantom directly as input to catdose or catscatter and these programs will convert them to voxelized phantoms internally. <br>
 
 A <code>.vp</code> file describes a voxelized phantom.  Such files can be used as input for catvoxel. They contain the following information:
 ```
@@ -1321,3 +1321,34 @@ vp.x_size{1} = 2.000000;
 vp.y_size{1} = 2.000000;
 vp.z_size{1} = 2.000000;
 ```
+
+
+<b><u>CatVoxel examples:</u></b><br>
+
+The following examples convert a simple analytic phantom to a voxelized equivalent. They produce image volumes for each material in the phantom (in this case PMMA and water). The data in the image volumes represent the fraction, by volume, of each material in each voxel. The image volumes will be written to the /base/phantoms directory. These can be viewed using an image viewer such as ImageJ. For each of these, read /base/phantoms/CTDI_16cm_0p6ccWaterChambers.VolumeFraction_pmma into your viewer. The data type is 32-bit real Leave each viewer window open, because each example will overwrite the files from the previous ones.<br>
+
+```
+catvoxel('test_catvoxel_Analytic_materials.cfg', '', 'cfg.vol_os=1', 'cfg.recon_size=80');
+```
+
+will produce a low spatial resolution conversion, using no oversampling. The matrix size is 80x80x1.<br>
+```
+catvoxel('test_catvoxel_Analytic_materials.cfg', '', 'cfg.vol_os=11', 'cfg.recon_size=80');
+```
+
+will produce a low spatial resolution conversion, using typical oversampling. The matrix size is 80x80x1. Inspect this image, and compare with the previous example. The gradient at the boundaries are a result of the oversampling. Note that with insufficient oversampling, the phantom conversion process could produce an unacceptably asymmetric phantom.<br>
+
+Screenshots of the previous two examples are shown in Figure 11.
+```
+catvoxel('test_catvoxel_Analytic_materials.cfg', '', 'cfg.vol_os=11', 'cfg.recon_size=200');
+```
+
+will produce a higher spatial resolution conversion (1 mm pixels), using typical oversampling. The matrix size is 200x200x1. Inspect this image, and compare with the previous example. The edges are smoother, but since these pixels are similar in size to a typical reconstruction grid, this phantom may not be an acceptable equivalent to the original analytic phantom.<br>
+```
+catvoxel('test_catvoxel_Analytic_materials.cfg', '', 'cfg.vol_os=11', 'cfg.recon_size=1000');
+```
+
+will produce an even higher spatial resolution conversion (0.2 mm pixels), using typical oversampling. The matrix size is 1000x1000x1. Inspect this image, and compare with the previous example. The edges are smoother yet. Since these pixels are smaller than those used in a typical reconstruction grid, this phantom may be an acceptable equivalent to the original analytic phantom. However, phantoms with such small voxel size suffer from two disadvantages: the phantoms take longer to construct, and simulations that use them will take longer to run.<br>
+
+Screenshots of the two previous examples are shown in Figure 12.
+
