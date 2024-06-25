@@ -801,18 +801,23 @@ In 2011, the existing CatSim x-ray spectrum files were carefully evaluated relat
 The results led us to a new strategy for CatSim spectra:
 1. For most accurate results, use the new spectrum files in the “spectrum” directory. These include the attenuation of the inherent filtration of the VCT/HD (“Hercules”) X-ray tube. They are named in the format <code>xspect_tar7_<i>kVp</i>_filt.dat</code>, which indicates that they were produced using XSPECT (v3.5), a 7° tungsten anode angle, <i>kVp</i> available from 60 to 160 kVp in 10 kVp steps, and the <b>inherent filtration was applied</b>. These spectra were only evaluated <u>in the central few planes</u>; expect some modest errors at the extreme ends of the VCT/HD cone beam.<br>
 
+<ul>
 When using these files, if you want to use the spectrum of the VCT/HD, be sure that the <code>cfg.flat_filters</code> parameter is not specified in your configuration file. (This will default to no added filtration.) But of course, if you want to simulate a system that has added filtration, <code>cfg.flat_filters</code> can be used to do that.<br>
 
 The older spectrum files (sp_<i>kVp</i>.dat and VCT<i>kVp</i>N.dat, as well as a few miscellaneous others) were moved to a “obsolete/spectrum” directory. If you would like to use these files, (e.g. for compatibility with older experiments) you will need to revise your configuration file to point to the “obsolete/spectrum” directory. Please do <u>not</u> move them into the primary “spectrum” directory in your local copy of CatSim, because then if you inadvertently “commit” these back into the CatSim code repository, they will be in the wrong place.<br>
+</ul>
 
 2.	If you want to perform simulations with other conditions (e.g. other anode angles, inherent filtration, etc.), there are a few options:<br>
 
-a)	You can use the same spectrum files, but add more filtration using the <code>cfg.flat_filters</code> parameter.<br>
+<ul>
+a. You can use the same spectrum files, but add more filtration using the <code>cfg.flat_filters</code> parameter.<br>
 
-b)	You can use the spectra that don’t include the inherent filtration of the VCT/HD (“Hercules”) X-ray tube. They are named in the format <code>xspect_tar7_<i>kVp</i>_orig.dat</code>, which indicates that they were produced using XSPECT (v3.5), a 7° tungsten anode angle, <i>kVp</i> available from 60 to 160 kVp in 10 kVp steps, and <b>no filtration was applied</b>.<br>
+b. You can use the spectra that don’t include the inherent filtration of the VCT/HD (“Hercules”) X-ray tube. They are named in the format <code>xspect_tar7_<i>kVp</i>_orig.dat</code>, which indicates that they were produced using XSPECT (v3.5), a 7° tungsten anode angle, <i>kVp</i> available from 60 to 160 kVp in 10 kVp steps, and <b>no filtration was applied</b>.<br>
 
 You can apply your own inherent filtration using the “cfg.flat_filters” parameter.<br>
 
 c)	You can generate new spectra for any anode angle and any kVp, using XSPECT. We have explicit permission from the authors to use this. It can be downloaded from: http://www.engin.umich.edu/class/ners580/ners-bioe_580/index580.html <br>
+
+</ul>
 
 This is a complex process, because the spectra from XSPECT need to be calibrated. If you want to pursue this, please contact [Paul FitzGerald](mailto:fitzgerald@ge.com). If you take this approach, you will need to consider this:
