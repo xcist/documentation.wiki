@@ -859,7 +859,7 @@ cfg.spectrum_scale_correction_factor = 0.931;
 The first statement tells CatSim whether or not the spectrum file is stored in CatSim's internal units of photons/sec/mm<sup>2</sup>/\<current>.
 <ul>
 If this is 1, CatSim will not apply a scale factor for area.<br>
-If this is 0, CatSim will assume that the file data is in units of photons/sec/cm<sup>2</sup>/<current>,and apply a factor of 10<sup>-2</sup>, to convert to CatSim's internal units.<br>
+If this is 0, CatSim will assume that the file data is in units of photons/sec/cm<sup>2</sup>/<&#99;&#117;&#114;&#114;&#101;&#110;&#116;>, and apply a factor of 10<sup>-2</sup>, to convert to CatSim's internal units.<br>
 (This is the default.)<br>
 </ul>
 <br>
@@ -868,7 +868,7 @@ The second statement tells CatSim whether or not the spectrum file is stored in 
 
 <ul>
 If this is 1, CatSim will not apply a scale factor for current. (This is the default.)<br>
-If this is 0, CatSim will assume that the file data is in units of photons/sec/area/A,and apply a factor of 10<sup>-3</sup>, to convert to CatSim's internal units.<br>
+If this is 0, CatSim will assume that the file data is in units of photons/sec/<&#0097;&#0114;&#0101;&#0097;>/A,and apply a factor of 10<sup>-3</sup>, to convert to CatSim's internal units.<br>
 </ul>
 <br>
 
