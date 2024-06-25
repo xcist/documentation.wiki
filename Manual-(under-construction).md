@@ -1043,19 +1043,66 @@ object.density</td>
 </tr>
 </table>
 
-<u>These fields are relevant only to analytic phantoms</u>:
-object.center	The center of the object
-object.half_axes	The size of the object along 3 object axes
-object.euler_angs	Three rotation angles that are applied sequentially (about z, y, and z axes respectively) in order to rotate the object to the desired orientation
-object.type	can be any of the following: Ellipsoid, Cylinder, Torus, Cone, Hyperboloid2, Hyperboloid1, VesselSeg, Box
-object.axial_lims	Simple way to establish two basic clipping planes for cones and hyperboloids
-object.shape	Used only for the torus object to define the thickness relative to the radius of curvature
-object.clip	A set of clipping planes specified as a vector and a distance
-object.name	object name (optional... used in PhantaSee)
-object.color	optional... used only in PhantaSee
-object.group	optional... used only in PhantaSee
-object.transparency	optional... used only in PhantaSee
 
+<u>These fields are relevant only to analytic phantoms</u>:
+
+<table>
+<tr>
+<td>object.center</td>
+<td>The center of the object</td>
+</tr>
+
+<tr>
+<td>object.half_axes</td>
+<td>The size of the object along 3 object axes</td>
+</tr>
+
+<tr>
+<td>object.euler_angs</td>
+<td>Three rotation angles that are applied sequentially (about z, y, and z axes respectively) in order to rotate the object to the desired orientation</td>
+</tr>
+
+<tr>
+<td>object.type</td>
+<td>can be any of the following: <code>Ellipsoid, Cylinder, Torus, Cone, Hyperboloid2, Hyperboloid1, VesselSeg, Box</code></td>
+</tr>
+
+<tr>
+<td>object.axial_lims</td>
+<td>Simple way to establish two basic clipping planes for cones and hyperboloids</td>
+</tr>
+
+<tr>
+<td>object.shape</td>
+<td>Used only for the torus object to define the thickness relative to the radius of curvature</td>
+</tr>
+
+<tr>
+<td>object.clip</td>
+<td>A set of clipping planes specified as a vector and a distance</td>
+</tr>
+
+<tr>
+<td>object.name</td>
+<td>object name (optional... used in PhantaSee)</td>
+</tr>
+
+<tr>
+<td>object.color</rd>
+<td>optional... used only in PhantaSee</td>
+</tr>
+
+<tr>
+<td>object.group</td>
+<td>optional... used only in PhantaSee</td>
+</tr>
+
+<tr>
+<td>object.transparency</td>
+<td>optional... used only in PhantaSee>/td>
+</tr>
+
+</table>
 
 There are many ways to structure the phantom description file since it is executed within Matlab. The most straightforward (and verbose) way to specify a given object is to set each parameter of each object on a separate line. For example:<br>
 
