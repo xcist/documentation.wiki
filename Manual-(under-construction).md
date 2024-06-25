@@ -1133,5 +1133,65 @@ If this header is included, you can specify an object in a variable called obj a
 
 Furthermore, loops can be used to add many objects (e.g. resolution bars) with a small amount of code.<br>
 
+##18.3	NURB syntax<br>
 
+For these phantoms, use<br>
+<code>cfg.callback_projector = 'C_Projector_NCAT';</code><br>
+
+Two programs, which are not part of CatSim, are used to produce phantoms in this format. These programs, developed by Paul Segars, et. al., are called NCAT and XCAT. Therefore, the resulting phantoms, and the functions associated with using them, often contain NCAT or XCAT in their names. Both NCAT and XCAT produce phantoms in the NURB format.<br>
+
+<u>Note to GE’s academic collaborators</u>: To obtain the software required to produce NCAT phantoms, please contact Paul Segars at [paul.segars@duke.edu](mailto:paul.segars@duke.edu).<br>
+
+NCAT and XCAT phantoms are described in files with the .nrb extension. This format is used to specify non-uniform rational b-spline (NURBS) objects for use with the ncat projector. There are <i>m × n</i> control points that specify a mesh that controls the shape of the NURBS object.  For more information on NURBS, Wikipedia is a good resource. The files have a series of objects, with each object specified as follows:<br>
+
+<i>\**object_name<br>
+material_id<br>
+m </i>:M<br>
+<i>n</i> :N<br>
+
+
+U Knot Vector<br>
+<i>u(1)<br>
+...<br>
+u(n+4)</i><br>
+
+V Knot Vector<br>
+<i>v(1)<br>
+...<br>
+v(m+4)</i><br>
+
+Control Points<br>
+<i>c(1,1)<br>
+...<br>
+c(1,n)<br>
+
+<i>c(2,1)<br>
+...<br>
+c(2,n)<br>
+...<br>
+...<br>
+c(m,1)<br>
+...<br>
+c(m,n)</i><br>
+
+The <i>material_id</i> is a number from 0 to 16 that specifies the material. The ncat materials are as follows:<br>
+```
+0	ncat_water
+1	ncat_muscle
+2	ncat_lung
+3	ncat_dry_spine
+4	ncat_dry_rib
+5	ncat_adipose
+6	ncat_blood
+7	ncat_heart
+8	ncat_kidney
+9	ncat_liver
+10	ncat_lymph
+11	ncat_pancreas
+12	ncat_intestine
+13	ncat_skull
+14	ncat_cartilage
+15	ncat_brain
+16	ncat_spleen
+```
 
