@@ -942,6 +942,7 @@ where '<i>PhantomCallback</i>' is one of
 <br>
 This is set according to which type of phantom file is used, and which projector callback is specified. For details of these dependencies see Table 1: Phantom types and associated callback functions, and section 36: Summary of cfg structure parameters.<br>
 
+
 The phantom file is given by<br>
 
 <code>cfg.phantom_filename = '<i>FileName</i>';</code><br>
