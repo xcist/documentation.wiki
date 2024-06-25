@@ -903,12 +903,18 @@ specifies the function that gets the bowtie definition from <i>BowtieFilename</i
 
 For most accurate results, the “VCT” bowties should be used. The older bowtie files (<code>bodybow.txt</code>, <code>headbow.txt</code>, and <code>none.txt</code>) have been moved to the <code>obsolete/bowtie</code> directory. If you would like to use these files, (e.g. for compatibility with older experiments) you will need to revise your configuration file to point to the <code>obsolete/bowtie</code> directory. Please <u>do not</u> move them into another bowtie directory in your local copy of CatSim, because then if you inadvertently <code>svn</code> commit these back into the CatSim code repository, they will be in the wrong place.<br>
 
-Note: The bowtie file does not specify a “solid model” of the bowtie – it specifies the path length through the different materials of a bowtie. The only bowtie files implemented are for the LightSpeed VCT. For the 750HD, the bowtie is the same physical design, but it’s located at a slightly different position with respect to the source focal spot. Therefore, the bowtie files for the 750HD would have to be different, but they have not been updated to reflect this change.
-Flat filters can also be placed between the source and the subject. cfg.flat_filters can specify a series of materials and thicknesses to define flat pre-patient filters. The material of the filter has to correspond to material files in materials/. See section17: Materials. For example:
+Note: The bowtie file does <b>not</b> specify a “solid model” of the bowtie – it specifies the <i>path</i> length through the different materials of a bowtie. The only bowtie files implemented are for the LightSpeed VCT. For the 750HD, the bowtie is the same physical design, but it’s located at a slightly different position with respect to the source focal spot. Therefore, the bowtie files for the 750HD would have to be different, but they have not been updated to reflect this change.<br>
+
+Flat filters can also be placed between the source and the subject. <code>cfg.flat_filters</code> can specify a series of materials and thicknesses to define flat pre-patient filters. The material of the filter has to correspond to material files in materials/. See section17: Materials. For example:<br>
+
+```
 cfg.callback_filtration = 'Filter_Flat';
 cfg.flat_filters = {'al' 1.5 'cu' 0.075};
-specifies a filter stack of 1.5 mm aluminum and 75 microns of copper.
-Note: CatSim applies a cosine factor to compute the path length through these filters across alpha (in-plane angle). Because the filters are flat, there is no dependence on the filter position with respect to the source focal spot. CatSim does not apply a cosine factor across gamma (angle in the cone beam (z) direction), unless the spectrum is also defined as a function of cone angle, in which case a cosine factor in the gamma direction is also applied.
+```
+<br>
+specifies a filter stack of 1.5 mm aluminum and 75 microns of copper.<br>
+<br>
+Note: CatSim applies a cosine factor to compute the path length through these filters across alpha (in-plane angle). Because the filters are flat, there is no dependence on the filter position with respect to the source focal spot. CatSim does <b>not</b> apply a cosine factor across gamma (angle in the cone beam (z) direction), unless the spectrum is also defined as a function of cone angle, in which case a cosine factor in the gamma direction is also applied.
 
 
 
