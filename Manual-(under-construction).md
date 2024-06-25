@@ -1006,16 +1006,30 @@ http://www.imp.uni-erlangen.de/forbild/english/forbild/. The line intersections 
 
 CatSim was originally developed to simulate the following analytic objects: cylinders, ellipsoids, boxes, and clipping planes. Subsequently, the capability to simulate other analytic objects has been added including hyperboloids of one plane, hyperboloids of two planes, cones, and tori (see figure to the right). However, the FORBILD syntax does not support all these objects. For this and other reasons, we developed a new phantom format that’s based on Matlab syntax. We use the extension <code>.ppm</code> for the new (Matlab-based) format.
 
-This syntax supports phantom files that contain one of two classes of shapes: analytic and polygonal.
-For analytic phantoms, use
-cfg.callback_projector = 'C_Projector_Analytic';
-For polygonal phantoms, use
-cfg.callback_projector = 'C_Projector_Polygon';
-Files in the .ppm file syntax are read in by executing them as Matlab scripts. At the end of execution, it is expected that each object in the phantom will be stored in a structure called object, and a list of the materials will be stored in a cell array called materialList. The object structure contains various fields as described below.
-These fields are relevant to analytic and polygonal phantoms:
-object.material	filename that describes the material or an index into the materialList (for example, if the materialList contains ‘water’, and ‘bone’, one could use the number 2 instead of the string ‘bone’.
-object.density	A density relative to the default density of the material.
-These fields are relevant only to polygonal phantoms:
+This syntax supports phantom files that contain <b>one</b> of two classes of shapes: analytic and polygonal.<br>
+
+For analytic phantoms, use <code>cfg.callback_projector = 'C_Projector_Analytic';</code><br>
+
+For polygonal phantoms, use <code>cfg.callback_projector = 'C_Projector_Polygon';</code><br>
+
+Files in the .ppm file syntax are read in by executing them as Matlab scripts. At the end of execution, it is expected that each object in the phantom will be stored in a structure called <code>object</code>, and a list of the materials will be stored in a cell array called <code>materialList</code>. The object structure contains various fields as described below.<br>
+
+<u>These fields are relevant to analytic and polygonal phantoms</u>:<br>
+
+<table>
+<tr>
+<td>object.material</td>
+<td>filename that describes the material or an index into the materialList (for example, if the materialList contains ‘water’, and ‘bone’, one could use the number 2 instead of the string ‘bone’.</td>
+</tr>
+
+<tr>
+<td>
+object.density</td>
+<td>A density relative to the default density of the material.</td>
+
+</table>
+
+<u>These fields are relevant only to polygonal phantoms</u>:
 object.vertices	The vertices of the polygon
 object.tri_inds	The indices of the vertices of each triangular face.  Faces with more than three vertices should be subdivided into triangles. 
 These fields are relevant only to analytic phantoms:
