@@ -1350,5 +1350,15 @@ catvoxel('test_catvoxel_Analytic_materials.cfg', '', 'cfg.vol_os=11', 'cfg.recon
 
 will produce an even higher spatial resolution conversion (0.2 mm pixels), using typical oversampling. The matrix size is 1000x1000x1. Inspect this image, and compare with the previous example. The edges are smoother yet. Since these pixels are smaller than those used in a typical reconstruction grid, this phantom may be an acceptable equivalent to the original analytic phantom. However, phantoms with such small voxel size suffer from two disadvantages: the phantoms take longer to construct, and simulations that use them will take longer to run.<br>
 
-Screenshots of the two previous examples are shown in Figure 12.
+Screenshots of the two previous examples are shown in Figure 12.<br>
 
+![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_11.png)<br>
+<b>Figure 11: Results of CatVoxel's oversampling.</b><br>
+
+Both images are 200 mm * 200 mm, 2.5 mm * 2.5 mm pixels.<br>
+A) vol_os = 1.<br>
+B) vol_os = 11.<br>
+Orange arrows: Note gradient produced by oversampling.<br>
+Green arrows: Note gradient in both images.<br>
+Red arrows: Note gradient produced by oversampling.<br>
+Green and red arrows show the asymmetric nature of CatVoxel, when insufficient oversampling is used.<br>
