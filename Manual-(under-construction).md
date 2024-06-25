@@ -1230,3 +1230,55 @@ eval(update);
 
 This assumes you are using the <code>.ppm</code> header specified in <code>example.ppm</code>
 
+# 19.	CatVoxel<br>
+
+See the <code>cfg</code> variable summary in section 36.19.<br>
+
+In many cases, it is useful to have a voxelized version of an analytic phantom. For example, one may wish to compare reconstructed images against a gold standard. Also, CatDose and CatScatter use voxelized phantoms so it is useful to be able to translate phantoms for this reason. CatVoxel provides a means of producing such a dataset. To run CatVoxel, simply type: <br>
+
+<code>catvoxel <i>ConfigFilename</i>;</code><br>
+
+Note the terminating semicolon (;). This is used because catvoxel returns a large 3D matrix, and Matlab prints this to the console unless the semicolon is used.<br>
+
+The parameters from the configuration file that are used are<br>
+
+```
+cfg.phantom_filename
+cfg.phantom_scale
+cfg.recon_size
+cfg.recon_fov
+cfg.recon_xcenter
+cfg.recon_ycenter
+cfg.recon_planes
+cfg.recon_slice_thickness
+cfg.recon_zcenter
+```
+
+<table>
+<tr>
+<td><code>cfg.material_volumes</code></td>	
+<td>specifies whether to compute (1) a volume for each material in the phantom, representing the volume fraction of that material within each voxel; or (0) a volume representing the linear attenuation coefficient at each voxel.</td>
+</tr>
+
+<tr>
+<td><code>cfg.make_img_kv</code></td>
+<td>specifies the energy at which the linear attenuation coefficient is to be computed (if <code>cfg.material_volumes</code> is 0).</td>
+</tr>
+
+<tr>
+<td><code>cfg.vol_os</code></td>	
+<td>indicates the amount of oversampling that is to be done in computing the voxel values.</td>
+</tr>
+
+<tr>
+<td><code>cfg.write_vp</code></td>
+<td>if <code>cfg.material_volumes</code> is true, indicates whether or not to write out a .vp file and the material volume fraction volume files.</td>
+</tr>
+
+</table>
+
+Many of these parameters are described elsewhere. The key ones are explained next.<br>
+
+CatVoxel can produce one of two types of output; the mode is controlled by <code>cfg.material_volumes</code>. If this is 1, CatVoxel produces image volumes for each material in the phantom, representing the volume fraction of that material within each voxel. Otherwise, CatVoxel produces an image volume representing the linear attenuation coefficient at each voxel. In the latter mode, the coefficients are determined at a single specified energy, specified by <code>cfg.make_img_kv</code>.<br>
+
+In the material volume mode, the image volumes are produced in the order of the materials in the phantom’s material list (one image volume per material).
