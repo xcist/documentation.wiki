@@ -519,7 +519,7 @@ where 1 means that only v limits are computed for the detector bounding box, and
 ![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_Table_1.png)
 
 ## 11.1	The voxelized projector
-## 11.1.1	Voxelized projector usage
+### 11.1.1	Voxelized projector usage
 Obviously, the first thing the voxelized projector needs is a voxelized phantom. Please read section 19: CatVoxel.<br>
 
 The features in an analytic phantom are continuous (not approximated as discrete linear elements), therefore these produce “ideal” simulation results – there is no relationship between the intrinsic phantom characteristics and the pixel size of the detector, or the voxel size in the reconstruction matrix. In contrast, a voxelized phantom inherently contains linear segments that might represent continuous curves. Therefore, one needs to be cautious about the precision of the voxelized phantom uses, depending on the application.<br>
