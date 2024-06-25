@@ -1133,7 +1133,7 @@ If this header is included, you can specify an object in a variable called obj a
 
 Furthermore, loops can be used to add many objects (e.g. resolution bars) with a small amount of code.<br>
 
-##18.3	NURB syntax<br>
+## 18.3	NURB syntax<br>
 
 For these phantoms, use<br>
 <code>cfg.callback_projector = 'C_Projector_NCAT';</code><br>
