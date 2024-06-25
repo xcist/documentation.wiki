@@ -1019,7 +1019,7 @@ Files in the .ppm file syntax are read in by executing them as Matlab scripts. A
 <table>
 <tr>
 <td>object.material</td>
-<td>filename that describes the material or an index into the materialList (for example, if the materialList contains ‘water’, and ‘bone’, one could use the number 2 instead of the string ‘bone’.</td>
+<td>filename that describes the material or an index into the <code>materialList</code> (for example, if the <code>materialList</code> contains <code>‘water’</code>, and <code>‘bone’</code>, one could use the number 2 instead of the string <code>‘bone’</code>.</td>
 </tr>
 
 <tr>
@@ -1029,10 +1029,21 @@ object.density</td>
 
 </table>
 
-<u>These fields are relevant only to polygonal phantoms</u>:
-object.vertices	The vertices of the polygon
-object.tri_inds	The indices of the vertices of each triangular face.  Faces with more than three vertices should be subdivided into triangles. 
-These fields are relevant only to analytic phantoms:
+<u>These fields are relevant only to polygonal phantoms</u>:<br>
+
+<table>
+<tr>
+<td>object.vertices</td>
+<td>The vertices of the polygon</td>
+</tr>
+
+<tr>
+<td>object.tri_inds</td>
+<td>The indices of the vertices of each triangular face.  Faces with more than three vertices should be subdivided into triangles.</td>
+</tr>
+</table>
+
+<u>These fields are relevant only to analytic phantoms</u>:
 object.center	The center of the object
 object.half_axes	The size of the object along 3 object axes
 object.euler_angs	Three rotation angles that are applied sequentially (about z, y, and z axes respectively) in order to rotate the object to the desired orientation
@@ -1044,7 +1055,10 @@ object.name	object name (optional... used in PhantaSee)
 object.color	optional... used only in PhantaSee
 object.group	optional... used only in PhantaSee
 object.transparency	optional... used only in PhantaSee
-There are many ways to structure the phantom description file since it is executed within Matlab. The most straightforward (and verbose) way to specify a given object is to set each parameter of each object on a separate line. For example:
+
+
+There are many ways to structure the phantom description file since it is executed within Matlab. The most straightforward (and verbose) way to specify a given object is to set each parameter of each object on a separate line. For example:<br>
+
 object{1}.center = [0.000000 0.000000 0.000000];
 object{1}.half_axes = [108.000000 108.000000 17.500000];
 object{1}.euler_angs = [0.000000 0.000000 0.000000];
@@ -1057,7 +1071,9 @@ object{1}.clip = [];
 object{1}.color = [1.000000 0.000000 0.000000];
 object{1}.group = 0;
 object{1}.transparancy = 0.000000;   
-Note that this can be problematic if you have a phantom of 100 objects and you want to add an object at the beginning of the list such that the former object 1 becomes object 2, the former object 2 becomes object 3 and so on. It is better, therefore, to use the function AddObject() to add the objects into the phantom as in the example .ppm file. Note also that most parameters have default values (the half_axes parameter does not), so there is no need to specify a parameter if you are happy with the default. There is a default header for .ppm files as follows:
+
+Note that this can be problematic if you have a phantom of 100 objects and you want to add an object at the beginning of the list such that the former object 1 becomes object 2, the former object 2 becomes object 3 and so on. It is better, therefore, to use the function AddObject() to add the objects into the phantom as in the example .ppm file. Note also that most parameters have default values (the half_axes parameter does not), so there is no need to specify a parameter if you are happy with the default. There is a default header for .ppm files as follows:<br>
+
 obj=[];object=[];
 update = '[obj,object]=AddObject(obj,object,materialList);'; 
 If this header is included, you can specify an object in a variable called obj and then evaluate the update step to add it to the phantom (which is stored in object).
