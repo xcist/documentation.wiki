@@ -916,5 +916,12 @@ specifies a filter stack of 1.5 mm aluminum and 75 microns of copper.<br>
 <br>
 Note: CatSim applies a cosine factor to compute the path length through these filters across alpha (in-plane angle). Because the filters are flat, there is no dependence on the filter position with respect to the source focal spot. CatSim does <b>not</b> apply a cosine factor across gamma (angle in the cone beam (z) direction), unless the spectrum is also defined as a function of cone angle, in which case a cosine factor in the gamma direction is also applied.
 
+# 17.	Materials<br>
+
+The ASCII text-files for the material composition and constants are located in a directory <code>catsim/materials/</code> and have no extension (files with extension .mac and .rho are obsolete material definition files, and have been moved to the <code>obsolete/materials</code> directory). The first line specifies the number of elemental components. The second line contains the mass density (g/cm<sup>3</sup>), and the next lines contain the atomic number and the mass fraction of the respective components. The mass density is absolute. The mass fractions are relative (they don’t need to sum to 1 – they are normalized in the code).<br>
+
+<u>Disclaimer</u>: Material files included with CatSim may or may not be precisely correct. In general, you can probably assume that elemental material files are correct, but material files for mixtures may include approximations.
+The mass attenuation coefficients of the materials are determined from files that are stored in subdirectories under catsim/materials. These files separate the energy-dependent Compton, photoelectric, and Rayleigh absorption processes for each element. These files were obtained from Geant4, and are used under the Geant4 Software License, found at http://geant4.cern.ch/license/LICENSE.html.
+
 
 
