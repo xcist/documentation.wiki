@@ -961,14 +961,36 @@ For these phantoms, use<br>
 
 The phantom file can contain one or more objects and each object is specified using the following syntax:<br>
 
-{[<i>Type: x=X, y=Y, z=Z, Geometry</i>], material=<i>Mat</i>, density=<i>Den</i>}<br>
+<code>{[<i>Type: x=X, y=Y, z=Z, Geometry</i>], material=<i>Mat</i>, density=<i>Den</i>}</code><br>
 
-Type	defines the type of object and can be Sphere, Box, Cylinder_x, Cylinder_y, Cylinder_z, Cylinder, Ellipsoid, Ellipsoid_free, Ellipt_Cyl, Ellipt_Cyl_x, Ellipt_Cyl_y, Ellipt_Cyl_z.
-X, Y, and Z 	represent the location of the center of the object
-Geometry	represents the type-dependent geometrical parameter
-(see http://www.imp.uni-erlangen.de/forbild/english/results/drasim.html for a more detailed syntax)
-Mat	is the material of the object. This has to correspond to material files in materials/. See section 17: Materials. The default material is water.
-Den	not to be confused with the mass density, represents the density of this object relative to the normal mass density of the specified material. The default value is 1.0.<br>
+where:<br>
+
+<table>
+<tr>
+<td>Type</td>  
+<td> defines the type of object and can be Sphere, Box, Cylinder_x, Cylinder_y, Cylinder_z, Cylinder, Ellipsoid, Ellipsoid_free, Ellipt_Cyl, Ellipt_Cyl_x, Ellipt_Cyl_y, Ellipt_Cyl_z.</td>
+</tr>
+
+<tr>
+<td>X, Y, and Z</td>
+<td>represent the location of the center of the object</td>
+</tr>
+
+<tr>
+<td>Geometry</td>	
+<td>represents the type-dependent geometrical parameter (see http://www.imp.uni-erlangen.de/forbild/english/results/drasim.html for a more detailed syntax)</td>
+</tr>
+
+<tr>
+<td>Mat</td>
+<td>is the material of the object. This has to correspond to material files in <code>materials/</code>. See section 17: Materials. The default material is water.</td>
+</tr>
+
+<tr>
+<td>Den</td>
+<td>not to be confused with the mass density, represents the density of this object relative to the normal mass density of the specified material. The default value is 1.0.</td>
+</tr>
+</table>
 
 The order in which the objects are specified will determine the priority: an object replaces an earlier-defined object wherever they overlap.<br>
 
