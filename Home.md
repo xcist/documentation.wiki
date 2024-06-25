@@ -6,7 +6,6 @@
 * [How to install CatSim](https://github.com/xcist/documentation/wiki#how-to-install-catsim)
 * [Getting started](https://github.com/xcist/documentation/wiki#getting-started)
 * [How to run a simulation](https://github.com/xcist/documentation/wiki#how-to-run-a-simulation)
-* [How to add large phantom files to LFS](https://github.com/xcist/documentation/wiki/How-to-add-large-phantom-files-to-LFS)
 * [FAQ](https://github.com/xcist/documentation/wiki#faq)
 * [Publications and citing](https://github.com/xcist/documentation/wiki/Publications-and-citing)
 
@@ -51,6 +50,7 @@ Create a Python script that specifies your simulation experiment. In the followi
 * [Define a simulation experiment](https://github.com/xcist/documentation/wiki/Define-a-simulation-experiment)
 * [Configuration parameter definitions](https://github.com/xcist/documentation/wiki/Configuration-parameter-definitions)
 * [What are the CatSim output / simulation results](https://github.com/xcist/documentation/wiki/Simulation-results-explained)
+* [How to get / share large data files using LFS](https://github.com/xcist/documentation/wiki/How-to-add-large-phantom-files-to-LFS)
 
 To run the experiment using the CatSim executable (on Windows only), see [Tips and tricks: Running the Windows executable](Running-the-Windows-executable).
 
