@@ -868,7 +868,7 @@ The second statement tells CatSim whether or not the spectrum file is stored in 
 
 <ul>
 If this is 1, CatSim will not apply a scale factor for current. (This is the default.)<br>
-If this is 0, CatSim will assume that the file data is in units of photons/sec/<&#0097;&#0114;&#0101;&#0097;>/A,and apply a factor of 10<sup>-3</sup>, to convert to CatSim's internal units.<br>
+If this is 0, CatSim will assume that the file data is in units of photons/sec/<&#0097;&#0114;&#0101;&#0097;>/A, and apply a factor <br>of 10<sup>-3</sup>, to convert to CatSim's internal units.<br>
 </ul>
 <br>
 
