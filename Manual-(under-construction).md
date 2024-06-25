@@ -1280,4 +1280,44 @@ Many of these parameters are described elsewhere. The key ones are explained nex
 
 CatVoxel can produce one of two types of output; the mode is controlled by <code>cfg.material_volumes</code>. If this is 1, CatVoxel produces image volumes for each material in the phantom, representing the volume fraction of that material within each voxel. Otherwise, CatVoxel produces an image volume representing the linear attenuation coefficient at each voxel. In the latter mode, the coefficients are determined at a single specified energy, specified by <code>cfg.make_img_kv</code>.<br>
 
-In the material volume mode, the image volumes are produced in the order of the materials in the phantom’s material list (one image volume per material).
+In the material volume mode, the image volumes are produced in the order of the materials in the phantom’s material list (one image volume per material).<br>
+
+For voxels that are intersected by an analytic shape, the value of that voxel for a given volume represents the average over the voxel. In the attenuation coefficient mode, the value is calculated considering the proportional density and composition of all materials that are present in the voxel. In the material volume mode, the volume fraction is proportional to the fraction of the voxel that contains that particular material. For example, if half of a given voxel is within an object made of the given material and the object includes this material at the standard density (1), the value for this voxel will be 0.5.<br>
+
+The precision with which partial voxels are calculated is determined by <code>cfg.vol_os</code>. To explain this requires a brief summary of the inner workings of CatVoxel. The 3D image is formed by computing object intersection points along a series of parallel rays through the phantom. If <code>cfg.vol_os</code> is 1, there is one ray for each (x,y) pair in your 3D grid (or in other words, for each 1-D stack of voxels in the z direction). CatVoxel outputs for each of these voxels the average linear attenuation coefficient on the line segment formed by the intersection of the ray and the voxel. If <code>cfg.vol_os</code> is N, there are N<sup>2</sup> rays used (a uniform N by N grid) for each stack of voxels. In this case, the average is taken over the intersection between a voxel and all N<sup>2</sup> rays. The higher N is, the better the estimate of the average linear attenuation coefficient in each voxel will be, and the longer CatVoxel will take to run.<br>
+
+If you want to use these voxelized phantoms for catdose, you need to also write a .vp file (i.e., set <code>cfg.write_vp = 1</code>). Alternatively, you can use an analytic phantom directly as input to catdose or catscatter and these programs will convert them to voxelized phantoms internally. <br>
+
+A <code>.vp</code> file describes a voxelized phantom.  Such files can be used as input for catvoxel. They contain the following information:
+```
+vp.n_materials
+```
+
+And for each material:<br>
+
+```
+vp.mat_name
+vp.densitymap_filename
+vp.densitymap_type
+vp.cols
+vp.rows
+vp.slices
+vp.x_size
+vp.y_size
+vp.z_size
+```
+
+For example, this <code>.vp</code> file has only one material, if a second material was used, it would be specified with {2}.<br>
+
+```
+vp.n_materials = 1;
+vp.mat_name{1} = 'water';
+vp.volumefraction_filename{1} = 'mcatsim/base/phantoms/ph.VolumeFraction_water ';
+vp.volumefraction_type{1} = 'float';
+vp.cols{1} = 128;
+vp.rows{1} = 128;
+vp.slices{1} = 20;
+vp.x_size{1} = 2.000000;
+vp.y_size{1} = 2.000000;
+vp.z_size{1} = 2.000000;
+```
