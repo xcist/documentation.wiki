@@ -1106,6 +1106,7 @@ object.density</td>
 
 There are many ways to structure the phantom description file since it is executed within Matlab. The most straightforward (and verbose) way to specify a given object is to set each parameter of each object on a separate line. For example:<br>
 
+```
 object{1}.center = [0.000000 0.000000 0.000000];
 object{1}.half_axes = [108.000000 108.000000 17.500000];
 object{1}.euler_angs = [0.000000 0.000000 0.000000];
@@ -1118,12 +1119,17 @@ object{1}.clip = [];
 object{1}.color = [1.000000 0.000000 0.000000];
 object{1}.group = 0;
 object{1}.transparancy = 0.000000;   
+```
+<br>
+Note that this can be problematic if you have a phantom of 100 objects and you want to add an object at the beginning of the list such that the former object 1 becomes object 2, the former object 2 becomes object 3 and so on. It is better, therefore, to use the function <code>AddObject()</code> to add the objects into the phantom as in the example <code>.ppm</code> file. Note also that most parameters have default values (the half_axes parameter does not), so there is no need to specify a parameter if you are happy with the default. There is a default header for <code>.ppm</code> files as follows:<br>
 
-Note that this can be problematic if you have a phantom of 100 objects and you want to add an object at the beginning of the list such that the former object 1 becomes object 2, the former object 2 becomes object 3 and so on. It is better, therefore, to use the function AddObject() to add the objects into the phantom as in the example .ppm file. Note also that most parameters have default values (the half_axes parameter does not), so there is no need to specify a parameter if you are happy with the default. There is a default header for .ppm files as follows:<br>
-
+```
 obj=[];object=[];
 update = '[obj,object]=AddObject(obj,object,materialList);'; 
-If this header is included, you can specify an object in a variable called obj and then evaluate the update step to add it to the phantom (which is stored in object).
+'''
+
+If this header is included, you can specify an object in a variable called obj and then evaluate the update step to add it to the phantom (which is stored in object).<br>
+
 Furthermore, loops can be used to add many objects (e.g. resolution bars) with a small amount of code.
 
 
