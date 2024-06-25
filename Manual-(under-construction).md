@@ -953,4 +953,29 @@ where <i>FileName</i> is a file with extension <code>.pp</code> (FORBILD syntax)
 
 is an optional scale factor to be applied to the phantom. Generally CatSim uses mm for all dimensions. Since a lot of the FORBILD phantoms are defined in cm, they need to be combined with a scale factor of 10 in order to represent the correct phantom sizes in mm. Similarly, any phantom can be scaled up and down to represent the same phantom with different sizes.
 
+## 18.1	FORBILD syntax<br>
+This syntax is currently preserved for backward compatibility. <b>In the near future, we might discontinue support for this syntax. We recommend that all new phantoms be implemented in one of the other syntaxes, and that existing FORBILD phantoms be converted to one of the other syntaxes.</b><br>
+For these phantoms, use<br>
+
+<code>cfg.callback_projector = 'C_Projector_Analytic';</code><br>
+
+The phantom file can contain one or more objects and each object is specified using the following syntax:<br>
+
+{[<i>Type: x=X, y=Y, z=Z, Geometry</i>], material=<i>Mat</i>, density=<i>Den</i>}<br>
+
+Type	defines the type of object and can be Sphere, Box, Cylinder_x, Cylinder_y, Cylinder_z, Cylinder, Ellipsoid, Ellipsoid_free, Ellipt_Cyl, Ellipt_Cyl_x, Ellipt_Cyl_y, Ellipt_Cyl_z.
+X, Y, and Z 	represent the location of the center of the object
+Geometry	represents the type-dependent geometrical parameter
+(see http://www.imp.uni-erlangen.de/forbild/english/results/drasim.html for a more detailed syntax)
+Mat	is the material of the object. This has to correspond to material files in materials/. See section 17: Materials. The default material is water.
+Den	not to be confused with the mass density, represents the density of this object relative to the normal mass density of the specified material. The default value is 1.0.<br>
+
+The order in which the objects are specified will determine the priority: an object replaces an earlier-defined object wherever they overlap.<br>
+
+Figure 10 shows some examples of FORBILD-type phantoms simulated with CatSim: head phantom, high-contrast resolution phantom, and thorax phantom. More details on the FORBILD phantoms are found on the FORBILD website at
+http://www.imp.uni-erlangen.de/forbild/english/forbild/. The line intersections are computed in closed form.<br>
+
+
+![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_10.png)<br>
+<b>Figure 10: Example FORBILD phantoms</b>
 
