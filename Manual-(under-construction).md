@@ -824,6 +824,8 @@ You can apply your own inherent filtration using the “cfg.flat_filters” para
 
 </ol type="a">
 
+<ul>
+
 This is a complex process, because the spectra from XSPECT need to be calibrated. If you want to pursue this, please contact [Paul FitzGerald](mailto:fitzgerald@ge.com). If you take this approach, you will need to consider this:
 
 <b><u>Important note on photon amplitude:</u></b><br>
@@ -843,7 +845,8 @@ As of CatSim version 5.2:<br>
 
 - CatSim assumes, by default, spectrum file units  of photons/sec/cm<sup>2</sup>/mA at 1 m (like XSPECT output).<br>
 - CatSim provides for "cfg" parameters that allow for scaling the spectrum file.<br>
-- The new factors can be specified in the "cfg" file. For example,<br>
+- The new factors can be specified in the "cfg" file. For example,<br><br>
+
 ```
 cfg.spectrum_scale_mm = 0;
 cfg.spectrum_scale_mA = 1;
@@ -851,24 +854,31 @@ cfg.spectrum_scale_correction_factor = 0.931;
 ```
 <br>
 
-The first statement tells CatSim whether or not the spectrum file is stored in CatSim's internal units of photons/sec/mm<sup>2</sup>/\<current>.<br>
+<ul>
+
+The first statement tells CatSim whether or not the spectrum file is stored in CatSim's internal units of photons/sec/mm<sup>2</sup>/\<current>.
 <ul>
 If this is 1, CatSim will not apply a scale factor for area.<br>
 If this is 0, CatSim will assume that the file data is in units of photons/sec/cm<sup>2</sup>/<current>,and apply a factor of 10<sup>-2</sup>, to convert to CatSim's internal units.<br>
 (This is the default.)<br>
 </ul>
+<br>
 
-The second statement tells CatSim whether or not the spectrum file is stored in CatSim's internal units of photons/sec/<area>/mA.<br>
+The second statement tells CatSim whether or not the spectrum file is stored in CatSim's internal units of photons/sec/\<area>/mA.<br>
 
 <ul>
 If this is 1, CatSim will not apply a scale factor for current. (This is the default.)<br>
-If this is 0, CatSim will assume that the file data is in units of photons/sec/<area>/A,and apply a factor of 10<sup>-3</sup>, to convert to CatSim's internal units.<br>
+If this is 0, CatSim will assume that the file data is in units of photons/sec/area/A,and apply a factor of 10<sup>-3</sup>, to convert to CatSim's internal units.<br>
 </ul>
+<br>
 
 The third statement tells CatSim that the spectrum file needs to be adjusted by an empirically-determined "fudge factor".<br>
 <ul>
+
 By default, no factor is applied.<br>
 This is where our empirically-determined factor can be applied.<br>
+
+</ul>
 
 </ul>
 
