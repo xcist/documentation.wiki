@@ -1384,7 +1384,11 @@ Objects can be deleted or added using the popup menus on the bottom left. Phanto
 
 The phantom viewer window is shown in Figure 14. It shows a surface rendering of the phantom. The rendering can be rotated, translated, etc. using the mouse and the camera Toolbar. The scene light can be toggled using the yellow button. In this example, the skull and nose objects have been made partially transparent so that interior objects can be seen.<br>
 
+![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_14.png)<br>
+<b>Figure 14: PhantaSee Viewer window</b>
+
+Note that converting a <code>.pp</code> file to <code>.ppm</code> format is as easy as running CatSim since CatSim automatically translates <code>.pp</code> files into <code>.ppm</code> files each time one is read in.
 
 
-Objects can be named or renamed by clicking on the white box at the top of the Object Editor panel in the main window.
+
 
