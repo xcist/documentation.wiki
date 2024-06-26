@@ -1916,3 +1916,98 @@ The following variables specify the prep process.<br>
 
 </table>
 
+# 27.	Reconstruction<br>
+
+See the <code>cfg</code> variable summary in section 36.17.<br>
+
+The following variables specify the reconstruction process.<br>
+
+<table>
+
+<tr>
+<td><code>cfg.recon_fov</code></td>
+<td>reconstruction field of view.
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.recon_size</code></td>
+<td>size of reconstructed image (default = 512x512).
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.recon_planes</code></td>
+<td>number of “slices” (XY planes) in the z dimension.
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.recon_slice_thickness</code></td>
+<td>thickness of a slice during reconstruction.
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.recon_xcenter</code></td>
+<td>center of reconstruction in x dimension.
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.recon_ycenter</code></td>
+<td>center of reconstruction in y dimension.
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.recon_zcenter</code></td>
+<td>center of reconstruction in z dimension.
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.recon_filter</code></td>
+<td>filter used during reconstruction.
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.recon_type</code></td>
+<td>type of reconstruction algorithm.
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.recon_mu</code></td>
+<td>linear attenuation coefficient used in the conversion to Hounsfield units.
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.recon_unit</code></td>
+<td>specifies the unit in which reconstructed images are output (HU, 1/cm).
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.recon_hu_offset</code></td>
+<td>specifies the offset applied after normalization (typically 0 or -1000).
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.recon_fbp3d_write_intermediate_results</code></td>
+<td>1 = save a slice after backprojecting each view, & write to file.
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.recon_fbp3d_intermediate_result_slice_index</code></td>
+<td>slice for which to save intermediate results (0 = middle slice).
+</td>
+</tr>
+
+</tr>
+
+</table>
