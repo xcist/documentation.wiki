@@ -1572,15 +1572,13 @@ In the detector callback function, the detector is defined as a structure <code>
 </tr>
 </table>
 
-<br> 
-
 
 <p align="center" width=100%>
 <img width=100% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_15.png"><br>
 <b>Figure 15: Detector definition</b>
 </p>
 
-<br>
+
 
 ## 21.2	Pack-Module structure and Multi-Z-Module <br>
 
@@ -1595,9 +1593,9 @@ Pack-Module structure and Multi-Z-Module are the new design of detector in Relea
 * Module rotation around u vector and position offset along w vector<br><br>
 
 
-All the modules can have a rotation around u vector, and a position offset along w vector (w vector is the orthogonal vector of u and v vector). With that we can define the “chiclet” detector.
+All the modules can have a rotation around u vector, and a position offset along w vector (w vector is the orthogonal vector of u and v vector). With that we can define the “chiclet” detector.<br>
 
-<p align="center" width=100%>
+<p align="center" width=90%>
 <img width=100% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_16.png"><br>
 <b>Figure 16: Detector defined with Pack-Module structure</b>
 </p>
