@@ -2126,3 +2126,12 @@ catsimrecon xxx.cfg;
 catdoserecon xxx.cfg;
 ```
 
+# 33.	Spatial resolution validation<br>
+
+We validated the spatial resolution modeling capability of CatSim by simulating and measuring a 50 micron diameter tungsten wire on a GE Lightspeed VCT geometry, and reconstructing using FBP with a standard reconstruction kernel. Below we show plots of the modulation transfer function obtained with the simulation and the measurement respectively. The MTF was computed based on a 50 micron tungsten wire reconstructed with FBP using a standard reconstruction filter. The solid and dashed lines represent the measurement results. The circles represent the simulation results. Visually, there is a perfect agreement between the simulations and the measurements. The 10% and 50% cutoff frequencies are identical to within 1%.<br>
+
+<p align="center" width=100%>
+<img width=50% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_21.png"><br>
+<b>Figure 21: Spatial resolution</b>
+</p>
+
