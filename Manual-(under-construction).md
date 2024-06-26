@@ -2081,3 +2081,11 @@ We validated the CatScatter simulation by comparing to a full Monte Carlo method
 <b>Figure 19: CatScatter results</b>
 </p>
 
+# 31.	CatDose<br>
+
+CatSim also includes a Monte Carlo dose simulation tool (CatDose), which is also based on voxelized objects. Below we show a dose map for a thorax region based on a real CT image (voxelized object).<br>
+
+<p align="center" width=100%>
+<img width=40% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_20.jpg"><br>
+<b>Figure 20: Dose Map</b>
+</p>
