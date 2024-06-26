@@ -2068,3 +2068,16 @@ cfg.scatter_smoothing = 10;
 SAR should be on the order of 0.001 or so. The reason it was not defined by SPR is that it was not completely obvious how to define the primary level.<br>
 
 <code>cfg.grid_height</code> specifies the height of anti-scatter grid. This is only used for Monte Carlo reconstruction.
+
+# 30.	CatScatter<br>
+
+Besides the convolution-based scatter simulation above, CatSim also provides two more accurate scatter simulators: CatScatter and CatMC. CatScatter uses a hybrid method (semi-Monte Carlo, semi-deterministic) to simulate scatter; while CatMC is a pure Monte Carlo simulation (for both primary and scatter).<br>
+
+We validated the CatScatter simulation by comparing to a full Monte Carlo method. Below we show a scatter profile for a 35 cm water phantom for a 40mm z-coverage for full Monte Carlo simulations (red dots) and CatSim CatScatter simulations (green solid line). The Monte Carlo simulation is very noisy since it simulates photon per photon. The CatSim CatScatter simulation not only eliminates the effect of noise but is also several orders of magnitude faster.
+<br>
+
+<p align="center" width=100%>
+<img width=75% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_19.png"><br>
+<b>Figure 19: CatScatter results</b>
+</p>
+
