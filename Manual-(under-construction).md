@@ -2199,11 +2199,13 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 ## 36.1 Console output<br>
 <b>See section 9.2</b>
 
+
 <table>
 
 
 
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<code>
 <tr><td>cfg.verbose_default</td><td></td><td>0</td><td>0</td></tr>
 <tr><td>cfg.verbose_main</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
 <tr><td>cfg.verbose_loop</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
@@ -2241,7 +2243,7 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 <tr><td>cfg.compute_offsetscan</td><td></td><td>1</td><td>1</td></tr>
 <tr><td>cfg.convert_to_prep</td><td></td><td>1</td><td>1</td></tr>
 <tr><td>cfg.split_files_per_view</td><td></td><td>0</td><td>1</td></tr>
-
+</code>
 </table>
 
 <table>
