@@ -2135,3 +2135,51 @@ We validated the spatial resolution modeling capability of CatSim by simulating 
 <b>Figure 21: Spatial resolution</b>
 </p>
 
+# 34.	Variable kVp & mA simulation<br>
+
+With this new feature in Release 6.0, CatSim can simulate a scan which has variable kVp and mA for each view. The user needs to define the kVp and mA values for each view. <br>
+The <code>cfg</code> variables are:<br>
+```
+cfg.variable_kV_mA_sim = 1;			                             % flag, 1: on, others: off
+cfg.Ebin_sampling_factor = 1;			                             % spectral oversampling, should be the same for all kVps
+cfg.spectrum_base_filename = '../../VCT/spectrum/xspect_tar7_%d_filt.dat';
+cfg.kV_profile = 120*ones(cfg.total_n_views,1);		                     % kVp for each view
+cfg.mA_profile = cfg.mA*ones(cfg.total_n_views,1);	                     % mA for each view
+```
+
+# 35.	Duty Ratio mode and GSI<br>
+
+This feature enables CatSim to simulate pulsing acquisition and GSI mode, i.e. the tube can switch between on/off or different  kVps in one view.<br>
+
+<p align="center" width=100%>
+<img width=25% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_22.png"><br>
+<b>Figure 22: Duty Ratio Mode</b>
+</p>
+
+The main function is <code>catsim.m</code>.
+The <code>cfg</code> variables for Duty Ratio mode are:
+```
+cfg.duty_ratio		% defines duty ratio
+cfg.start_time		% it’s the original start time plus phase offset
+```
+
+<p align="center" width=100%>
+<img width=40% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_23.png"><br>
+<b>Figure 23: GSI Mode</b>
+</p>
+
+The main function of GSI is <code>catsimGSI.m</code>:
+```
+function [cfg] = catsimGSI(configfilename, cfg, adjust, preadjust, silent)
+```
+
+The <code>cfg</code> variables for GSI are:<br>
+```
+% Define duty cycles in a view
+cfg.kVp_cycle_per_view = [100,120,90,80];        % kVp of each sub-phase in a view
+cfg.mA_cycle_per_view = [100,500,100,300];	 % mA of each sub-phase in a view
+cfg.duty_cycle_per_view = [0.1,1.2,0.2,0.9];	 % duty ratio of each sub-phase in a view
+cfg.subphase_grouping = {[1,2,3],[4]};		 % group sub-phases into phases
+cfg.convert_to_prep_per_phase = 0;		 % flag, 1: convert to prep for each phase, others: not
+```
+
