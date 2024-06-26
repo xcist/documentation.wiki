@@ -2193,3 +2193,45 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 2 - A warning message is produced, since this value is usually specified in the configuration file.<br>
 3 - An error message is produced, since this value must be specified in the configuration file.
 </ul>
+
+## 36.1 Console output<br>
+<b>See section 9.2</b>
+
+<table>
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.verbose_default</td><td></td><td>0</td><td>0</td></tr>
+<tr><td>cfg.verbose_main</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+<tr><td>cfg.verbose_loop</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+<tr><td>cfg.verbose_materials</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+<tr><td>cfg.verbose_source</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+<tr><td>cfg.verbose_spectrum</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+<tr><td>cfg.verbose_bowtie</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+<tr><td>cfg.verbose_filter</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+<tr><td>cfg.verbose_phantom</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+<tr><td>cfg.verbose_detector</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+<tr><td>cfg.verbose_gantry</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+<tr><td>cfg.verbose_projector</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+<tr><td>cfg.verbose_detection</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+<tr><td>cfg.verbose_recon</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+<tr><td>cfg.verbose_MC</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+<tr><td>cfg.verbose_dose</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+<tr><td>cfg.verbose_scatter</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+</table>
+
+
+## 36.2	Simulation mode and name<br>
+
+<b>See section 10.</b>
+
+<table>
+
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.results_basename</td><td></td><td>'myfilename'</td><td>2</td></tr>
+<tr><td>cfg.this_is_an_airscan</td><td></td><td>0</td><td>0</td></tr>
+<tr><td>cfg.this_is_an_offsetscan</td><td></td><td>0</td><td>0</td></tr>
+<tr><td>cfg.compute_airscan</td><td></td><td>1</td><td>1</td></tr>
+<tr><td>cfg.compute_offsetscan</td><td></td><td>1</td><td>1</td></tr>
+<tr><td>cfg.convert_to_prep</td><td></td><td>1</td><td>1</td></tr>
+<tr><td>cfg.split_files_per_view</td><td></td><td>0</td><td>1</td></tr>
+
+</table>
