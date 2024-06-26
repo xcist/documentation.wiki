@@ -2183,3 +2183,13 @@ cfg.subphase_grouping = {[1,2,3],[4]};		 % group sub-phases into phases
 cfg.convert_to_prep_per_phase = 0;		 % flag, 1: convert to prep for each phase, others: not
 ```
 
+# 36.	Summary of cfg structure parameters<br>
+
+In the following tables, <b>Severity Level (SL)</b> indicates how important it is to have a value specified in the configuration file. Some parameters are almost always set to the default value and it is therefore less troubling if these are left unspecified. Others are more important. CatSim takes the following actions when parameters with these severity levels are unspecified in the configuration file and a default value is used:<br>
+
+<ul>
+0 - Nothing is printed out since this parameter is rarely specified in the configuration file.<br>
+1 - An informational (FYI) message is produced, since this value is typically set to the default value.<br>
+2 - A warning message is produced, since this value is usually specified in the configuration file.<br>
+3 - An error message is produced, since this value must be specified in the configuration file.
+</ul>
