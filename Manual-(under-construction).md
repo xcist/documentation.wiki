@@ -1632,5 +1632,36 @@ cfg.mod_row_offset = zeros(1,cfg.mods_per_det_x);   % module position offset alo
 
 ```
 
+# 22.	Anti-Scatter Grid
+## 22.1	2D A-S-Grid Model
+The A-S-Grid partially blocks the incoming X-ray, as shown in Figure 17. The blocking weight (i.e. the transmittance) is defined as:<br>
+ 
+![](https://github.com/xcist/documentation/blob/master/images/CatSim%20Manual%20Section%2022.1%20Equation%201.PNG)
+
+Suppose the grid materiel is powerful to block all the X-ray, i.e. the ideal case, the blocking weight will be:<br>
+
+![](https://github.com/xcist/documentation/blob/master/images/CatSim%20Manual%20Section%2022.1%20Equation%202.PNG)<br>
+ 
+<p align="center" width=100%>
+<img width=50% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_17.png"><br>
+<b>Figure 17: 2D A-S-Grid definition</b>
+</p>
+
+
+ 
+
+
+The <code>cfg</code> variables:<br>
+ 
+```
+cfg.callback_AntiScatterGrid = 'Grid_2D_Ideal';		% Build Anti-Scatter-Grid
+cfg.ideal_grid_width_u = 0.1;				% grid width along u direction
+cfg.ideal_grid_width_v = ones(1,16)*0.1;	 	% grid width along v direction
+```
+<br>
+
+The grid width is of the grid in one module, and the width can be individual for each grid. Currently only the ideal model is available.<br>
+
+
 
 
