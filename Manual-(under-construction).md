@@ -2225,15 +2225,16 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 <tr><td>cfg.verbose_dose</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
 <tr><td>cfg.verbose_scatter</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
 
-</code>
-
 </table>
 
+</code>
 
 
 ## 36.2	Simulation mode and name<br>
 
 <b>See section 10.</b>
+
+<code>
 
 <table>
 
@@ -2246,8 +2247,12 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 <tr><td>cfg.convert_to_prep</td><td></td><td>1</td><td>1</td></tr>
 <tr><td>cfg.split_files_per_view</td><td></td><td>0</td><td>1</td></tr>
 
-</code>
+
 </table>
+
+</code>
+
+<code>
 
 <table>
 
@@ -2266,8 +2271,14 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 </table>
 
+</code>
+
+
 ## 36.4 Geometry and Detector
 <b>See sections 0 and 21.</b>
+
+
+<code>
 
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2293,9 +2304,12 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 </table>
 
+</code>
+
 ## 36.5 Scan protocol
 <b>See section 13.</b>
 
+<code>
 
 <table>
 
@@ -2338,4 +2352,6 @@ cfg.views_per_rotation
 
 
 </table>
+
+</code>
 
