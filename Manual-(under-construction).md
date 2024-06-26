@@ -2241,17 +2241,11 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.callback_projector</td><td>'C_Projector_Analytic'<br>'C_Projector_NCAT'<br>'C_Projector_Polygon'<br>'C_Projector_Voxelized'</td><td>'C_Projector_Analytic’</td><td>1</td></tr>
 
+<tr><td>cfg.callback_setMaterial</td><td>'C_Materials_Analytic_Set'<br>'C_Materials_NCAT_Set'<br>'C_Materials_Polygonal_Set'<br>'C_Materials_Voxelized_Set'</td><td>if cfg.callback_projector=='C_Projector_Analytic'<br>&nbsp;&nbsp;&nbsp;&nbsp;'C_Materials_Analytic_Set'<br>if cfg.callback_projector=='C_Projector_NCAT'<br>&nbsp;&nbsp;&nbsp;&nbsp;'C_Materials_NCAT_Set'<br> if cfg.callback_projector=='C_Projector_Polygon'<br>&nbsp;&nbsp;&nbsp;&nbsp;'C_Materials_Polygonal_Set' <br>if cfg.callback_projector=='C_Projector_Voxelized'<br>&nbsp;&nbsp;&nbsp;&nbsp;'C_Materials_Voxelized_Set'</td><td>0</td></tr>
 
+<tr><td>cfg.callback_setSource</td><td>'C_Source_Analytic_Set'<br>'C_Source_NCAT'<br>'C_Source_Voxelized'</td><td>if cfg.callback_projector=='C_Projector_Analytic<br>&nbsp;&nbsp;&nbsp;&nbsp;'C_Source_Analytic_Set'<br>if cfg.callback_projector=='C_Projector_NCAT'<br>|| cfg.callback_projector=='C_Projector_Polygon'<br>&nbsp;&nbsp;&nbsp;&nbsp;'C_Source_NCAT_Set'<br>if cfg.callback_projector=='C_Projector_Voxelized'<br>&nbsp;&nbsp;&nbsp;&nbsp;'C_Source_Voxelized_Set'</td><td>0</td></tr>
 
-<tr><td>cfg.callback_setMaterial</td><td>'C_Materials_Analytic_Set'<br>'C_Materials_NCAT_Set'<br>'C_Materials_Polygonal_Set'<br>'C_Materials_Voxelized_Set'</td><td>if cfg.callback_projector=='C_Projector_Analytic'<br>'C_Materials_Analytic_Set'<br>if cfg.callback_projector=='C_Projector_NCAT'<br>'C_Materials_NCAT_Set'<br> if cfg.callback_projector=='C_Projector_Polygon'<br>'C_Materials_Polygonal_Set' <br>if cfg.callback_projector=='C_Projector_Voxelized'<br>'C_Materials_Voxelized_Set'</td><td>0</td></tr>
-
-
-
-<tr><td>cfg.callback_setSource</td><td>'C_Source_Analytic_Set'<br>'C_Source_NCAT'<br>'C_Source_Voxelized'</td><td>if cfg.callback_projector=='C_Projector_Analytic<br>'C_Source_Analytic_Set'<br>if cfg.callback_projector=='C_Projector_NCAT'<br>|| cfg.callback_projector=='C_Projector_Polygon'<br>'C_Source_NCAT_Set'<br>if cfg.callback_projector=='C_Projector_Voxelized'<br>'C_Source_Voxelized_Set'</td><td>0</td></tr>
-
-
-<tr><td>cfg.callback_setDetector</td><td>'C_Detector Analytic_Set'<br>'C_Detector_NCAT_Set'<br>'C_Detector_Voxelized_Set '</td><td>if cfg.callback_projector=='C_Projector_Analytic'<br>'C_Detector_Voxelized_Set'<br>if cfg.callback_projector=='C_Projector_NCAT'<br>|| cfg.callback_projector=='C_Projector_Polygon'<br>'C_Detector_NCAT_Set' <br>if cfg.callback_projector=='C_Projector_Voxelized'<br>'C_Detector_Voxelized_Set'</td><td>0</td></tr>
-
+<tr><td>cfg.callback_setDetector</td><td>'C_Detector Analytic_Set'<br>'C_Detector_NCAT_Set'<br>'C_Detector_Voxelized_Set '</td><td>if cfg.callback_projector=='C_Projector_Analytic'<br>&nbsp;&nbsp;&nbsp;&nbsp;'C_Detector_Voxelized_Set'<br>if cfg.callback_projector=='C_Projector_NCAT'<br>|| cfg.callback_projector=='C_Projector_Polygon'<br>&nbsp;&nbsp;&nbsp;&nbsp;'C_Detector_NCAT_Set' <br>if cfg.callback_projector=='C_Projector_Voxelized'<br>&nbsp;&nbsp;&nbsp;&nbsp;'C_Detector_Voxelized_Set'</td><td>0</td></tr>
 
 <tr><td>cfg.n_threads</td><td></td><td>1</td><td>2</td></tr>
 <tr><td>cfg.detector_bounding_box_strategy</td><td></td><td>2</td><td>1</td></tr>
