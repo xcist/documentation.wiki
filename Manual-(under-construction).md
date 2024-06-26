@@ -1759,19 +1759,51 @@ The following variables specify the detector performance.<br>
 
 </table>
 
-24.2	Noise
-24.3	Energy weighting
-24.4	Lag
-See the cfg variable summary in section 36.13.1.
-cfg.callback_lag	computes lag. Default:
-cfg.callback_lag='Detection_Lag';
-cfg.lag_constant	fraction of each view that is added to the next view due to lag, afterglow, or other memory effects. Use 0.0 to eliminate lag.
-cfg.lag_compute	boolean that specifies whether or not to include lag in the simulations
-24.5	Optical crosstalk
-See the cfg variable summary in section 36.13.1.
-cfg.col_crosstalk_opt	fraction of the signal that is detected as optical cross-talk in neighboring detector columns. For example 0.05 means that each channel receives 5% of the x-rays from each of its neighboring channels. No longer used.
-cfg.row_crosstalk_opt	fraction of the signal that is detected as optical cross-talk in neighboring detector rows.
+## 24.2	Noise<br>
 
+## 24.3	Energy weighting<br>
+
+## 24.4	Lag<br>
+
+See the <code>cfg</code> variable summary in section 36.13.1.<br>
+
+<table>
+
+<tr>
+<td><code>cfg.callback_lag</code></td>
+<td>computes lag. Default:<code>cfg.callback_lag='Detection_Lag';</code></td>
+<tr>
+
+<tr>
+<td><code>cfg.lag_constant</code></td>	
+<td>fraction of each view that is added to the next view due to lag, afterglow, or other memory effects. Use 0.0 to eliminate lag.
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.lag_compute</code></td>	
+<td>boolean that specifies whether or not to include lag in the simulations
+</td>
+</tr>
+
+</table>
+
+## 24.5	Optical crosstalk<br>
+See the <code>cfg</code> variable summary in section 36.13.1.
+
+<table>
+<tr>
+
+<td><code>cfg.col_crosstalk_opt</code></td>	
+<td>fraction of the signal that is detected as optical cross-talk in neighboring detector columns. For example 0.05 means that each channel receives 5% of the x-rays from each of its neighboring channels. No longer used.
+<tr>
+
+<td><code>cfg.row_crosstalk_opt</code></td>	
+<td>fraction of the signal that is detected as optical cross-talk in neighboring detector rows.
+
+</tr>
+
+</table>
 
 
 
