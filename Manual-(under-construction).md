@@ -2252,3 +2252,30 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 <tr><td>cfg. enough_memory_for_voxelized_phantom</td><td>logical</td><td>1</td><td>1</td></tr>
 
 </table>
+
+## 36.4 Geometry and Detector
+<b>See sections 0 and 21.</b>
+
+<table>
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.sid</td><td></td><td>541</td><td>2</td></tr>
+
+<tr><td>cfg.sdd</td><td></td><td>if isfield(cfg,'did')<br>&nbsp;&nbsp;&nbsp;&nbspcfg.sid+cfg.did<br>else<br>&nbsp;&nbsp;&nbsp;&nbsp;949</td><td>2</td></tr>
+
+<tr><td>cfg.did</td><td></td><td>cfg.sdd-cfg.sid</td><td>2</td></tr>
+<tr><td>cfg.callback_detector</td><td></td><td>'Detector_ThirdgenCurved'</td><td>2</td></tr>
+<tr><td>cfg.cols_per_mod</td><td></td><td>16</td><td>2</td></tr>
+<tr><td>cfg.rows_per_mod</td><td></td><td>1</td><td>2</td></tr>
+<tr><td>cfg.col_offset</td><td></td><td>0</td><td>2</td></tr>
+<tr><td>cfg.row_offset</td><td></td><td>0</td><td>1</td></tr>
+<tr><td>cfg.col_size</td><td></td><td>1.0239</td><td>2</td></tr>
+<tr><td>cfg.row_size</td><td></td><td>1.0915</td><td>2</td></tr>
+<tr><td>cfg.col_fillfraction</td><td></td><td>1</td><td>2</td></tr>
+<tr><td>cfg.row_fillfraction</td><td></td><td>1</td><td>2</td></tr>
+<tr><td>cfg.row_count</td><td></td><td>cfg.rows_per_mod</td><td>1</td></tr>
+<tr><td>cfg.col_count</td><td></td><td>888</td><td>2</td></tr>
+<tr><td>cfg.col_center</td><td></td><td>(1+cfg.col_count)/2.0-cfg.col_offset</td><td>0</td></tr>
+<tr><td>cfg.row_center</td><td></td><td>(1+cfg.row_count)/2.0-cfg.row_offset</td><td>0</td></tr>
+<tr><td>cfg.total_n_cells</td><td></td><td>cfg.col_count*cfg.row_count</td><td>0</td></tr>
+
+</table>
