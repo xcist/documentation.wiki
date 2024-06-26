@@ -1579,6 +1579,27 @@ In the detector callback function, the detector is defined as a structure det co
 
 <br>
 
+## 21.2	Pack-Module structure and Multi-Z-Module <br>
+
+Pack-Module structure and Multi-Z-Module are the new design of detector in Release 6.0. The detector is built as 2D arrays of modules, and a module is a 2D array of packs, a pack is a 2D array of cells, as shown in Figure 16, the detector is defined with 4 by 3 modules, the module is defined with 2 by 2 packs and the pack is defined with 3 by 3 cells.<br>
+
+•	Kerf size<br>
+<ul>For each cell, the pitch size and kerf size are defined along both column and row direction. The kerf size is the width of the kerf between two cells, which is filled with reflector material, so that the active area (fill fraction) is defined.</ul><br>
+
+•	Pack gap and module gap<br>
+<ul>Pack gap/module gap are the gaps between two packs or two modules along u/v vector. This module allows defining different pack/module gap values for all the gaps.</ul><br>
+
+•	Module rotation around u vector and position offset along w vector<br>
+
+All the modules can have a rotation around u vector, and a position offset along w vector (w vector is the orthogonal vector of u and v vector). With that we can define the “chiclet” detector.<br>
+
+<p align="center" width=100%>
+<img width=100% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_16.png"><br>
+<b>Figure 16: Detector defined with Pack-Module structure</b>
+</p>
+
+
+
 
 
 
