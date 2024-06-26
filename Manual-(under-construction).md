@@ -1498,7 +1498,6 @@ If a CatSim user defines his own <code>detector_callback</code> routine, some ad
 In the detector callback function, the detector is defined as a structure det containing the following fields: (see Figure 15: Detector definition)<br>
 
 <table>
-
 <tr>
 <td><code>det.n_modules</code></td>
 <td>number of detector modules</td>
@@ -1506,22 +1505,22 @@ In the detector callback function, the detector is defined as a structure det co
 
 <tr>
 <td><code>det.modtypes</code></td>
-<td>vector of size [det.n_modules] specifying the module types; this is one-based in Matlab and will automatically be converted to zero-based when passing to C. So if all modules are of the same type, this should be an [det.n_modules] array of all ones.</td></tr><br> 
+<td>vector of size [<code>det.n_modules</code>] specifying the module types; this is one-based in Matlab and will automatically be converted to zero-based when passing to C. So if all modules are of the same type, this should be an [<code>det.n_modules</code>] array of all ones.</td></tr><br> 
 
 
 <tr>
 <td><code>det.modcoords</code></td>
-<td>[3 * det.n_modules] array of module centers (x,y,z) in mm.</td></tr><br> 
+<td>[<code>3 * det.n_modules</code>] array of module centers (x,y,z) in mm.</td></tr><br> 
 
 
 <tr>
 <td><code>det.uvecs</code></td>
-<td>[3 * det.n_modules] array of unit vectors defining a u-direction (x,y,z) for each module. The u-vector is typically perpendicular to the rotation axis.</td></tr><br> 
+<td>[<code>3 * det.n_modules</code>] array of unit vectors defining a u-direction (x,y,z) for each module. The u-vector is typically perpendicular to the rotation axis.</td></tr><br> 
 
 
 <tr>
 <td><code>det.vvecs</code></td>
-<td>[3 * det.n_modules] array of unit vectors defining a v-direction (x,y,z) for each module. The v-vector is typically parallel to the rotation axis.</td></tr><br> 
+<td>[<code>3 * det.n_modules</code>] array of unit vectors defining a v-direction (x,y,z) for each module. The v-vector is typically parallel to the rotation axis.</td></tr><br> 
 
 
 <tr>
@@ -1536,42 +1535,42 @@ In the detector callback function, the detector is defined as a structure det co
 
 <tr>
 <td><code>det.n_cells</code></td>
-<td>[det.n_moddefs] array with the number of cells in each module type</td></tr><br> 
+<td>[<code>det.n_moddefs</code>] array with the number of cells in each module type</td></tr><br> 
 
 
 <tr>
 <td><code>det.cellcoords</code></td>
-<td>[2 * max(n_cells) * det.n_moddefs] array with the cell (u,v) coordinates for each module type. The cell coordinates are defined relative to the module center, along the u and v coordinates, in mm.</td></tr><br> 
+<td>[<code>2 * max(n_cells) * det.n_moddefs</code>] array with the cell (u,v) coordinates for each module type. The cell coordinates are defined relative to the module center, along the u and v coordinates, in mm.</td></tr><br> 
 
 
 <tr>
 <td><code>det.n_samples</code></td>
-<td>[det.n_moddefs] vector with the number of samples per cell.</td></tr><br> 
+<td>[<code>det.n_moddefs</code>] vector with the number of samples per cell.</td></tr><br> 
 
 
 <tr>
 <td><code>det.samplecoords</code></td>
-<td>[2 x max(det.n_samples) * det.n_moddefs] array of sample centers for each module type. All cells in a module type have the same sampling pattern. The sample coordinates are defined relative to the cell centers, along the u and v coordinates, and in mm. The samples may include x-ray crosstalk samples in neighboring cells.</td></tr><br> 
+<td>[<code>2 x max(det.n_samples) * det.n_moddefs</code>] array of sample centers for each module type. All cells in a module type have the same sampling pattern. The sample coordinates are defined relative to the cell centers, along the u and v coordinates, and in mm. The samples may include x-ray crosstalk samples in neighboring cells.</td></tr><br> 
 
 
 <tr>
 <td><code>det.weights</code></td>
-<td>[max(det.n_samples) * det.n_moddefs] array of relative sample weights for each module type. The weights have to sum up to one!</td></tr><br> 
+<td>[<code>max(det.n_samples) * det.n_moddefs</code>] array of relative sample weights for each module type. The weights have to sum up to one!</td></tr><br> 
 
 
 <tr>
 <td><code>det.activearea</code></td>
-<td>[det.n_moddefs] array of the cell active area for a given module type. </td></tr><br> 
+<td>[<code>det.n_moddefs</code>] array of the cell active area for a given module type. </td></tr><br> 
 
 
 <tr>
 <td><code>det.width</code></td>
-<td>[det.n_moddefs] array of module widths. This serves as bounding box for all cell samples.</td></tr><br> 
+<td>[<code>det.n_moddefs</code>] array of module widths. This serves as bounding box for all cell samples.</td></tr><br> 
 
 
 <tr>
 <td><code>det.height</code></td>
-<td>[det.n_moddefs] array of module heights. This serves as bounding box for all cell samples.</td></tr><br> 
+<td>[<code>det.n_moddefs</code>] array of module heights. This serves as bounding box for all cell samples.</td></tr><br> 
 
 </table>
 
