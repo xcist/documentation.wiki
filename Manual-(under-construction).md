@@ -1363,26 +1363,10 @@ Green arrows: Note gradient in both images.<br>
 Red arrows: Note gradient produced by oversampling.<br>
 Green and red arrows show the asymmetric nature of CatVoxel, when insufficient oversampling is used.<br>
 
-# 12.	Gantry geometry<br>
+![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_12.png)<br>
+**Figure 12: Results of CatVoxel's voxel size.**<br>
 
-See the <code>cfg</code> variable summary in section 36.4.<br>
+Both images show the edge of a 160 mm diameter phantom and a 13 mm diameter hole, and are zoomed to the same scale. Both voxelized phantoms were made with. <code>vol_os</code> = 11.<br>
 
-The overall gantry geometry is by:<br>
-
-<code>cfg.sid = <i>Source-To-IsocenterDistance_Millimeters;</i></code><br>
-<code>cfg.sdd = <i>Source-To-DetectorDistance_Millimeters;</i></code><br>
-
-The detector can be positioned slightly off-center relative to isocenter. This is specified by<br>
-
-<code>cfg.col_offset = <i>ColumnOffset_Columns;</i></code><br>
-<code>cfg.row_offset = <i>RowOffset_Rows;</i></code><br>
-
-which give the relative offset in the u and v direction respectively, in units of columns and rows.<br>
-This can be used to achieve quarter detector offset.
-
-The lateral center of the detector, in units of columns, is<br>
-
-<code>cfg.col_center = (1 + cfg.col_count)/2.0 - cfg.col_offset;</code><br>
-
-The longitudinal center of the detector, in units of rows, is<br>
-<code>cfg.row_center = (1 + cfg.row_count)/2.0 - cfg.row_offset;</code>
+A) 1.0 mm * 1.0 mm pixels.
+B) 0.2 mm * 0.2 mm pixels.
