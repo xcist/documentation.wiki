@@ -2207,6 +2207,7 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 
+
 <tr><td>cfg.verbose_default</td><td></td><td>0</td><td>0</td></tr>
 <tr><td>cfg.verbose_main</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
 <tr><td>cfg.verbose_loop</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
@@ -2252,6 +2253,10 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 </code>
 
+
+
+## 36.3 Projector<br>
+<b>See seciont11.</b>
 <code>
 
 <table>
@@ -2355,3 +2360,29 @@ cfg.views_per_rotation
 
 </code>
 
+
+## 36.6 Source & focal spot dimensions
+<b>See section 14.</b>
+
+<code>
+
+<table>
+
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.callback_source</td><td>'Source_Uniform'<br>'Source_Gaussian'<br>'Source_Performix'</td><td>'Source_Uniform'</td><td>2</td></tr>
+
+
+<tr><td>cfg.target_angle</td><td></td><td>7</td><td>2</td></tr>
+<tr><td>cfg.fs_width</td><td></td><td>1</td><td>2</td></tr>
+<tr><td>cfg.fs_thermal_length</td><td></td><td>if isfield(cfg,'fs_length')<br>abs(-cfg.fs_length/sin(cfg.target_angle*pi/180)<br>else<br><code>8</td><td>2</td></tr>
+
+
+
+<tr><td>cfg.fs_length</td><td></td><td>cfg.fs_thermal_length*sin(cfg.target_angle*pi/180)</td><td>2</td></tr>
+<tr><td>cfg.recompute_source</td><td>logical</td><td>0</td><td>1</td></tr>
+
+
+
+</table>
+
+</code>
