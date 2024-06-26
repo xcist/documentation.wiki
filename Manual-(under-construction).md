@@ -2201,6 +2201,8 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 <table>
 
+
+
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.verbose_default</td><td></td><td>0</td><td>0</td></tr>
 <tr><td>cfg.verbose_main</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
