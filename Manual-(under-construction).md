@@ -1471,6 +1471,31 @@ If this is specified as a constant that is less than <code>cfg.cols_per_mod*cfg.
 The total number of cells in the detector (sum for all modules) is given by <br>
 <code>cfg.total_n_cells = cfg.col_count*cfg.row_count; </code><br>
 
+The detector column size and row size, or the u and v dimensions of a single detector cell (in mm) are specified by<br>
+<code>cfg.col_size = <i>detector pixel u dimension (mm)</i>; </code><br>
+<code>cfg.row_size = <i>detector pixel v dimension (mm)</i>; </code><br>
+
+The detector fill fraction is specified by<br>
+<code>cfg.col_fillfraction = <i>detector pixel fill fraction in u direction</i>; </code><br>
+<code>cfg.row_fillfraction = <i>detector pixel fill fraction in v direction</i>; </code><br>
+
+This models the fact that there is a small dead zone between detector columns and rows respectively. A fill fraction of 1.0 means that the detector has no dead space. A fill fraction of 0.0 means that the detector is completely inactive.<br>
+
+Note: In order to take full advantage of the focal spot and detector models, and correctly model spatial resolution, appropriate oversampling must be utilized. See section 23: Sampling.<br>
+
+The number of samples to use per detector cell in the column and row direction is specified by<br>
+<code>cfg.col_oversample = <i>detector pixel oversampling in u direction</i>; </code><br>
+<code>cfg.row_oversample = <i>detector pixel oversampling in v direction</i>; </code><br>
+
+The sample locations are distributed uniformly inside the active area of the detector. Some additional samples are placed at the edge of the neighboring detector cells to model x-ray crosstalk. X-ray crosstalk (not including optical crosstalk) is specified by <br>
+<code>cfg.col_crosstalk = <i>detector pixel crosstalk fraction in u direction</i>; </code><br>
+<code>cfg.row_crosstalk = <i>detector pixel crosstalk fraction in v direction</i>; </code><br>
+
+which is the fraction of the signal that is detected as cross-talk in neighboring detector columns/rows. For example 0.05 means that each column/row receives 5% of the x-rays from both neighboring columns/rows.<br>
+
+If a CatSim user defines his own <code>detector_callback</code> routine, some additional parameters may be required.<br>
+
+
 
 
 
