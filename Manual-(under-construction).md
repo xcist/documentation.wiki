@@ -2194,10 +2194,13 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 3 - An error message is produced, since this value must be specified in the configuration file.
 </ul>
 
+
+
 ## 36.1 Console output<br>
 <b>See section 9.2</b>
 
 <table>
+
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.verbose_default</td><td></td><td>0</td><td>0</td></tr>
 <tr><td>cfg.verbose_main</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
@@ -2216,7 +2219,10 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 <tr><td>cfg.verbose_MC</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
 <tr><td>cfg.verbose_dose</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
 <tr><td>cfg.verbose_scatter</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
+
+
 </table>
+
 
 
 ## 36.2	Simulation mode and name<br>
@@ -2308,7 +2314,7 @@ cfg.views_per_rotation
 </code>
 
 </td><td>2</td></tr>
-
+<code>
 <tr><td>cfg.n_rotations</td><td></td><td>cfg.total_n_views/float(cfg.views_per_rotation)</td><td>2</td></tr>
 <tr><td>cfg.tilt_angle</td><td></td><td>0</td><td>1</td></tr>
 <tr><td>cfg.start_angle</td><td></td><td>0</td><td>1</td></tr>
@@ -2321,7 +2327,7 @@ cfg.views_per_rotation
 <tr><td>cfg.offsetscan_total_n_views</td><td></td><td>1</td><td>1</td></tr>
 <tr><td>cfg.continue_incomplete_simulation</td><td>logical</td><td>0</td><td>0</td></tr>
 <tr><td>prepfile</td><td></td><td>if (cfg.continue_incomplete_simulation)<br>[cfg.results_basename,'.prep']</td><td></td></tr>
-
+</code>
 
 
 </table>
