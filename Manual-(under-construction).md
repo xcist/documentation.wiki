@@ -1025,6 +1025,7 @@ http://www.imp.uni-erlangen.de/forbild/english/forbild/. The line intersections 
 </p>
 
 
+
 ## 18.2	CatSim syntax
 <img align="right" width="20%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_Section_18.2.png">
 
@@ -1376,8 +1377,11 @@ will produce an even higher spatial resolution conversion (0.2 mm pixels), using
 
 Screenshots of the two previous examples are shown in Figure 12.<br>
 
-![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_11.png)<br>
-<b>Figure 11: Results of CatVoxel's oversampling.</b><br>
+<p align="center" width="100%">
+    <img width="33%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_11.png"><br>
+<b>Figure 11: Results of CatVoxel's oversampling.</b>
+</p>
+
 
 Both images are 200 mm * 200 mm, 2.5 mm * 2.5 mm pixels.<br>
 A) vol_os = 1.<br>
@@ -1387,8 +1391,11 @@ Green arrows: Note gradient in both images.<br>
 Red arrows: Note gradient produced by oversampling.<br>
 Green and red arrows show the asymmetric nature of CatVoxel, when insufficient oversampling is used.<br>
 
-![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_12.png)<br>
-**Figure 12: Results of CatVoxel's voxel size.**<br>
+<p align="center" width="100%">
+    <img width="33%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_12.png"><br>
+<b>Figure 12: Results of CatVoxel's voxel size.</b>
+</p>
+
 
 Both images show the edge of a 160 mm diameter phantom and a 13 mm diameter hole, and are zoomed to the same scale. Both voxelized phantoms were made with. <code>vol_os</code> = 11.<br>
 
@@ -1399,8 +1406,11 @@ B) 0.2 mm * 0.2 mm pixels.<br>
 
 As mentioned previously, CatSim now includes a utility that allows users to view, modify, and design phantoms. This utility currently has some limitations including i) a lack of robustness; ii) incompatibility with FreeMat (it is for use in Matlab only); iii) GUI non-idealities when run under Linux (we suggest running it under Windows); and iv) inability to read FORBILD style phantoms (<code>.pp</code> files) (takes <code>.ppm</code> files only). The main window of this utility is shown in Figure 13.
 
-![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_13.png)<br>
+<p align="center" width="100%">
+    <img width="33%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_13.png"><br>
 <b>Figure 13: PhantaSee control window</b>
+</p>
+
 
 Each object in the phantom has a check box next to its name. The checkmark determines if the object is visible in the viewer window. Objects can be grouped together and manipulated as one. When objects are grouped, they share the same color. Object properties can be modified in the “Object Editor” panel. These properties include location, size, angles, clipping planes, axial limits (hyperboloids only), and shape (torus only). After selecting a property, the value can be modified using the plus and minus buttons. The step size can be changed by clicking on the up and down buttons.<br>
 
