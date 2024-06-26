@@ -2164,7 +2164,7 @@ cfg.start_time		% it’s the original start time plus phase offset
 ```
 
 <p align="center" width=100%>
-<img width=40% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_23.png"><br>
+<img width=50% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_23.png"><br>
 <b>Figure 23: GSI Mode</b>
 </p>
 
