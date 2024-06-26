@@ -2279,3 +2279,50 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 <tr><td>cfg.total_n_cells</td><td></td><td>cfg.col_count*cfg.row_count</td><td>0</td></tr>
 
 </table>
+
+## 36.5 Scan protocol
+<b>See section 13.</b>
+
+
+<table>
+
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.callback_gantry</td><td></td><td>'Gantry_Helical'</td><td>1</td></tr>
+<tr><td>cfg.views_per_rotation</td><td></td><td>984</td><td>2</td></tr>
+<tr><td>cfg.mA</td><td></td><td>500</td><td>2</td></tr>
+<tr><td>cfg.disable_xray_noise</td><td>logical</td><td>0</td><td>1</td></tr>
+<tr><td>cfg.seed</td><td></td><td>[ ]</td><td>1</td></tr>
+<tr><td>cfg.callback_mA_modulation</td><td></td><td>[ ]</td><td>1</td></tr>
+<tr><td>cfg.mA_modulation</td><td></td><td>0</td><td>1</td></tr>
+<tr><td>cfg.rotation_period</td><td></td><td>0.35</td><td>2</td></tr>
+<tr><td>cfg.start_time</td><td></td><td>0</td><td>1</td></tr>
+<tr><td>cfg.start_z</td><td></td><td>0</td><td>2</td></tr>
+<tr><td>cfg.table_speed</td><td></td><td>0</td><td>2</td></tr>
+
+<tr><td>cfg.total_n_views</td><td></td>
+
+<td><code>if isfield(cfg,'n_rotations')
+cfg.n_rotations*cfg.views_per_rotation
+else
+cfg.views_per_rotation
+</code>
+
+</td><td>2</td></tr>
+
+<tr><td>cfg.n_rotations</td><td></td><td>cfg.total_n_views/float(cfg.views_per_rotation)</td><td>2</td></tr>
+<tr><td>cfg.tilt_angle</td><td></td><td>0</td><td>1</td></tr>
+<tr><td>cfg.start_angle</td><td></td><td>0</td><td>1</td></tr>
+<tr><td>cfg.rotation_direction</td><td>1, -1</td><td>1</td><td>1</td></tr>
+<tr><td>cfg.start_view</td><td></td><td>1</td><td>1</td></tr>
+<tr><td>cfg.stop_view</td><td></td><td>cfg.total_n_views</td><td>1</td></tr>
+<tr><td>cfg.start_view</td><td></td><td>max([cfg.start_view,1])</td><td></td></tr>
+<tr><td>cfg.stop_view</td><td></td><td>min([cfg.stop_view,cfg.total_n_views]</td><td></td></tr>
+<tr><td>cfg.airscan_total_n_views</td><td></td><td>1</td><td>1</td></tr>
+<tr><td>cfg.offsetscan_total_n_views</td><td></td><td>1</td><td>1</td></tr>
+<tr><td>cfg.continue_incomplete_simulation</td><td>logical</td><td>0</td><td>0</td></tr>
+<tr><td>prepfile</td><td></td><td>if (cfg.continue_incomplete_simulation)<br>[cfg.results_basename,'.prep']</td><td></td></tr>
+
+
+
+</table>
+
