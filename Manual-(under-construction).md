@@ -1717,6 +1717,60 @@ cfg.subviews_per_view =  1;    % vary in the range of
                                %  1 for features at the center of the FOV,
                                % 10 for features at the edge of the FOV.
 ```
+<br>
+
+# 24.	Detection Process<br>
+
+See the <code>cfg</code> variable summary in section 36.13.<br>
+
+The following variables specify the detector performance.<br>
+
+## 24.1	Detection efficiency<br>
+
+<table>
+
+<tr>
+<td><code>cfg.callback_detresponse</code></td>	
+<td>callback for detector behavior.
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.detector_prefilter</code></td>	
+<td>series of materials and thicknesses to define pre-detector filtration.
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.callback_dqe</code></td>	
+<td>callback for DQE.
+</td>
+</tr>
+
+<td><code>cfg.scintillator_material</code></td>	
+<td>name of the scintillator material. Default: <code>cfg.scintillator_material = 'cesiumiodide';</code>
+</td>
+</tr>
+
+<tr>
+<td><code>cfg.scintillator_depth</code></td>	
+<td>depth of the scintillator (mm). This impacts the detector efficiency. Use 1000 for 100% efficiency.</td>
+</tr>
+
+</table>
+
+24.2	Noise
+24.3	Energy weighting
+24.4	Lag
+See the cfg variable summary in section 36.13.1.
+cfg.callback_lag	computes lag. Default:
+cfg.callback_lag='Detection_Lag';
+cfg.lag_constant	fraction of each view that is added to the next view due to lag, afterglow, or other memory effects. Use 0.0 to eliminate lag.
+cfg.lag_compute	boolean that specifies whether or not to include lag in the simulations
+24.5	Optical crosstalk
+See the cfg variable summary in section 36.13.1.
+cfg.col_crosstalk_opt	fraction of the signal that is detected as optical cross-talk in neighboring detector columns. For example 0.05 means that each channel receives 5% of the x-rays from each of its neighboring channels. No longer used.
+cfg.row_crosstalk_opt	fraction of the signal that is detected as optical cross-talk in neighboring detector rows.
 
 
 
