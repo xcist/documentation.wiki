@@ -667,6 +667,8 @@ Finally, note the substantial artifacts in the difference images, at the spine a
     <img width="110%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_8.png"><br>
 <b>Figure 8: NCAT and Voxelized simulation results (NCAT phantom, center slice)</b>
 </p>
+<br>
+
 
 <p align="center" width="110%">
     <img width="110%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_9.png"><br>
