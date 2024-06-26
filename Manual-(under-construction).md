@@ -1805,6 +1805,34 @@ See the <code>cfg</code> variable summary in section 36.13.1.
 
 </table>
 
+## 24.6	Accurate Detection Model<br>
+
+We have developed a hybrid method that accurately models the X-ray detection process. It builds on the basic CatSim simulator. Figure 18 is an overview of the new sophisticated/hybrid model, over-and-above the basic CatSim. It includes a scintillator-based detector model with depth-dependent gain factors and incident-angle dependent effects coupled with a fast look-up-table (LUT) approach, together with a capability to model electronic and quantum noise. While the depth-dependent gain factors account for intra-pixel absorption and light transport, the incident-angle dependent effects model inter-pixel X-ray absorption, i.e., parallax effect. We describe the various components of detector modeling, in the following sub-sections.<br>
+
+<p align="center" width=100%>
+<img width=60% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_18.png"><br>
+<b>Figure 18:  Overview of the hybrid-simulator model</b>
+</p>
+
+The callback is <code>'Detection_Accurate_1D'</code><br>
+
+The <code>cfg</code> variables are<br>
+
+``` 
+cfg.detector_material = 'lumex';		                   % Detector conversion material
+cfg.detector_depth = 2.8;			                   % Depth of the conversion layer (mm)
+cfg.cast_material = 'cast';			                   % Cast reflector material
+cfg.lce_filename = 'LCE_sample.txt';	                           % Filename of light collection efficiency table to use
+cfg.detector_layers = 50;			                   % Number of conversion sublayers
+cfg.detector_depth_step = cfg.detector_depth/cfg.detector_layers;  % Depth of conversion sublayer to calculate position-dependente absorption and gain
+cfg.light_yield = 60;				                   % Conversion factor for absorbed x-ray energy to light photons, in photons/keV
+cfg.callback_lce_table = 'LCE_Table_Get';	                   % Light collection efficiency table reader callback
+cfg.pd_qe = 0.8;					           % Quantum efficiency of Si photodiodes
+cfg.include_PXT = 0;				                   % include detection efficiency and parallax cross-talk
+
+```
+
+
 
 
 
