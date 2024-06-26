@@ -2024,7 +2024,8 @@ img=cattv('test1.cfg',0.1,0.3);
 ```
 The <code>cattv</code> command will read the reconstructed volume from file and display the central slice. The first argument is the filename. The second and third arguments are optional and specify the limits of the window level interval to use for displaying (in the same units as the reconstructed image).<br>
 
-The user can also manually read results from file, provided he knows the data size and type. For example,<br>
+The user can also manually read results from file, provided he knows the data size and type. <br>
+For example,<br>
 ```
 sino=rawread('myfilename.prep',[888,984],'float');
 ```
