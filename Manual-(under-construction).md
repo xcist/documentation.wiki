@@ -1390,8 +1390,8 @@ Screenshots of the two previous examples are shown in Figure 12.<br>
 
 
 Both images are 200 mm * 200 mm, 2.5 mm * 2.5 mm pixels.<br>
-A) vol_os = 1.<br>
-B) vol_os = 11.<br>
+A) <code>vol_os</code> = 1.<br>
+B) <code>vol_os</code> = 11.<br>
 Orange arrows: Note gradient produced by oversampling.<br>
 Green arrows: Note gradient in both images.<br>
 Red arrows: Note gradient produced by oversampling.<br>
