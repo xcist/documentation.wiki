@@ -656,14 +656,20 @@ As expected, the results from both the NCAT and voxelized simulations contain wh
 
 Finally, note the substantial artifacts in the difference images, at the spine and in the left lung (right side of images). These were not investigated.
 
-![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_7.png)<br>
-**Figure 7: Analytic and Voxelized simulation results (uniformity phantoms)**<br>
+<p align="center" width="110%">
+    <img width="110%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_7.png"><br>
+<b>Figure 7: Analytic and Voxelized simulation results (uniformity phantoms)</b>
+</p>
 
-![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_8.png)<br>
-**Figure 8: NCAT and Voxelized simulation results (NCAT phantom, center slice)**<br>
+<p align="center" width="110%">
+    <img width="110%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_8.png"><br>
+<b>Figure 8: NCAT and Voxelized simulation results (NCAT phantom, center slice)</b>
+</p>
 
-![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_9.png)<br>
-**Figure 9: NCAT and Voxelized simulation results (NCAT phantom, first slice)**<br>
+<p align="center" width="110%">
+    <img width="110%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_9.png"><br>
+<b>Figure 9: NCAT and Voxelized simulation results (NCAT phantom, first slice)</b>
+</p>
 
 # 12.	Gantry geometry
 See the <code>cfg</code> variable summary in section 36.4.<br>
@@ -1013,9 +1019,11 @@ The order in which the objects are specified will determine the priority: an obj
 Figure 10 shows some examples of FORBILD-type phantoms simulated with CatSim: head phantom, high-contrast resolution phantom, and thorax phantom. More details on the FORBILD phantoms are found on the FORBILD website at
 http://www.imp.uni-erlangen.de/forbild/english/forbild/. The line intersections are computed in closed form.<br>
 
-
-![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_10.png)<br>
+<p align="center" width="110%">
+    <img width="110%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_10.png"><br>
 <b>Figure 10: Example FORBILD phantoms</b>
+</p>
+
 
 ## 18.2	CatSim syntax
 <img align="right" width="20%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_Section_18.2.png">
