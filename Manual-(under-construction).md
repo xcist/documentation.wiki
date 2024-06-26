@@ -1368,5 +1368,23 @@ Green and red arrows show the asymmetric nature of CatVoxel, when insufficient o
 
 Both images show the edge of a 160 mm diameter phantom and a 13 mm diameter hole, and are zoomed to the same scale. Both voxelized phantoms were made with. <code>vol_os</code> = 11.<br>
 
-A) 1.0 mm * 1.0 mm pixels.
-B) 0.2 mm * 0.2 mm pixels.
+A) 1.0 mm * 1.0 mm pixels.<br>
+B) 0.2 mm * 0.2 mm pixels.<br>
+
+# 20.	PhantaSee<br>
+
+As mentioned previously, CatSim now includes a utility that allows users to view, modify, and design phantoms. This utility currently has some limitations including i) a lack of robustness; ii) incompatibility with FreeMat (it is for use in Matlab only); iii) GUI non-idealities when run under Linux (we suggest running it under Windows); and iv) inability to read FORBILD style phantoms (<code>.pp</code> files) (takes <code>.ppm</code> files only). The main window of this utility is shown in Figure 13.
+
+![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_13.png)<br>
+<b>Figure 13: PhantaSee control window</b>
+
+Each object in the phantom has a check box next to its name. The checkmark determines if the object is visible in the viewer window. Objects can be grouped together and manipulated as one. When objects are grouped, they share the same color. Object properties can be modified in the “Object Editor” panel. These properties include location, size, angles, clipping planes, axial limits (hyperboloids only), and shape (torus only). After selecting a property, the value can be modified using the plus and minus buttons. The step size can be changed by clicking on the up and down buttons.<br>
+
+Objects can be deleted or added using the popup menus on the bottom left. Phantoms can also be saved, loaded, scaled and reboxed using the appropriate buttons. It may be necessary to change the camera properties when the phantom is scaled or modified significantly. This can be done using the camera toolbar on the viewer window.<br>
+
+The phantom viewer window is shown in Figure 14. It shows a surface rendering of the phantom. The rendering can be rotated, translated, etc. using the mouse and the camera Toolbar. The scene light can be toggled using the yellow button. In this example, the skull and nose objects have been made partially transparent so that interior objects can be seen.<br>
+
+
+
+Objects can be named or renamed by clicking on the white box at the top of the Object Editor panel in the main window.
+
