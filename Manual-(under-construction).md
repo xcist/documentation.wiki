@@ -1430,8 +1430,6 @@ The phantom viewer window is shown in Figure 14. It shows a surface rendering of
 <b>Figure 14: PhantaSee Viewer window</b>
 </p>
 
-
-
 Note that converting a <code>.pp</code> file to <code>.ppm</code> format is as easy as running CatSim since CatSim automatically translates <code>.pp</code> files into <code>.ppm</code> files each time one is read in.
 
 # 21.	Detector and detector modules<br>
@@ -1440,9 +1438,9 @@ See the <code>cfg</code> variable summary in sections 36.4 and 36.13.2.<br>
 
 The detector is defined by a callback function. In principle, there can be multiple callback functions available, each with its own features and configuration variables. In practice, there is currently only one released callback function, which is specified by the following line in CatSim’s configuration file.<br>
 
-<code>cfg.callback_detector = 'Detector_ThirdgenCurved';</code>
+<code>cfg.callback_detector = 'Detector_ThirdgenCurved';</code><br>
 
-This computes the entire detector structure, including the module definitions, module coordinates, cell coordinates, sample coordinates and weights. This routine uses the parameters discussed below.<br>
+This computes the entire detector structure, including the module definitions, module coordinates, cell coordinates, sample coordinates and weights. This routine uses the parameters discussed below.
 
 ## 21.1	Third generation/Curved CT detector
 The detector is built as a set of planar detector modules, which can but do not have to represent actual (manufactured) detector modules. These modules are arranged side by side in an arc such that columns in the detector modules are parallel, and rows in the detector modules form a piecewise linear arc. The radius of the arc (in mm), from the nominal center of the source to the center of each detector module, is given by<br>
@@ -1573,5 +1571,14 @@ In the detector callback function, the detector is defined as a structure det co
 <td>[<code>det.n_moddefs</code>] array of module heights. This serves as bounding box for all cell samples.</td></tr><br> 
 
 </table>
+
+<p align="center" width=100%>
+<img width=100% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_15.png"><br>
+<b>Figure 15: Detector definition</b>
+</p>
+
+<br>
+
+
 
 
