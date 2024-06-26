@@ -1434,6 +1434,43 @@ The phantom viewer window is shown in Figure 14. It shows a surface rendering of
 
 Note that converting a <code>.pp</code> file to <code>.ppm</code> format is as easy as running CatSim since CatSim automatically translates <code>.pp</code> files into <code>.ppm</code> files each time one is read in.
 
+# 21.	Detector and detector modules<br>
+
+See the <code>cfg</code> variable summary in sections 36.4 and 36.13.2.<br>
+
+The detector is defined by a callback function. In principle, there can be multiple callback functions available, each with its own features and configuration variables. In practice, there is currently only one released callback function, which is specified by the following line in CatSim’s configuration file.<br>
+
+<code>cfg.callback_detector = 'Detector_ThirdgenCurved';</code>
+
+This computes the entire detector structure, including the module definitions, module coordinates, cell coordinates, sample coordinates and weights. This routine uses the parameters discussed below.<br>
+
+## 21.1	Third generation/Curved CT detector
+The detector is built as a set of planar detector modules, which can but do not have to represent actual (manufactured) detector modules. These modules are arranged side by side in an arc such that columns in the detector modules are parallel, and rows in the detector modules form a piecewise linear arc. The radius of the arc (in mm), from the nominal center of the source to the center of each detector module, is given by<br>
+
+<code>cfg.sdd = <i>Source-to-Detector Distance</i>;</code><br>
+
+Only one row of modules is permitted (i.e. modules can be replicated laterally – in the row direction – but not longitudinally). The number of modules in the detector, i.e. replicates in the row direction,  is specified by<br>
+
+<code>cfg.n_modules = <i>number of detector modules</i>;</code><br>
+
+There will be typically only one module type, but many modules. However, it is possible to model a planar detector by specifying a single module. One disadvantage to this is that some of the projectors are multi-threaded. This is accomplished by distributing the projection task on a per-module basis. Therefore, the performance improvement of multi-threading would not be realized if a single detector module were specified.<br>
+
+The numbers of columns and rows per module are specified by<br>
+
+<code>cfg.cols_per_mod = <i>number of columns per module</i>;</code><br>
+<code>cfg.rows_per_mod = <i>number of rows per module</i>;</code><br>
+
+The total number of rows in the detector is given by <br>
+<code>cfg.row_count = cfg.rows_per_mod;</code><br>
+
+The total number of columns in the detector (sum for all modules) is given by <br>
+<code>cfg.col_count = <i>number of detector columns</i>;</code><br>
+
+If this is specified as a constant that is less than <code>cfg.cols_per_mod*cfg.n_modules</code>, then the size of the “edge” modules is reduced accordingly.<br>
+
+The total number of cells in the detector (sum for all modules) is given by <br>
+<code>cfg.total_n_cells = cfg.col_count*cfg.row_count; </code><br>
+
 
 
 
