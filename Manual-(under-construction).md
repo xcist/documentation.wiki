@@ -1603,7 +1603,34 @@ All the modules can have a rotation around u vector, and a position offset along
 <br>
 
 
+The <code>cfg</code> variables are:<br>
 
+```
+% DEFINE PACK
+cfg.col_size = 1.0915;		                    % Detector column size or x-pitch (mm)
+cfg.row_size = 1.0915;			            % Detector row size or z-pitch (mm)
+cfg.col_cast = 0.120;			            % Reflector thickness at column direction (mm)
+cfg.row_cast = 0.120;			            % Reflector thickness at raw direction (mm)
+cfg.cols_per_pack = 8;			            % Number of detector columns per pack
+cfg.rows_per_pack = 16;			            % Number of detector rows per pack
+
+% DEFINE MODULE
+cfg.col_packs_per_mod = 2;		            % Number of column packs per module
+cfg.row_packs_per_mod = 2;		            % Number of row packs per module
+cfg.col_pack_gap = 0;			            % Inter-pack gap at column direction (mm)
+cfg.row_pack_gap = 0.12;		            % Inter-pack gap at row direction (mm) 
+
+% DEFINE DETECTOR
+cfg.mods_per_det_x = 52;                            % Number of modules per detector along X axis
+cfg.mods_per_det_z = 8;			            % Number of modules per detector along Z axis
+cfg.mod_gap_u = 0.;			            % Inter-module gap at column direction (mm)
+cfg.mod_gap_v = 0.1;			            % Inter-module gap at column direction (mm)
+cfg.col_offset = -4.25;			            % In-plane detector offset (in mm)
+cfg.mod_offset_w = zeros(1,cfg.mods_per_det_z);	    % module position offset along w vector
+cfg.mod_rotation_u = ones(1,cfg.mods_per_det_z)*0;  % module rotation around u vector
+cfg.mod_row_offset = zeros(1,cfg.mods_per_det_x);   % module position offset along row direction
+
+```
 
 
 
