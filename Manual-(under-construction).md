@@ -660,6 +660,8 @@ Finally, note the substantial artifacts in the difference images, at the spine a
     <img width="110%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_7.png"><br>
 <b>Figure 7: Analytic and Voxelized simulation results (uniformity phantoms)</b>
 </p>
+<br>
+
 
 <p align="center" width="110%">
     <img width="110%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_8.png"><br>
@@ -670,6 +672,8 @@ Finally, note the substantial artifacts in the difference images, at the spine a
     <img width="110%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_9.png"><br>
 <b>Figure 9: NCAT and Voxelized simulation results (NCAT phantom, first slice)</b>
 </p>
+<br>
+
 
 # 12.	Gantry geometry
 See the <code>cfg</code> variable summary in section 36.4.<br>
@@ -1378,7 +1382,7 @@ will produce an even higher spatial resolution conversion (0.2 mm pixels), using
 Screenshots of the two previous examples are shown in Figure 12.<br>
 
 <p align="center" width="100%">
-    <img width="33%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_11.png"><br>
+    <img width="100%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_11.png"><br>
 <b>Figure 11: Results of CatVoxel's oversampling.</b>
 </p>
 
@@ -1392,7 +1396,7 @@ Red arrows: Note gradient produced by oversampling.<br>
 Green and red arrows show the asymmetric nature of CatVoxel, when insufficient oversampling is used.<br>
 
 <p align="center" width="100%">
-    <img width="33%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_12.png"><br>
+    <img width="100%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_12.png"><br>
 <b>Figure 12: Results of CatVoxel's voxel size.</b>
 </p>
 
@@ -1407,7 +1411,7 @@ B) 0.2 mm * 0.2 mm pixels.<br>
 As mentioned previously, CatSim now includes a utility that allows users to view, modify, and design phantoms. This utility currently has some limitations including i) a lack of robustness; ii) incompatibility with FreeMat (it is for use in Matlab only); iii) GUI non-idealities when run under Linux (we suggest running it under Windows); and iv) inability to read FORBILD style phantoms (<code>.pp</code> files) (takes <code>.ppm</code> files only). The main window of this utility is shown in Figure 13.
 
 <p align="center" width="100%">
-    <img width="33%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_13.png"><br>
+    <img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_13.png"><br>
 <b>Figure 13: PhantaSee control window</b>
 </p>
 
@@ -1420,7 +1424,7 @@ The phantom viewer window is shown in Figure 14. It shows a surface rendering of
 
 
 <p align="center" width="100%">
-    <img width="33%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_14.png"><br>
+    <img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_14.png"><br>
 <b>Figure 14: PhantaSee Viewer window</b>
 </p>
 
