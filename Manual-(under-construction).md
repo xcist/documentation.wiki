@@ -1493,7 +1493,7 @@ which is the fraction of the signal that is detected as cross-talk in neighborin
 
 If a CatSim user defines his own <code>detector_callback</code> routine, some additional parameters may be required.<br>
 
-In the detector callback function, the detector is defined as a structure det containing the following fields: (see Figure 15: Detector definition)<br>
+In the detector callback function, the detector is defined as a structure <code>det</code> containing the following fields: (see Figure 15: Detector definition)
 
 <table>
 <tr>
@@ -1503,17 +1503,17 @@ In the detector callback function, the detector is defined as a structure det co
 
 <tr>
 <td><code>det.modtypes</code></td>
-<td>vector of size [<code>det.n_modules</code>] specifying the module types; this is one-based in Matlab and will automatically be converted to zero-based when passing to C. So if all modules are of the same type, this should be an [<code>det.n_modules</code>] array of all ones.</td></tr><br> 
-
+<td>vector of size [<code>det.n_modules</code>] specifying the module types; this is one-based in Matlab and will automatically be converted to zero-based when passing to C. So if all modules are of the same type, this should be an [<code>det.n_modules</code>] array of all ones.</td>
+</tr>
 
 <tr>
 <td><code>det.modcoords</code></td>
-<td>[<code>3 * det.n_modules</code>] array of module centers (x,y,z) in mm.</td></tr><br> 
+<td>[<code>3 * det.n_modules</code>] array of module centers (x,y,z) in mm.</td></tr>
 
 
 <tr>
 <td><code>det.uvecs</code></td>
-<td>[<code>3 * det.n_modules</code>] array of unit vectors defining a u-direction (x,y,z) for each module. The u-vector is typically perpendicular to the rotation axis.</td></tr><br> 
+<td>[<code>3 * det.n_modules</code>] array of unit vectors defining a u-direction (x,y,z) for each module. The u-vector is typically perpendicular to the rotation axis.</td></tr>
 
 
 <tr>
@@ -1523,54 +1523,57 @@ In the detector callback function, the detector is defined as a structure det co
 
 <tr>
 <td><code>det.total_n_cells</code></td>
-<td>total number of detector cells, i.e., the sum of the number of cells in all modules.</td></tr><br> 
+<td>total number of detector cells, i.e., the sum of the number of cells in all modules.</td></tr>
 
 
 <tr>
 <td><code>det.n_moddefs</code></td>
-<td>number of different module definitions; often this will be one, assuming all modules are of the same type. </td></tr><br> 
+<td>number of different module definitions; often this will be one, assuming all modules are of the same type. </td></tr>
 
 
 <tr>
 <td><code>det.n_cells</code></td>
-<td>[<code>det.n_moddefs</code>] array with the number of cells in each module type</td></tr><br> 
+<td>[<code>det.n_moddefs</code>] array with the number of cells in each module type</td></tr>
 
 
 <tr>
 <td><code>det.cellcoords</code></td>
-<td>[<code>2 * max(n_cells) * det.n_moddefs</code>] array with the cell (u,v) coordinates for each module type. The cell coordinates are defined relative to the module center, along the u and v coordinates, in mm.</td></tr><br> 
+<td>[<code>2 * max(n_cells) * det.n_moddefs</code>] array with the cell (u,v) coordinates for each module type. The cell coordinates are defined relative to the module center, along the u and v coordinates, in mm.</td></tr>
 
 
 <tr>
 <td><code>det.n_samples</code></td>
-<td>[<code>det.n_moddefs</code>] vector with the number of samples per cell.</td></tr><br> 
+<td>[<code>det.n_moddefs</code>] vector with the number of samples per cell.</td></tr>
 
 
 <tr>
 <td><code>det.samplecoords</code></td>
-<td>[<code>2 x max(det.n_samples) * det.n_moddefs</code>] array of sample centers for each module type. All cells in a module type have the same sampling pattern. The sample coordinates are defined relative to the cell centers, along the u and v coordinates, and in mm. The samples may include x-ray crosstalk samples in neighboring cells.</td></tr><br> 
+<td>[<code>2 x max(det.n_samples) * det.n_moddefs</code>] array of sample centers for each module type. All cells in a module type have the same sampling pattern. The sample coordinates are defined relative to the cell centers, along the u and v coordinates, and in mm. The samples may include x-ray crosstalk samples in neighboring cells.</td></tr>
 
 
 <tr>
 <td><code>det.weights</code></td>
-<td>[<code>max(det.n_samples) * det.n_moddefs</code>] array of relative sample weights for each module type. The weights have to sum up to one!</td></tr><br> 
+<td>[<code>max(det.n_samples) * det.n_moddefs</code>] array of relative sample weights for each module type. The weights have to sum up to one!</td></tr>
 
 
 <tr>
 <td><code>det.activearea</code></td>
-<td>[<code>det.n_moddefs</code>] array of the cell active area for a given module type. </td></tr><br> 
+<td>[<code>det.n_moddefs</code>] array of the cell active area for a given module type. </td></tr>
 
 
 <tr>
 <td><code>det.width</code></td>
-<td>[<code>det.n_moddefs</code>] array of module widths. This serves as bounding box for all cell samples.</td></tr><br> 
+<td>[<code>det.n_moddefs</code>] array of module widths. This serves as bounding box for all cell samples.</td></tr>
 
 
 <tr>
 <td><code>det.height</code></td>
-<td>[<code>det.n_moddefs</code>] array of module heights. This serves as bounding box for all cell samples.</td></tr><br> 
-
+<td>[<code>det.n_moddefs</code>] array of module heights. This serves as bounding box for all cell samples.</td>
+</tr>
 </table>
+
+<br> 
+
 
 <p align="center" width=100%>
 <img width=100% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_15.png"><br>
@@ -1589,14 +1592,17 @@ Pack-Module structure and Multi-Z-Module are the new design of detector in Relea
 * Pack gap and module gap<br>
 <ul>Pack gap/module gap are the gaps between two packs or two modules along u/v vector. This module allows defining different pack/module gap values for all the gaps.</ul><br>
 
-* Module rotation around u vector and position offset along w vector<br>
+* Module rotation around u vector and position offset along w vector<br><br>
 
-All the modules can have a rotation around u vector, and a position offset along w vector (w vector is the orthogonal vector of u and v vector). With that we can define the “chiclet” detector.<br>
+
+All the modules can have a rotation around u vector, and a position offset along w vector (w vector is the orthogonal vector of u and v vector). With that we can define the “chiclet” detector.
 
 <p align="center" width=100%>
 <img width=100% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_16.png"><br>
 <b>Figure 16: Detector defined with Pack-Module structure</b>
 </p>
+
+<br>
 
 
 
