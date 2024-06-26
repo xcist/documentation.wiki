@@ -229,9 +229,12 @@ The intersection lengths <i>l<sub>iso</i> are computed in the projector. This is
 The CT architecture, physics and acquisition are written in Matlab. The design is highly modular, so that – for example – different detector models can be readily applied to the spectrum present at the surface of the detector. In particular, CatSim uses the notion of "callbacks", which are user-provided scripts that can be inserted into the processing chain. These callbacks allow CatSim to simulate any acquisition geometry of interest, as well as to model any focal spots, detector geometries, etc.
 The two levels (Matlab and C-code) are talking to each other through a clearly defined interface, which makes it straightforward to plug in new phantom types and the corresponding projector. 
 
-![CatSim_Manual_Figure_1](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_1.png)
 
-**Figure 1: Software architecture**
+<p align="center" width="100%">
+    <img width="33%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_1.png"><br>
+<b>Figure 1: Software architecture</b>
+</p>
+
 
 # 7.	Units and conventions
 ## 7.1	Units<br>
@@ -244,9 +247,12 @@ Unless specified otherwise, the standard units in CatSim are<br>
 ## 7.2	Coordinate system<br>
 Figure 2 shows CatSim’s coordinate system, as viewed from the back of the gantry. Note that we use a left-handed system!
 
-![Figure 2: Schematic of CatSim coordinate system and conventions](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_2.png)
+<p align="center" width="100%">
+<img width="33%" src="https://gitbubg.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_2.png"><br>
+<b>Figure 2: Schematic of CatSim coordinate system and conventions</b><br>
+</p>
 
-**Figure 2: Schematic of CatSim coordinate system and conventions**
+
 
 
 The Z axis is defined as the axis of rotation of the source-detector assembly, or the axis of rotation of the subject. The "central ray" is defined as the ray originating at the source (the center of the x-ray focal spot) and perpendicular to the Z axis. The origin of the coordinate system is defined as the intersection of the Z axis and the central ray. This is often referred to as "isocenter". The distance from the x-ray source to the origin is defined as the Source to-Isocenter Distance, (SID). The intersection of the central ray and the detector surface is defined as the "pierce point", and the distance from the origin to the pierce point is defined as the Detector-to-Isocenter Distance (DID). The distance from the source to the pierce point is defined as the Source-to-Detector Distance (SDD). SDD = SID + DID.<br>
@@ -1384,8 +1390,13 @@ Objects can be deleted or added using the popup menus on the bottom left. Phanto
 
 The phantom viewer window is shown in Figure 14. It shows a surface rendering of the phantom. The rendering can be rotated, translated, etc. using the mouse and the camera Toolbar. The scene light can be toggled using the yellow button. In this example, the skull and nose objects have been made partially transparent so that interior objects can be seen.<br>
 
-![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_14.png)<br>
+
+<p align="center" width="100%">
+    <img width="33%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_14.png"><br>
 <b>Figure 14: PhantaSee Viewer window</b>
+</p>
+
+
 
 Note that converting a <code>.pp</code> file to <code>.ppm</code> format is as easy as running CatSim since CatSim automatically translates <code>.pp</code> files into <code>.ppm</code> files each time one is read in.
 
