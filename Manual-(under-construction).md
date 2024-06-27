@@ -2717,3 +2717,18 @@ else
 </table>
 
 </code>
+
+## 36.19 CatVoxel
+<b>See section 19.</b>
+
+<code>
+<table>
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.material_volumes</td><td>logical</td><td>0</td><td>1</td></tr>
+<tr><td>cfg.make_img_kv</td><td></td><td>70</td><td>1</td></tr>
+<tr><td>cfg.vol_os</td><td></td><td>11</td><td>1</td></tr>
+<tr><td>cfg.write_vp</td><td>logical</td><td>1</td><td>1</td></tr>
+
+</table>
+
+</code>
