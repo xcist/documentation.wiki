@@ -2457,3 +2457,53 @@ Test text
 </table>
 
 </code>
+
+## 36.10 Detector flux
+<b>See section TBD.</b>
+
+<code>
+
+<table>
+
+
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.callback_flux</td><td></td><td>'Detection_Flux'</td><td>1</td></tr>
+<tr><td>cfg.recompute_detector_flux</td><td>logical</td><td>0</td><td>1</td></tr>
+
+
+</table>
+
+</code>
+
+## 36.11 Input phantom and scale
+<b>See section 18.</b>
+
+<code>
+
+<table>
+
+
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.callback_getphantom</td><td>'Phantom_Analytic'
+'Phantom_NCAT'
+'Phantom_Voxelized'</td>
+<td>if cfg.callback_projector=='C_Projector_Analytic' || cfg.callback_projector=='C_Projector_Polygon''Phantom_Analytic'
+if cfg.callback_projector=='C_Projector_NCAT''Phantom_NCAT'
+if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0</td></tr>
+
+
+<tr><td>cfg.phantom_filename</td><td></td><td>'my_phantom.ppm'</td><td>3</td></tr>
+<tr><td>cfg.phantom_scale</td><td></td><td>1</td><td>2</td></tr>
+<tr><td>cfg.ncat_tolerances_tol1</td><td></td><td>0.001</td><td>1</td></tr>
+<tr><td>cfg.ncat_tolerances_tol2</td><td></td><td>0.0001</td><td>1</td></tr>
+<tr><td>cfg.ncat_tolerances_pad</td><td></td><td>0.02</td><td>1</td></tr>
+<tr><td>cfg.dynamic_phantom</td><td>logical</td><td>0</td><td>1</td></tr>
+<tr><td>cfg.phantom_filename_template</td><td></td><td>cfg.phantom_filename</td><td></td></tr>
+<tr><td>cfg.phase_length</td><td></td><td>[1,1,1,1]</td><td>2</td></tr>
+<tr><td>cfg.num_phases</td><td></td><td>length(cfg.phase_length)</td><td></td></tr>
+<tr><td>cfg.current_phase</td><td></td><td>0</td><td></td></tr>
+
+
+</table>
+
+</code>
