@@ -2667,3 +2667,53 @@ else
 </table>
 
 </code>
+
+## 36.18 Scatter
+<b>See section 78.</b>
+
+<code>
+<table>
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.callback_scatter</td><td></td><td>[ ]</td><td>1</td></tr>
+<tr><td>cfg.scatter_level</td><td></td><td>if ~isempty(cfg.callback_scatter)
+&nbsp;&nbsp;&nbsp;&nbsp;0</td><td>2</td></tr>
+
+<tr><td>cfg.scatter_smoothing</td><td></td><td>if ~isempty(cfg.callback_scatter)
+&nbsp;&nbsp;&nbsp;&nbsp;20</td><td>2</td></tr>
+
+<tr><td>cfg.grid_height</td><td></td><td>if isset('catdose_or_catscatter')
+&nbsp;&nbsp;&nbsp;&nbsp;0</td><td>2</td></tr>
+
+<tr><td>cfg.phantom_samples_xy</td><td></td><td>if isset('catdose_or_catscatter')
+&nbsp;&nbsp;&nbsp;&nbsp;270</td><td>2</td></tr>
+
+<tr><td>cfg.phantom_samples_z</td><td></td><td>if isset('catdose_or_catscatter')
+&nbsp;&nbsp;&nbsp;&nbsp;20</td><td>2</td></tr>
+
+<tr><td>cfg.phantom_samples_voxelsize</td><td></td><td>if isset('catdose_or_catscatter')
+&nbsp;&nbsp;&nbsp;&nbsp;2</td><td>2</td></tr>
+
+<tr><td>cfg.scatter_event_count</td><td></td><td>if isset('catdose_or_catscatter')
+&nbsp;&nbsp;&nbsp;&nbsp;10000</td><td>2</td></tr>
+
+<tr><td>cfg.scatter_decimation_detector_columns</td><td></td><td>if isset('catdose_or_catscatter')
+&nbsp;&nbsp;&nbsp;&nbsp;20</td><td>2</td></tr>
+
+<tr><td>cfg.scatter_decimation_detector_rows</td><td></td><td>if isset('catdose_or_catscatter')
+&nbsp;&nbsp;&nbsp;&nbsp;20</td><td>2</td></tr>
+
+<tr><td>cfg.scatter_decimation_viewangles</td><td></td><td>if isset('catdose_or_catscatter')
+&nbsp;&nbsp;&nbsp;&nbsp;20</td><td>2</td></tr>
+
+<tr><td>cfg.collimator_type</td><td></td><td>if isset('catdose_or_catscatter')
+&nbsp;&nbsp;&nbsp;&nbsp;1</td><td>1</td></tr>
+
+<tr><td>cfg.dose_decimation_viewangles</td><td></td><td>if isset('catdose_or_catscatter')
+&nbsp;&nbsp;&nbsp;&nbsp;50</td><td>2</td></tr>
+
+<tr><td>cfg.dose_event_count_per_view</td><td></td><td>if isset('catdose_or_catscatter')
+&nbsp;&nbsp;&nbsp;&nbsp;100000</td><td>2</td></tr>
+
+</table>
+
+</code>
