@@ -2828,3 +2828,17 @@ For non-negative set <code>cmp_sgn = 2;</code><br>
 <code>cmp_func</code> – handle of user defined comparison function (in case of  <code>cmp_flag</code> is 5). Function should return 1 on success and 0  on failure.
 <code>out_err_flag</code> – if it is set to 1 expected failure of algorithm (for  example for error handling test). In normal cases should be 	set to 0.
 <code>out_err_msg</code> – should be supplied in case of <code>out_err_flag</code> is set to  1. Should contain  a single string as the expected output  error. The string in "out_err_msg" will NOT be compared to the actual error received but both will be written to the log file.
+
+
+# 37.6	Test results<br>
+
+Unittest utility creates two files with test results:<br>
+* <code>log_results.txt</code> - contains results for each test in the following form:
+	PASS/FAIL      Algorithm_name
+* <code>log_details.txt</code> - contains detailed information about each test:
+    * Name of the algorithm
+    * Each input type and size
+    * Type of comparison
+    * Number of expected outputs
+    * Results of comparison for each output
+    * Final test result (Success or Failure)
