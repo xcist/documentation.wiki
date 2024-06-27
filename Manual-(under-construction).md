@@ -2545,3 +2545,18 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 </code>
 
 </table>
+
+
+### 36.131.1 Lag
+<b>See section 24.4. </b>
+
+<code>
+
+<table>
+
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.callback_lag</td><td></td><td>[ ]</td><td>2</td></tr>
+
+</table>
+
+</code>
