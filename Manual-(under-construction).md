@@ -2833,12 +2833,14 @@ For non-negative set <code>cmp_sgn = 2;</code><br>
 # 37.6	Test results<br>
 
 Unittest utility creates two files with test results:<br>
+
 * <code>log_results.txt</code> - contains results for each test in the following form:
 	PASS/FAIL      Algorithm_name
 * <code>log_details.txt</code> - contains detailed information about each test:
-    * Name of the algorithm
-    * Each input type and size
-    * Type of comparison
-    * Number of expected outputs
-    * Results of comparison for each output
-    * Final test result (Success or Failure)
+
+     * Name of the algorithm<br>
+     * Each input type and size<br>
+     * Type of comparison<br>
+     * Number of expected outputs<br>
+     * Results of comparison for each output<br>
+     * Final test result (Success or Failure)<br>
