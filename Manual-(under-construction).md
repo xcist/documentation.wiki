@@ -2483,8 +2483,9 @@ Test text
 <table>
 
 
-<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
-<tr><td>cfg.callback_getphantom</td><td>'Phantom_Analytic'
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td>
+<tr><td>cfg.callback_getphantom</td>
+<td>'Phantom_Analytic'
 'Phantom_NCAT'
 'Phantom_Voxelized'</td>
 <td>if cfg.callback_projector=='C_Projector_Analytic' || cfg.callback_projector=='C_Projector_Polygon''Phantom_Analytic'
@@ -2507,3 +2508,40 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 </table>
 
 </code>
+
+## 36.12 Oversampling parameters
+<b>See section 23.
+
+<code>
+
+<table>
+
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.focal_oversample_x</td><td></td><td>1</td><td>2</td></tr>
+<tr><td>cfg.focal_oversample_y</td><td></td><td>1</td><td>2</td></tr>
+<tr><td>cfg.col_oversample</td><td></td><td>1</td><td>2</td></tr>
+<tr><td>cfg.row_oversample</td><td></td><td>1</td><td>2</td></tr>
+<tr><td>cfg.subviews_per_view</td><td></td><td>1</td><td>2</td></tr>
+
+
+</table>
+
+</code>
+
+## 36.13 Detection process
+<b>See section 24.</b>
+
+<code>
+
+<table>
+
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.callback_detection</td><td></td><td>'Detection'</td><td>1</td></tr>
+<tr><td>cfg.detector_prefilter</td><td></td><td>{ }</td><td>1</td></tr>
+<tr><td>cfg.detector_material</td><td></td><td>'cesiumiodide'</td><td>1</td></tr>
+<tr><td>cfg.detector_depth</td><td></td><td>1000</td><td>1</td></tr>
+<tr><td>cfg.energy_weighting</td><td></td><td>1</td><td>1</td></tr>
+
+</code>
+
+</table>
