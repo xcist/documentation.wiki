@@ -2830,7 +2830,7 @@ For non-negative set <code>cmp_sgn = 2;</code><br>
 <code>out_err_msg</code> – should be supplied in case of <code>out_err_flag</code> is set to  1. Should contain  a single string as the expected output  error. The string in "out_err_msg" will NOT be compared to the actual error received but both will be written to the log file.
 
 
-# 37.6	Test results<br>
+## 37.6	Test results<br>
 
 Unittest utility creates two files with test results:<br>
 
@@ -2844,3 +2844,8 @@ Unittest utility creates two files with test results:<br>
      * Number of expected outputs<br>
      * Results of comparison for each output<br>
      * Final test result (Success or Failure)<br>
+
+# 38. References<br>
+[1] B. De Man, S. Basu, N. Chandra, B. Dunham, P. Edic, M. Iatrou, S. McOlash, P. Sainath, C. Shaughnessy, B. Tower, E. Williams, CATSIM : a new Computer Assisted Tomography SIMulation environment, SPIE, 2007, San Diego, CA.
+
+
