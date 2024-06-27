@@ -2420,3 +2420,21 @@ Test text
 
 </code>
 
+
+
+## 36.8 Bowtie
+<b>See section 16.</b>
+
+<code>
+
+<table>
+
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.callback_bowtie</td><td></td><td>'Bowtie'</td><td>1</td></tr>
+<tr><td>cfg.bowtie_filename</td><td></td><td>'VCTair.txt'</td><td>3</td></tr>
+<tr><td>cfg.recompute_bowtie</td><td>logical</td><td>0</td><td>1</td></tr>
+
+
+</table>
+
+</code>
