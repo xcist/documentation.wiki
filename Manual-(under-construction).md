@@ -2397,3 +2397,26 @@ Original test text
 <p font-family="Times New Roman">
 Test text
 </p>
+
+
+## 36.7 Spectrum
+<b>See section 15.</b>
+
+<code>
+
+<table>
+
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.callback_spectrum</td><td></td><td>'Spectrum'</td><td>1</td></tr>
+<tr><td>cfg.spectrum_filename</td><td></td><td>'xspect_tar7_120_filt.dat'</td><td>3</td></tr>
+<tr><td>cfg.number_Ebins</td><td></td><td>[ ]</td><td>2</td></tr>
+<tr><td>cfg.spectrum_scale_mm</td><td>logical</td><td>0</td><td>1</td></tr>
+<tr><td>cfg.spectrum_scale_mA</td><td>logical</td><td>1</td><td>1</td></tr>
+<tr><td>cfg.spectrum_scale_correction_factor</td><td></td><td>1</td><td>1</td></tr>
+<tr><td>cfg.recompute_spectrum</td><td>logical</td><td>0</td><td>1</td></tr>
+
+
+</table>
+
+</code>
+
