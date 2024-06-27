@@ -2769,4 +2769,30 @@ Example:<br>
 "SourceUniform" "Alg_in_SourceUniform.mat" "Alg_out_SourceUniform.mat"
 ```
 
+## 37.3	Algorithm Input<br>
+<code>Alg_input.mat</code>  is a file with algorithm input parameters<br>
+
+All inputs should be prepared by user and then input file can be created by following command:<br>
+```
+create_and_save_alg_input(’alg_name’, param1, param2, ...);
+```
+
+File <code>Alg_in_alg_name.mat</code> will be created.<br>
+
+## 37.4	Algorithm Output<br>
+<code>Alg_expacted_output.mat</code>  is a file with algorithm expected output and comparision parameters<br>
+
+All outputs should be prepared by user and then input file can be created by following command:<br>
+```
+create_and_save_alg_output(’alg_name’, ...
+	cmp_flag, ...     % a flag how to compare output pair
+	cmp_tol, ...      % tolerance
+	cmp_region, ...   % limits for numeric output to be in
+	cmp_sgn, ...      % close/open sections as range
+	cmp_func, ...     % function handle for user defined comparison
+	out_err_flg, ...  % flag for expected error from the algorithm
+	out_err_msg, ...  % the algorithm crash error message
+	expOutput1, expOutput2, ...);
+```
+File Alg_out_alg_name.mat will be created.
 
