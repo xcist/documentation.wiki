@@ -2620,3 +2620,15 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 </table>
 
 </code>
+
+
+## 36.16 Output
+<b>See section TBD.</b>
+<code>
+<table>
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.callback_output</td><td></td><td>'WriteRawView'</td><td>1</td></tr>
+
+</table>
+
+</code>
