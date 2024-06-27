@@ -2198,16 +2198,9 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 ## 36.1 Console output<br>
 <b>See section 9.2</b>
-
-
 <code>
-
 <table>
-
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
-
-
 <tr><td>cfg.verbose_default</td><td></td><td>0</td><td>0</td></tr>
 <tr><td>cfg.verbose_main</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
 <tr><td>cfg.verbose_loop</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
@@ -2232,13 +2225,9 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 
 ## 36.2	Simulation mode and name<br>
-
 <b>See section 10.</b>
-
 <code>
-
 <table>
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.results_basename</td><td></td><td>'myfilename'</td><td>2</td></tr>
 <tr><td>cfg.this_is_an_airscan</td><td></td><td>0</td><td>0</td></tr>
@@ -2258,9 +2247,7 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 ## 36.3 Projector<br>
 <b>See seciont11.</b>
 <code>
-
 <table>
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.callback_projector</td><td>'C_Projector_Analytic'<br>'C_Projector_NCAT'<br>'C_Projector_Polygon'<br>'C_Projector_Voxelized'</td><td>'C_Projector_Analytic’</td><td>1</td></tr>
 
@@ -2281,10 +2268,7 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 ## 36.4 Geometry and Detector
 <b>See sections 0 and 21.</b>
-
-
 <code>
-
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.sid</td><td></td><td>541</td><td>2</td></tr>
@@ -2313,11 +2297,8 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 ## 36.5 Scan protocol
 <b>See section 13.</b>
-
 <code>
-
 <table>
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.callback_gantry</td><td></td><td>'Gantry_Helical'</td><td>1</td></tr>
 <tr><td>cfg.views_per_rotation</td><td></td><td>984</td><td>2</td></tr>
@@ -2330,13 +2311,12 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 <tr><td>cfg.start_time</td><td></td><td>0</td><td>1</td></tr>
 <tr><td>cfg.start_z</td><td></td><td>0</td><td>2</td></tr>
 <tr><td>cfg.table_speed</td><td></td><td>0</td><td>2</td></tr>
-
 <tr><td>cfg.total_n_views</td><td></td>
-
 <td><code>if isfield(cfg,'n_rotations')
 cfg.n_rotations*cfg.views_per_rotation
 else
 cfg.views_per_rotation
+
 </code>
 
 </td><td>2</td></tr>
@@ -2363,11 +2343,8 @@ cfg.views_per_rotation
 
 ## 36.6 Source & focal spot dimensions
 <b>See section 14.</b>
-
 <code>
-
 <table>
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.callback_source</td><td>'Source_Uniform'<br>'Source_Gaussian'<br>'Source_Performix'</td><td>'Source_Uniform'</td><td>2</td></tr>
 
@@ -2401,11 +2378,8 @@ Test text
 
 ## 36.7 Spectrum
 <b>See section 15.</b>
-
 <code>
-
 <table>
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.callback_spectrum</td><td></td><td>'Spectrum'</td><td>1</td></tr>
 <tr><td>cfg.spectrum_filename</td><td></td><td>'xspect_tar7_120_filt.dat'</td><td>3</td></tr>
@@ -2424,11 +2398,8 @@ Test text
 
 ## 36.8 Bowtie
 <b>See section 16.</b>
-
 <code>
-
 <table>
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.callback_bowtie</td><td></td><td>'Bowtie'</td><td>1</td></tr>
 <tr><td>cfg.bowtie_filename</td><td></td><td>'VCTair.txt'</td><td>3</td></tr>
@@ -2443,11 +2414,8 @@ Test text
 
 ## 36.9 Filtration
 <b>See section 16.</b>
-
 <code>
-
 <table>
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.callback_filtration</td><td></td><td>'Filter_Flat'</td><td>1</td></tr>
 <tr><td>cfg.flat_filters</td><td></td><td>{ }</td><td>1</td></tr>
@@ -2460,12 +2428,8 @@ Test text
 
 ## 36.10 Detector flux
 <b>See section TBD.</b>
-
 <code>
-
 <table>
-
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.callback_flux</td><td></td><td>'Detection_Flux'</td><td>1</td></tr>
 <tr><td>cfg.recompute_detector_flux</td><td>logical</td><td>0</td><td>1</td></tr>
@@ -2477,12 +2441,8 @@ Test text
 
 ## 36.11 Input phantom and scale
 <b>See section 18.</b>
-
 <code>
-
 <table>
-
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td>
 <tr><td>cfg.callback_getphantom</td>
 <td>'Phantom_Analytic'
