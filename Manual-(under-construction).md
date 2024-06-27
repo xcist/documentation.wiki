@@ -2198,6 +2198,7 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 ## 36.1 Console output<br>
 <b>See section 9.2</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2226,6 +2227,7 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 ## 36.2	Simulation mode and name<br>
 <b>See section 10.</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2246,6 +2248,7 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 ## 36.3 Projector<br>
 <b>See seciont11.</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2268,6 +2271,7 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 ## 36.4 Geometry and Detector
 <b>See sections 0 and 21.</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2297,6 +2301,7 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 ## 36.5 Scan protocol
 <b>See section 13.</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2338,6 +2343,7 @@ cfg.views_per_rotation
 
 ## 36.6 Source & focal spot dimensions
 <b>See section 14.</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2364,6 +2370,7 @@ cfg.views_per_rotation
 
 ## 36.7 Spectrum
 <b>See section 15.</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2400,6 +2407,7 @@ cfg.views_per_rotation
 
 ## 36.9 Filtration
 <b>See section 16.</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2414,6 +2422,7 @@ cfg.views_per_rotation
 
 ## 36.10 Detector flux
 <b>See section TBD.</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2427,6 +2436,7 @@ cfg.views_per_rotation
 
 ## 36.11 Input phantom and scale
 <b>See section 18.</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td>
@@ -2456,6 +2466,7 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 
 ## 36.12 Oversampling parameters
 <b>See section 23.
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2472,6 +2483,7 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 
 ## 36.13 Detection process
 <b>See section 24.</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2489,6 +2501,7 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 
 ### 36.13.1 Lag
 <b>See section 24.4. </b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2500,6 +2513,7 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 
 ### 36.13.2 Crosstalk
 <b>See section 21 and 24.5.</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2517,6 +2531,7 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 
 ## 36.14 DAS
 <b>See section 25.</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2535,6 +2550,7 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 
 ## 36.15 Prep
 <b>See section 26.</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2552,6 +2568,7 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 
 ## 36.16 Output
 <b>See section TBD.</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2564,6 +2581,7 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 
 ## 36.17 Reconstruction
 <b>See section 76.</b>
+
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
