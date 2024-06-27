@@ -2796,3 +2796,38 @@ create_and_save_alg_output(’alg_name’, ...
 ```
 File Alg_out_alg_name.mat will be created.
 
+
+
+## 37.5	Comparison parameters<br>
+
+<code>cmp_flag</code>   - explains how to compare the expected output to the actual output of the algorithm. The following comparison options are allowed:<br>
+
+<ul>
+0 – Exact comparison.<br>
+1 – Default tolerance (5%) between the expected output and the real one; applied only to numeric output.<br>
+2 – Specified in <code>cmp_tol</code> tolerance (in %) between the expected output and the real one; applied only to numeric output.<br>
+3 – Output should be inside a limits specified in <code>cmp_region</code> and <code>cmp_sgn</code> parameters; applied only to numeric output.<br>
+4 – The output is unknown. Test only that the algorithm doesn't crash.<br>
+5 – The user defines the function with which the outputs should be compared. In this case, a function handle should be supplied in the field <code>cmp_func</code>.<br>
+</ul><br>
+
+If <code>cmp_flag</code> is 0, 1, or 2 at least one expected output should be supplied<br>
+
+<code>cmp_tol</code> - tolerance (in %) between the expected output and the real one. Is used only in case of <code>cmp_flag</code> is 2<br>
+<code>cmp_region</code> – limits (min and max value) for algorithm output in case of <code>cmp_flag</code> is 3.<br>
+<code>cmp_sgn</code> – type of comparison between algorithm output and limits:<br>
+
+<ul>
+1 – min_limit < out_value < max_limit<br>
+2 – min_limit <= out_value < max_limit<br>
+3 – min_limit < out_value <= max_limit<br>
+4 – min_limit <= out_value <= max_limit<br>
+</ul><br>
+
+For example, if you think the output should be positive, <br>
+set <code>cmp_region = [0, inf]; cmp_sgn = 1;</code><br>
+For non-negative set <code>cmp_sgn = 2;</code><br>
+
+<code>cmp_func</code> – handle of user defined comparison function (in case of  <code>cmp_flag</code> is 5). Function should return 1 on success and 0  on failure.
+<code>out_err_flag</code> – if it is set to 1 expected failure of algorithm (for  example for error handling test). In normal cases should be 	set to 0.
+<code>out_err_msg</code> – should be supplied in case of <code>out_err_flag</code> is set to  1. Should contain  a single string as the expected output  error. The string in "out_err_msg" will NOT be compared to the actual error received but both will be written to the log file.
