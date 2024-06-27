@@ -2579,3 +2579,44 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 </table>
 
 </code>
+
+
+## 36.14 DAS
+<b>See section 25.</b>
+
+<code>
+
+<table>
+
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.callback_DAS</td><td></td><td>'Detection_DAS'</td><td>1</td></tr>
+<tr><td>cfg.callback_DAS_air</td><td></td><td>cfg.callback_DAS</td><td>1</td></tr>
+<tr><td>cfg.callback_DAS_offset</td><td></td><td>cfg.callback_DAS</td><td>1</td></tr>
+<tr><td>cfg.das_offset</td><td></td><td>0</td><td>1</td></tr>
+<tr><td>cfg.das_gain</td><td></td><td>17.3691</td><td>2</td></tr>
+<tr><td>cfg.das_enoise</td><td></td><td>0</td><td>2</td></tr>
+<tr><td>cfg.das_lsb</td><td></td><td>0</td><td>1</td></tr>
+<tr><td>cfg.das_minvalue</td><td></td><td>0</td><td>1</td></tr>
+
+</table>
+
+</code>
+
+## 36.15 Prep
+<b>See section 26.</b>
+
+<code>
+
+<table>
+
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.callback_pre_log</td><td></td><td>{ }</td><td>1</td></tr>
+<tr><td>cfg.callback_log_conversion</td><td></td><td>'Prep_LogConversion'</td><td>1</td></tr>
+<tr><td>cfg.callback_post_log</td><td></td><td>{ }</td><td>1</td></tr>
+<tr><td>cfg.EffectiveMu</td><td></td>
+<td>if any(strcmp('WaterBHCCorrect',cfg.callback_post_log))0.2</td>
+<td>3</td></tr>
+
+</table>
+
+</code>
