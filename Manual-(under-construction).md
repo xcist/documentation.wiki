@@ -2438,3 +2438,22 @@ Test text
 </table>
 
 </code>
+
+
+
+## 36.9 Filtration
+<b>See section 16.</b>
+
+<code>
+
+<table>
+
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.callback_filtration</td><td></td><td>'Filter_Flat'</td><td>1</td></tr>
+<tr><td>cfg.flat_filters</td><td></td><td>{ }</td><td>1</td></tr>
+<tr><td>cfg.cosineweight4filter</td><td></td><td>1</td><td>1</td></tr>
+<tr><td>cfg.recompute_filtration</td><td>logical</td><td>0</td><td>1</td></tr>
+
+</table>
+
+</code>
