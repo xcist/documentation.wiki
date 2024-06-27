@@ -2632,3 +2632,45 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 </table>
 
 </code>
+
+
+## 36.17 Reconstruction
+
+<b>See section 76.</b>
+
+<code>
+
+<table>
+
+
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.recon_fov</td><td></td><td>300</td><td>1</td></tr>
+<tr><td>cfg.recon_size</td><td></td><td>512</td><td>1</td></tr>
+<tr><td>cfg.recon_planes</td><td></td><td>1</td><td>1</td></tr>
+<tr><td>cfg.recon_slice_thickness</td><td></td><td>1</td><td>1</td></tr>
+<tr><td>cfg.recon_xcenter</td><td></td><td>0</td><td>1</td></tr>
+<tr><td>cfg.recon_ycenter</td><td></td><td>0</td><td>1</td></tr>
+<tr><td>cfg.recon_zcenter</td><td></td><td>0</td><td>1</td></tr>
+<tr><td>cfg.recon_type</td>
+<td>'fbp2d'
+'fbp3d'</td>
+<td>if (cfg.row_count>1)
+'fbp3d'
+else
+'fbp2d'</td>
+<td>1</td></tr>
+
+
+
+<tr><td>cfg.recon_filter</td><td></td><td>'ideal'</td><td>1</td></tr>
+<tr><td>cfg.recon_unit</td><td></td><td>'mm'</td><td>1</td></tr>
+<tr><td>cfg.recon_mu</td><td></td><td>0.2</td><td>1</td></tr>
+<tr><td>cfg.recon_ext</td><td></td><td>''</td><td>0</td></tr>
+<tr><td>cfg. recon_hu_offset</td><td></td><td>0</td><td>0</td></tr>
+<tr><td>cfg. recon_fbp3d_write_intermediate_results</td><td>logical</td><td>0</td><td>0</td></tr>
+<tr><td>cfg. recon_fbp3d_intermediate_result_slice_index</td><td></td><td>0</td><td>0</td></tr>
+
+
+</table>
+
+</code>
