@@ -2388,12 +2388,19 @@ cfg.views_per_rotation
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
-<tr><td>cfg.callback_source</td><td>'Source_Uniform'<br>'Source_Gaussian'<br>'Source_Performix'</td><td>'Source_Uniform'</td><td>2</td></tr>
+<tr><td>cfg.callback_source</td>
+<td>'Source_Uniform'
+'Source_Gaussian'
+'Source_Performix'</td><td>'Source_Uniform'</td><td>2</td></tr>
 
 
 <tr><td>cfg.target_angle</td><td></td><td>7</td><td>2</td></tr>
 <tr><td>cfg.fs_width</td><td></td><td>1</td><td>2</td></tr>
-<tr><td>cfg.fs_thermal_length</td><td></td><td>if isfield(cfg,'fs_length')<br>abs(-cfg.fs_length/sin(cfg.target_angle*pi/180)<br>else<br>8</td><td>2</td></tr>
+<tr><td>cfg.fs_thermal_length</td><td></td>
+<td>if isfield(cfg,'fs_length')
+&nbsp;&nbsp;&nbsp;&nbsp;abs(-cfg.fs_length/sin(cfg.target_angle*pi/180)
+else
+&nbsp;&nbsp;&nbsp;&nbsp;8</td><td>2</td></tr>
 
 
 
@@ -2485,9 +2492,13 @@ cfg.views_per_rotation
 <td>'Phantom_Analytic'
 'Phantom_NCAT'
 'Phantom_Voxelized'</td>
-<td>if cfg.callback_projector=='C_Projector_Analytic' || cfg.callback_projector=='C_Projector_Polygon''Phantom_Analytic'
-if cfg.callback_projector=='C_Projector_NCAT''Phantom_NCAT'
-if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0</td></tr>
+<td>if cfg.callback_projector=='C_Projector_Analytic' 
+|| cfg.callback_projector=='C_Projector_Polygon'
+&nbsp;&nbsp;&nbsp;&nbsp;'Phantom_Analytic'
+if cfg.callback_projector=='C_Projector_NCAT'
+&nbsp;&nbsp;&nbsp;&nbsp;'Phantom_NCAT'
+if cfg.callback_projector=='C_Projector_Voxelized'
+&nbsp;&nbsp;&nbsp;&nbsp;'Phantom_Voxelized'</td><td>0</td></tr>
 
 <tr><td>cfg.phantom_filename</td><td></td><td>'my_phantom.ppm'</td><td>3</td></tr>
 <tr><td>cfg.phantom_scale</td><td></td><td>1</td><td>2</td></tr>
@@ -2599,7 +2610,9 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 <tr><td>cfg.callback_log_conversion</td><td></td><td>'Prep_LogConversion'</td><td>1</td></tr>
 <tr><td>cfg.callback_post_log</td><td></td><td>{ }</td><td>1</td></tr>
 <tr><td>cfg.EffectiveMu</td><td></td>
-<td>if any(strcmp('WaterBHCCorrect',cfg.callback_post_log))0.2</td>
+<td>if any(
+&nbsp;&nbsp;&nbsp;&nbsp;strcmp('WaterBHCCorrect',cfg.callback_post_log))
+&nbsp;&nbsp;&nbsp;&nbsp;0.2</td>
 <td>3</td></tr>
 
 </table>
@@ -2637,9 +2650,9 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 <td>'fbp2d'
 'fbp3d'</td>
 <td>if (cfg.row_count>1)
-'fbp3d'
+&nbsp;&nbsp;&nbsp;&nbsp;'fbp3d'
 else
-'fbp2d'</td>
+&nbsp;&nbsp;&nbsp;&nbsp;'fbp2d'</td>
 <td>1</td></tr>
 
 <tr><td>cfg.recon_filter</td><td></td><td>'ideal'</td><td>1</td></tr>
