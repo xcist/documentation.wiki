@@ -2732,3 +2732,41 @@ else
 </table>
 
 </code>
+
+
+# 37.	Unit test framework<br>
+
+## 37.1	Subdirectories structure<br>
+
+CatSim unit test utility consists of 3 subdirectories:<br>
+
+<catsim_base>/mfiles/test_util – contains unittest framework .m files<br>
+<catsim_base>/mfiles/unittest – contains user defined test .m files<br>
+<catsim_base>/mfiles/test_data – contains input and output data for the tests. This subdirectory should be current when running tests<br>
+
+## 37.2	How to run<br>
+
+From <code><catsim_base>/mfiles/test_data:</code><br>
+
+<code>run_tests('test_list_file');<br>
+test_list_file</code> is the text file contains list of the tests to be executed<br>
+
+Lines with test description looks like:<br>
+<code>"alg_name" "Alg_input.mat" "Alg_expected_output.mat"</code><br>
+
+•	alg_name – name of tested function<br>
+•	Alg_input.mat – file with function inputs<br>
+•	Alg_expected_output.mat – file with expected function outputs and comparison parameters<br>
+
+Lines that started with <code>%</code> are the comment<br>
+
+Example:<br>
+```
+%detection simple case: no noise, no afterglow, no crosstalk, no prefilter
+"DetectionDefault" "Alg_in_DetectionDefault.mat" "Alg_out_DetectionDefault.mat"
+
+% source structure test: 2 samples in x direction, 1 sample in y direction
+"SourceUniform" "Alg_in_SourceUniform.mat" "Alg_out_SourceUniform.mat"
+```
+
+
