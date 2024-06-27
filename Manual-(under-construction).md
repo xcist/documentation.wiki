@@ -2313,7 +2313,12 @@ if cfg.callback_projector=='C_Projector_Voxelized'
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.sid</td><td></td><td>541</td><td>2</td></tr>
 
-<tr><td>cfg.sdd</td><td></td><td>if isfield(cfg,'did')<br>&nbsp;&nbsp;&nbsp;&nbspcfg.sid+cfg.did<br>else<br>&nbsp;&nbsp;&nbsp;&nbsp;949</td><td>2</td></tr>
+<tr><td>cfg.sdd</td>
+<td></td><td>if isfield(cfg,'did')
+&nbsp;&nbsp;&nbsp;&nbsp;cfg.sid+cfg.did
+else
+&nbsp;&nbsp;&nbsp;&nbsp;949</td>
+<td>2</td></tr>
 
 <tr><td>cfg.did</td><td></td><td>cfg.sdd-cfg.sid</td><td>2</td></tr>
 <tr><td>cfg.callback_detector</td><td></td><td>'Detector_ThirdgenCurved'</td><td>2</td></tr>
