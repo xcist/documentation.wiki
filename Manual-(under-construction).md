@@ -2547,7 +2547,7 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 </table>
 
 
-### 36.131.1 Lag
+### 36.13.1 Lag
 <b>See section 24.4. </b>
 
 <code>
@@ -2556,6 +2556,25 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.callback_lag</td><td></td><td>[ ]</td><td>2</td></tr>
+
+</table>
+
+</code>
+
+### 36.13.2 Crosstalk
+<b>See section 21 and 24.5.</b>
+
+<code>
+
+<table>
+
+<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
+<tr><td>cfg.col_crosstalk</td><td></td><td>0</td><td>2</td></tr>
+<tr><td>cfg.row_crosstalk</td><td></td><td>0</td><td>2</td></tr>
+<tr><td>cfg.callback_crosstalk_opt</td><td></td><td>[ ]</td><td>2</td></tr>
+<tr><td>cfg.col_crosstalk_opt</td><td></td><td>if ~isempty(cfg.callback_crosstalk_opt) 0.0</td><td>2</td></tr>
+<tr><td>cfg.row_crosstalk_opt</td><td></td><td>if ~isempty(cfg.callback_crosstalk_opt) 0.0</td><td>2</td></tr>
+
 
 </table>
 
