@@ -2794,7 +2794,7 @@ create_and_save_alg_output(’alg_name’, ...
 	out_err_msg, ...  % the algorithm crash error message
 	expOutput1, expOutput2, ...);
 ```
-File Alg_out_alg_name.mat will be created.
+File <code>Alg_out_alg_name.mat</code> will be created.
 
 
 
@@ -2802,14 +2802,13 @@ File Alg_out_alg_name.mat will be created.
 
 <code>cmp_flag</code>   - explains how to compare the expected output to the actual output of the algorithm. The following comparison options are allowed:<br>
 
-<ul>
+
 0 – Exact comparison.<br>
 1 – Default tolerance (5%) between the expected output and the real one; applied only to numeric output.<br>
 2 – Specified in <code>cmp_tol</code> tolerance (in %) between the expected output and the real one; applied only to numeric output.<br>
 3 – Output should be inside a limits specified in <code>cmp_region</code> and <code>cmp_sgn</code> parameters; applied only to numeric output.<br>
 4 – The output is unknown. Test only that the algorithm doesn't crash.<br>
 5 – The user defines the function with which the outputs should be compared. In this case, a function handle should be supplied in the field <code>cmp_func</code>.<br>
-</ul><br>
 
 If <code>cmp_flag</code> is 0, 1, or 2 at least one expected output should be supplied<br>
 
@@ -2817,12 +2816,10 @@ If <code>cmp_flag</code> is 0, 1, or 2 at least one expected output should be su
 <code>cmp_region</code> – limits (min and max value) for algorithm output in case of <code>cmp_flag</code> is 3.<br>
 <code>cmp_sgn</code> – type of comparison between algorithm output and limits:<br>
 
-<ul>
 1 – min_limit < out_value < max_limit<br>
 2 – min_limit <= out_value < max_limit<br>
 3 – min_limit < out_value <= max_limit<br>
 4 – min_limit <= out_value <= max_limit<br>
-</ul><br>
 
 For example, if you think the output should be positive, <br>
 set <code>cmp_region = [0, inf]; cmp_sgn = 1;</code><br>
