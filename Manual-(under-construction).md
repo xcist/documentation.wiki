@@ -2312,15 +2312,11 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 <tr><td>cfg.start_z</td><td></td><td>0</td><td>2</td></tr>
 <tr><td>cfg.table_speed</td><td></td><td>0</td><td>2</td></tr>
 <tr><td>cfg.total_n_views</td><td></td>
-<td><code>if isfield(cfg,'n_rotations')
+<td>if isfield(cfg,'n_rotations')
 cfg.n_rotations*cfg.views_per_rotation
 else
 cfg.views_per_rotation
-
-</code>
-
 </td><td>2</td></tr>
-<code>
 <tr><td>cfg.n_rotations</td><td></td><td>cfg.total_n_views/float(cfg.views_per_rotation)</td><td>2</td></tr>
 <tr><td>cfg.tilt_angle</td><td></td><td>0</td><td>1</td></tr>
 <tr><td>cfg.start_angle</td><td></td><td>0</td><td>1</td></tr>
@@ -2333,7 +2329,6 @@ cfg.views_per_rotation
 <tr><td>cfg.offsetscan_total_n_views</td><td></td><td>1</td><td>1</td></tr>
 <tr><td>cfg.continue_incomplete_simulation</td><td>logical</td><td>0</td><td>0</td></tr>
 <tr><td>prepfile</td><td></td><td>if (cfg.continue_incomplete_simulation)<br>[cfg.results_basename,'.prep']</td><td></td></tr>
-</code>
 
 
 </table>
@@ -2351,13 +2346,12 @@ cfg.views_per_rotation
 
 <tr><td>cfg.target_angle</td><td></td><td>7</td><td>2</td></tr>
 <tr><td>cfg.fs_width</td><td></td><td>1</td><td>2</td></tr>
-<tr><td>cfg.fs_thermal_length</td><td></td><td>if isfield(cfg,'fs_length')<br>abs(-cfg.fs_length/sin(cfg.target_angle*pi/180)<br>else<br><code>8</td><td>2</td></tr>
+<tr><td>cfg.fs_thermal_length</td><td></td><td>if isfield(cfg,'fs_length')<br>abs(-cfg.fs_length/sin(cfg.target_angle*pi/180)<br>else<br>8</td><td>2</td></tr>
 
 
 
 <tr><td>cfg.fs_length</td><td></td><td>cfg.fs_thermal_length*sin(cfg.target_angle*pi/180)</td><td>2</td></tr>
 <tr><td>cfg.recompute_source</td><td>logical</td><td>0</td><td>1</td></tr>
-
 
 
 </table>
@@ -2366,14 +2360,6 @@ cfg.views_per_rotation
 
 
 
-
-<p align="center">
-Original test text
-</p>
-
-<p font-family="Times New Roman">
-Test text
-</p>
 
 
 ## 36.7 Spectrum
