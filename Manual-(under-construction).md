@@ -2492,7 +2492,6 @@ Test text
 if cfg.callback_projector=='C_Projector_NCAT''Phantom_NCAT'
 if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0</td></tr>
 
-
 <tr><td>cfg.phantom_filename</td><td></td><td>'my_phantom.ppm'</td><td>3</td></tr>
 <tr><td>cfg.phantom_scale</td><td></td><td>1</td><td>2</td></tr>
 <tr><td>cfg.ncat_tolerances_tol1</td><td></td><td>0.001</td><td>1</td></tr>
@@ -2511,11 +2510,8 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 
 ## 36.12 Oversampling parameters
 <b>See section 23.
-
 <code>
-
 <table>
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.focal_oversample_x</td><td></td><td>1</td><td>2</td></tr>
 <tr><td>cfg.focal_oversample_y</td><td></td><td>1</td><td>2</td></tr>
@@ -2530,11 +2526,8 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 
 ## 36.13 Detection process
 <b>See section 24.</b>
-
 <code>
-
 <table>
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.callback_detection</td><td></td><td>'Detection'</td><td>1</td></tr>
 <tr><td>cfg.detector_prefilter</td><td></td><td>{ }</td><td>1</td></tr>
@@ -2542,18 +2535,16 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 <tr><td>cfg.detector_depth</td><td></td><td>1000</td><td>1</td></tr>
 <tr><td>cfg.energy_weighting</td><td></td><td>1</td><td>1</td></tr>
 
-</code>
 
 </table>
+
+</code>
 
 
 ### 36.13.1 Lag
 <b>See section 24.4. </b>
-
 <code>
-
 <table>
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.callback_lag</td><td></td><td>[ ]</td><td>2</td></tr>
 
@@ -2563,11 +2554,8 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 
 ### 36.13.2 Crosstalk
 <b>See section 21 and 24.5.</b>
-
 <code>
-
 <table>
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.col_crosstalk</td><td></td><td>0</td><td>2</td></tr>
 <tr><td>cfg.row_crosstalk</td><td></td><td>0</td><td>2</td></tr>
@@ -2583,11 +2571,8 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 
 ## 36.14 DAS
 <b>See section 25.</b>
-
 <code>
-
 <table>
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.callback_DAS</td><td></td><td>'Detection_DAS'</td><td>1</td></tr>
 <tr><td>cfg.callback_DAS_air</td><td></td><td>cfg.callback_DAS</td><td>1</td></tr>
@@ -2604,11 +2589,8 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 
 ## 36.15 Prep
 <b>See section 26.</b>
-
 <code>
-
 <table>
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.callback_pre_log</td><td></td><td>{ }</td><td>1</td></tr>
 <tr><td>cfg.callback_log_conversion</td><td></td><td>'Prep_LogConversion'</td><td>1</td></tr>
@@ -2635,14 +2617,9 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 
 
 ## 36.17 Reconstruction
-
 <b>See section 76.</b>
-
 <code>
-
 <table>
-
-
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
 <tr><td>cfg.recon_fov</td><td></td><td>300</td><td>1</td></tr>
 <tr><td>cfg.recon_size</td><td></td><td>512</td><td>1</td></tr>
@@ -2659,8 +2636,6 @@ if cfg.callback_projector=='C_Projector_Voxelized''Phantom_Voxelized'</td><td>0<
 else
 'fbp2d'</td>
 <td>1</td></tr>
-
-
 
 <tr><td>cfg.recon_filter</td><td></td><td>'ideal'</td><td>1</td></tr>
 <tr><td>cfg.recon_unit</td><td></td><td>'mm'</td><td>1</td></tr>
