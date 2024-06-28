@@ -1665,7 +1665,7 @@ The grid width is of the grid in one module, and the width can be individual for
 <br>
 
 # 23.	Sampling
-See the <code>cfg</code> variable summary in section 36.12.<br>
+See the <code>cfg</code> variable summary in section [36.12](#3612oversampling-parameters).<br>
 
 There are a number of variables that can be used to adjust sampling, in order to reduce simulation time by sacrificing precision, or increase precision at the expense of simulation time. These are:<br>
 
@@ -2418,7 +2418,7 @@ else
 
 
 ## 36.7 Spectrum
-<b>See section 15.</b>
+<b>See section [15](#15spectrum).</b>
 
 <code>
 <table>
@@ -2439,7 +2439,7 @@ else
 
 
 ## 36.8 Bowtie
-<b>See section 16.</b>
+<b>See section [16](#16bowtie-and-flat-filters).</b>
 <code>
 <table>
 <tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
@@ -2455,7 +2455,7 @@ else
 
 
 ## 36.9 Filtration
-<b>See section 16.</b>
+<b>See section [16](#16bowtie-and-flat-filters).</b>
 
 <code>
 <table>
@@ -2484,7 +2484,7 @@ else
 </code>
 
 ## 36.11 Input phantom and scale
-<b>See section 18.</b>
+<b>See section [18](#18phantom).</b>
 
 <code>
 <table>
@@ -2518,7 +2518,7 @@ if cfg.callback_projector=='C_Projector_Voxelized'
 </code>
 
 ## 36.12 Oversampling parameters
-<b>See section 23.
+<b>See section [23](#23sampling).
 
 <code>
 <table>
@@ -2535,7 +2535,7 @@ if cfg.callback_projector=='C_Projector_Voxelized'
 </code>
 
 ## 36.13 Detection process
-<b>See section 24.</b>
+<b>See section [24](#24detection-process).</b>
 
 <code>
 <table>
@@ -2583,7 +2583,7 @@ if cfg.callback_projector=='C_Projector_Voxelized'
 
 
 ## 36.14 DAS
-<b>See section 25.</b>
+<b>See section [25](#25-das).</b>
 
 <code>
 <table>
@@ -2602,7 +2602,7 @@ if cfg.callback_projector=='C_Projector_Voxelized'
 </code>
 
 ## 36.15 Prep
-<b>See section 26.</b>
+<b>See section [26](#26-prep).</b>
 
 <code>
 <table>
