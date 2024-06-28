@@ -437,7 +437,7 @@ If you modify or create routine(s), **_please_** contribute your work back into 
 This is reserved for CatSim developers. Please visit catsim.openge.ge.com to report bugs or request any additional features. And please become a developer! See section 4: CatSim Development Process.
 
 # 10.	Simulation modes & output
-See the <code>cfg</code> variable summary in section [36.2](#36.2-Simulation mode and name).<br>
+See the <code>cfg</code> variable summary in section [36.2](#36.2-"simulation mode and name").<br>
 
 A typical CatSim simulation model is given by:
 
