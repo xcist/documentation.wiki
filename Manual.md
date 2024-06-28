@@ -437,7 +437,7 @@ If you modify or create routine(s), **_please_** contribute your work back into 
 This is reserved for CatSim developers. Please visit catsim.openge.ge.com to report bugs or request any additional features. And please become a developer! See section 4: CatSim Development Process.
 
 # 10.	Simulation modes & output
-See the <code>cfg</code> variable summary in section [36.2](#36.2-"simulation mode and name").<br>
+See the <code>cfg</code> variable summary in section 36.2.<br>
 
 A typical CatSim simulation model is given by:
 
@@ -498,7 +498,7 @@ cfg.split_files_per_view = 0
 The default value is 0, in which case all results are appended to the same file. 
 
 # 11.	Projector<br>
-See the <code>cfg</code> variable summary in section 36.3.<br>
+See the <code>cfg</code> variable summary in section [36.3](##-projector).<br>
 As explained in section 6: Software architecture, CatSim is in principle able to use different phantom types, provided a C library is provided to perform the corresponding projection operations. The projector is specified by the field<br>
 
 <code>cfg.callback_projector = *'ProjectorCallbackFunctionName'*;</code><br>
