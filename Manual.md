@@ -1435,7 +1435,7 @@ Note that converting a <code>.pp</code> file to <code>.ppm</code> format is as e
 
 # 21.	Detector and detector modules<br>
 
-See the <code>cfg</code> variable summary in sections 36.4 and 36.13.2.<br>
+See the <code>cfg</code> variable summary in sections [36.4](#364-geometry-and-detector) and [36.13.2](#36132-crosstalk).<br>
 
 The detector is defined by a callback function. In principle, there can be multiple callback functions available, each with its own features and configuration variables. In practice, there is currently only one released callback function, which is specified by the following line in CatSim’s configuration file.<br>
 
@@ -1665,7 +1665,7 @@ The grid width is of the grid in one module, and the width can be individual for
 <br>
 
 # 23.	Sampling
-See the <code>cfg</code> variable summary in section [36.12](#3612oversampling-parameters).<br>
+See the <code>cfg</code> variable summary in section [36.12](#3612-oversampling-parameters).<br>
 
 There are a number of variables that can be used to adjust sampling, in order to reduce simulation time by sacrificing precision, or increase precision at the expense of simulation time. These are:<br>
 
@@ -1722,7 +1722,7 @@ cfg.subviews_per_view =  1;    % vary in the range of
 
 # 24.	Detection Process<br>
 
-See the <code>cfg</code> variable summary in section 36.13.<br>
+See the <code>cfg</code> variable summary in section [36.13](#3613-detection-process).<br>
 
 The following variables specify the detector performance.<br>
 
@@ -1766,7 +1766,7 @@ The following variables specify the detector performance.<br>
 
 ## 24.4	Lag<br>
 
-See the <code>cfg</code> variable summary in section 36.13.1.<br>
+See the <code>cfg</code> variable summary in section [36.13.1](#36131-lag).<br>
 
 <table>
 
@@ -1790,7 +1790,7 @@ See the <code>cfg</code> variable summary in section 36.13.1.<br>
 </table>
 
 ## 24.5	Optical crosstalk<br>
-See the <code>cfg</code> variable summary in section 36.13.1.
+See the <code>cfg</code> variable summary in section [36.13.1](#36131-lag).
 
 <table>
 <tr>
@@ -1834,7 +1834,7 @@ cfg.include_PXT = 0;				                   % include detection efficiency and pa
 ```
 # 25.	DAS<br>
 
-See the <code>cfg</code> variable summary in section 36.14.<br>
+See the <code>cfg</code> variable summary in section [36.14](#3614das].<br>
 
 The following variables specify the DAS performance.<br>
 
@@ -1891,7 +1891,7 @@ The following variables specify the DAS performance.<br>
 
 # 26.	Prep<br>
 
-See the <code>cfg</code> variable summary in section 36.15.<br>
+See the <code>cfg</code> variable summary in section [36.15](#3615prep).<br>
 
 The following variables specify the prep process.<br>
 
@@ -1919,7 +1919,7 @@ The following variables specify the prep process.<br>
 
 # 27.	Reconstruction<br>
 
-See the <code>cfg</code> variable summary in section 36.17.<br>
+See the <code>cfg</code> variable summary in section [36.17](#3617reconstruction).<br>
 
 The following variables specify the reconstruction process.<br>
 
@@ -2553,7 +2553,7 @@ if cfg.callback_projector=='C_Projector_Voxelized'
 
 
 ### 36.13.1 Lag
-<b>See section 24.4. </b>
+<b>See section [24.4](#244lag). </b>
 
 <code>
 <table>
@@ -2565,7 +2565,7 @@ if cfg.callback_projector=='C_Projector_Voxelized'
 </code>
 
 ### 36.13.2 Crosstalk
-<b>See section 21 and 24.5.</b>
+<b>See section [21](#21detector-and-detector-modules) and [24.5](#245optical-crosstalk).</b>
 
 <code>
 <table>
