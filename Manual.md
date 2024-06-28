@@ -2198,7 +2198,7 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 
 ## 36.1 Console output<br>
-<b>See section 9.2</b>
+<b>See section [9.2](#92level-2-configuring-a-catsim-simulation)</b>
 
 <code>
 <table>
@@ -2227,7 +2227,7 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 
 ## 36.2	Simulation mode and name<br>
-<b>See section 10.</b>
+<b>See section [10](#10simulation-modes--output).</b>
 
 <code>
 <table>
@@ -2248,7 +2248,7 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 
 
 ## 36.3 Projector<br>
-<b>See section 11.</b>
+<b>See section [11](#11projector).</b>
 
 <code>
 <table>
@@ -2307,7 +2307,7 @@ if cfg.callback_projector=='C_Projector_Voxelized'
 
 
 ## 36.4 Geometry and Detector
-<b>See sections 0 and 21.</b>
+<b>See sections [7.2](#72coordinate-system), [12](#12gantry-geometry) and [21](#21detector-and-detector-modules).</b>
 
 <code>
 <table>
