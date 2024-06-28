@@ -437,7 +437,7 @@ If you modify or create routine(s), **_please_** contribute your work back into 
 This is reserved for CatSim developers. Please visit catsim.openge.ge.com to report bugs or request any additional features. And please become a developer! See section 4: CatSim Development Process.
 
 # 10.	Simulation modes & output
-See the <code>cfg</code> variable summary in section 36.2.<br>
+See the <code>cfg</code> variable summary in section [36.2](#362simulation-mode-and-name).<br>
 
 A typical CatSim simulation model is given by:
 
@@ -1790,7 +1790,7 @@ See the <code>cfg</code> variable summary in section [36.13.1](#36131-lag).<br>
 </table>
 
 ## 24.5	Optical crosstalk<br>
-See the <code>cfg</code> variable summary in section [36.13.1](#36131-lag).
+See the <code>cfg</code> variable summary in section [36.13.1](#36131-lag) and [36.13.2](#36132-crosstalk).
 
 <table>
 <tr>
@@ -1834,7 +1834,7 @@ cfg.include_PXT = 0;				                   % include detection efficiency and pa
 ```
 # 25.	DAS<br>
 
-See the <code>cfg</code> variable summary in section [36.14](#3614das].<br>
+See the <code>cfg</code> variable summary in section [36.14](#3614-das).<br>
 
 The following variables specify the DAS performance.<br>
 
@@ -2553,7 +2553,7 @@ if cfg.callback_projector=='C_Projector_Voxelized'
 
 
 ### 36.13.1 Lag
-<b>See section [24.4](#244lag). </b>
+<b>See section [24.4](#244lag) and [24.5](#245optical-crosstalk). </b>
 
 <code>
 <table>
@@ -2583,7 +2583,7 @@ if cfg.callback_projector=='C_Projector_Voxelized'
 
 
 ## 36.14 DAS
-<b>See section [25](#25-das).</b>
+<b>See section [25](#25das).</b>
 
 <code>
 <table>
