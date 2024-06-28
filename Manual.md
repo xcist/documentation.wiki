@@ -1891,7 +1891,7 @@ The following variables specify the DAS performance.<br>
 
 # 26.	Prep<br>
 
-See the <code>cfg</code> variable summary in section [36.15](#3615prep).<br>
+See the <code>cfg</code> variable summary in section [36.15](#3615-prep).<br>
 
 The following variables specify the prep process.<br>
 
@@ -1919,7 +1919,7 @@ The following variables specify the prep process.<br>
 
 # 27.	Reconstruction<br>
 
-See the <code>cfg</code> variable summary in section [36.17](#3617reconstruction).<br>
+See the <code>cfg</code> variable summary in section [36.17](#3617-reconstruction).<br>
 
 The following variables specify the reconstruction process.<br>
 
@@ -2051,7 +2051,7 @@ DisplayImage(img,0.18,0.22);
 
 # 29.	Scatter convolution in CatSim simulations<br>
 
-See the <code>cfg</code> variable summary in section 36.18.<br>
+See the <code>cfg</code> variable summary in section [36.18](#3618-scatter).<br>
 
 The routine to add scatter to the simulation is defined by <br>
 ```
@@ -2602,7 +2602,7 @@ if cfg.callback_projector=='C_Projector_Voxelized'
 </code>
 
 ## 36.15 Prep
-<b>See section [26](#26-prep).</b>
+<b>See section [26](#26prep).</b>
 
 <code>
 <table>
@@ -2635,7 +2635,7 @@ if cfg.callback_projector=='C_Projector_Voxelized'
 
 
 ## 36.17 Reconstruction
-<b>See section 76.</b>
+<b>See section [27](#27reconstruction).</b>
 
 <code>
 <table>
@@ -2670,7 +2670,7 @@ else
 </code>
 
 ## 36.18 Scatter
-<b>See section [29](#scatter-convolution-in-catsim-simulations).</b>
+<b>See section [29](#29scatter-convolution-in-catsim-simulations).</b>
 
 <code>
 <table>
