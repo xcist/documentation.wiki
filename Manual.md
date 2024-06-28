@@ -771,7 +771,7 @@ except for multi-source simulations in which each source produces a different ai
 
 
 # 14.	X-ray source and focal spot
-See the <code>cfg</code> variable summary in section [36.6](#-source-&-focal-spot-dimensions).<br>
+See the <code>cfg</code> variable summary in section [36.6](#366-source--focal-spot-dimensions).<br>
 
 The focal spot is modeled by a number of sample points, each defined by a location (x,y,z) and its relative weight w. These locations and weights are defined by a source callback function, specified by<br>
 
@@ -2342,7 +2342,7 @@ else
 </code>
 
 ## 36.5 Scan protocol
-<b>See section [13](#13-scan-protocol).</b>
+<b>See section [13](#13scan-protocol).</b>
 
 <code>
 <table>
