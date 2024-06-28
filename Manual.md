@@ -1794,7 +1794,7 @@ See the <code>cfg</code> variable summary in section [36.13.1](#36131-lag).<br>
 </table>
 
 ## 24.5	Optical crosstalk<br>
-See the <code>cfg</code> variable summary in section [36.13.1](#36131-lag) and [36.13.2](#36132-crosstalk).
+See the <code>cfg</code> variable summary in section [36.13.2](#36132-crosstalk).
 
 <table>
 <tr>
@@ -2311,7 +2311,7 @@ if cfg.callback_projector=='C_Projector_Voxelized'
 
 
 ## 36.4 Geometry and Detector
-<b>See sections [7.2](#72coordinate-system), [12](#12gantry-geometry) and [21](#21detector-and-detector-modules).</b>
+<b>See sections [12](#12gantry-geometry) and [21](#21detector-and-detector-modules).</b>
 
 <code>
 <table>
@@ -2557,7 +2557,7 @@ if cfg.callback_projector=='C_Projector_Voxelized'
 
 
 ### 36.13.1 Lag
-<b>See section [24.4](#244lag) and [24.5](#245optical-crosstalk). </b>
+<b>See section [24.4](#244lag). </b>
 
 <code>
 <table>
