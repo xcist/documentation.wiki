@@ -2342,7 +2342,7 @@ else
 </code>
 
 ## 36.5 Scan protocol
-<b>See section 13.</b>
+<b>See section [13](#13-scan-protocol).</b>
 
 <code>
 <table>
@@ -2384,7 +2384,7 @@ cfg.views_per_rotation
 
 
 ## 36.6 Source & focal spot dimensions
-<b>See section 14.</b>
+<b>See section [14](#14x-ray-source-and-focal-spot).</b>
 
 <code>
 <table>
@@ -2670,7 +2670,7 @@ else
 </code>
 
 ## 36.18 Scatter
-<b>See section 78.</b>
+<b>See section [29](#scatter-convolution-in-catsim-simulations).</b>
 
 <code>
 <table>
@@ -2720,7 +2720,7 @@ else
 </code>
 
 ## 36.19 CatVoxel
-<b>See section 19.</b>
+<b>See section [19](#19catvoxel).</b>
 
 <code>
 <table>
