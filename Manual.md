@@ -1,9 +1,9 @@
-# 1.	Acknowledgements
+# 1. Acknowledgements
 CatSim was developed by Samit Basu, Jed Pack and Bruno DeMan at the CT and X-ray Laboratory in GE Global Research (Niskayuna, NY). Many other people at GE Global Research, GE Healthcare and collaborating academic institutions contributed by means of code, feedback, and validation experiments. A generic version of CatSim (excluding project-specific data files) is shared with academic collaborators under a license agreement.
 CatSim includes material files developed by Members of the Geant4 Collaboration (http://cern.ch/geant4).
 CatSim includes spectra produced using XSPECT (http://www.engin.umich.edu/class/ners580/ners-bioe_580/index580.html).
 
-# 2.	Document Use and Maintenance
+# 2. Document Use and Maintenance
 This document contains many hyperlinks. To navigate the document conveniently, the reader can use these hyperlinks, the subheadings in the GitHub Wiki Pages menu under "Manual", "Page Up" and "Page Down" keys, and mouse scrolling.<br>
 
 
@@ -498,7 +498,7 @@ cfg.split_files_per_view = 0
 The default value is 0, in which case all results are appended to the same file. 
 
 # 11.	Projector<br>
-See the <code>cfg</code> variable summary in section [36.3](##-projector).<br>
+See the <code>cfg</code> variable summary in section [36.3](#363-projector).<br>
 As explained in section 6: Software architecture, CatSim is in principle able to use different phantom types, provided a C library is provided to perform the corresponding projection operations. The projector is specified by the field<br>
 
 <code>cfg.callback_projector = *'ProjectorCallbackFunctionName'*;</code><br>
@@ -679,7 +679,7 @@ Finally, note the substantial artifacts in the difference images, at the spine a
 
 
 # 12.	Gantry geometry
-See the <code>cfg</code> variable summary in section 36.4.<br>
+See the <code>cfg</code> variable summary in section [36.4](#364-geometry-and-detector).<br>
 The overall gantry geometry is by<br>
 ```
 cfg.sid = Source-To-IsocenterDistance_Millimeters;
@@ -708,7 +708,7 @@ cfg.row_center = (1 + cfg.row_count)/2.0 - cfg.row_offset;
 
 
 # 13.	Scan protocol
-See the <code>cfg</code> variable summary in section 36.5.<br>
+See the <code>cfg</code> variable summary in section [36.5](#365-scan-protocol).<br>
 
 The gantry rotation and table translation are defined by the gantry callback function:<br>
 <code>cfg.callback_gantry = 'Gantry_Helical';</code><br>
@@ -771,7 +771,7 @@ except for multi-source simulations in which each source produces a different ai
 
 
 # 14.	X-ray source and focal spot
-See the <code>cfg</code> variable summary in section 36.6.<br>
+See the <code>cfg</code> variable summary in section [36.6](#-source-&-focal-spot-dimensions).<br>
 
 The focal spot is modeled by a number of sample points, each defined by a location (x,y,z) and its relative weight w. These locations and weights are defined by a source callback function, specified by<br>
 
@@ -815,7 +815,7 @@ src.corners	[3 x n_corners] array of (x,y,z) coordinates of the corners
 
 
 # 15.	Spectrum
-See the <code>cfg</code> variable summary in section 36.7.<br>
+See the <code>cfg</code> variable summary in section [36.7](#367-spectrum).<br>
 ```
 cfg.callback_spectrum = 'Spectrum';
 ```
@@ -913,7 +913,7 @@ This is where our empirically-determined factor can be applied.<br>
 
 # 16.	Bowtie and flat filters<br>
 
-See the <code>cfg</code> variable summary in sections 36.8 and 36.9.<br>
+See the <code>cfg</code> variable summary in sections [36.8](#368-bowtie) and [36.9](#369-filtration).<br>
 
 Bowtie filters are specified by the thickness (in cm) of Al, graphite, Cu, and Ti, as a function of alpha (the fan-angle of a detector column relative to the center channels).<br>
 
@@ -954,7 +954,7 @@ The ASCII text-files for the material composition and constants are located in a
 The mass attenuation coefficients of the materials are determined from files that are stored in subdirectories under <code>catsim/materials</code>. These files separate the energy-dependent Compton, photoelectric, and Rayleigh absorption processes for each element. These files were obtained from Geant4, and are used under the Geant4 Software License, found at http://geant4.cern.ch/license/LICENSE.html.
 
 # 18.	Phantom
-See the <code>cfg</code> variable summary in section 36.11.<br>
+See the <code>cfg</code> variable summary in section [36.11](#3611-input-phantom-and-scale).<br>
 
 CatSim accepts three different phantom syntaxes, as well as voxelized phantoms. These are described in sections 18.1: FORBILD syntax, 18.2: CatSim syntax, and 18.3: NURB syntax.<br>
 
@@ -1263,7 +1263,7 @@ This assumes you are using the <code>.ppm</code> header specified in <code>examp
 
 # 19.	CatVoxel<br>
 
-See the <code>cfg</code> variable summary in section 36.19.<br>
+See the <code>cfg</code> variable summary in section [36.19](#3619-catvoxel).<br>
 
 In many cases, it is useful to have a voxelized version of an analytic phantom. For example, one may wish to compare reconstructed images against a gold standard. Also, CatDose and CatScatter use voxelized phantoms so it is useful to be able to translate phantoms for this reason. CatVoxel provides a means of producing such a dataset. To run CatVoxel, simply type: <br>
 
