@@ -410,6 +410,10 @@ This makes it possible to run a simulation as specified in a cfg-file, but with 
 
 
 ## 9.2	Level 2: configuring a CatSim simulation
+
+See the <code>cfg</code> variable summary in section [36.1](#361-console-output).<br>
+
+
 Each simulation experiment is defined by a configuration file. This configuration file contains a number of user parameters (e.g. number of detector channels), data filenames (e.g. name of the file describing the phantom to be simulated), and names of callback functions (e.g. the name of a gantry geometry generation routine, or the scatter generation routine). The user can customize their configuration file using a text editor. Look in the samples/ directory for some sample configuration files. When running CatSim, any missing fields will either result in an ERROR, or a default value will be assigned accompanied by a WARNING. The next sections give a detailed description of all the fields in the configuration structure.
 When a configuration file is edited and run, you can verify intended operation by changing cfg.verbose* parameters. These are listed in section 36.1: Console output. You can enable them individually, or you can enable them all by setting 
 ```
