@@ -9,7 +9,7 @@ Figure 1 below shows the hierarchical relationships between XCIST’s files. The
 Reconstruction configuration parameter details can be found at the [Reconstruction](https://github.com/xcist/documentation/wiki/Manual#27reconstruction) section of the Wiki manual.
 
 <p align="center" width="100%">
-    <img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Recon_Hierarchical_Software_architecture.PNG"><br>
+    <img width="60%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Recon_Hierarchical_Software_architecture.PNG"><br>
 <b>Figure 1: Software architecture</b>
 </p>
 
@@ -17,7 +17,7 @@ Reconstruction configuration parameter details can be found at the [Reconstructi
 Third-generation clinical CT scanners employ a fan-beam or cone-beam geometry with a curved detector (figure 2, left-hand diagram), whereas projection x-ray systems (i.e. for radiography, diagnostic/interventional cardiology and neuroradiology, and mammography including 3D tomographic mammography), preclinical micro-CT and cone-beam CT (CBCT) scanners employ flat-panel detectors (figure 2, right-hand diagram). XCIST supports simulation of systems using either geometry, and reconstruction of projections from CT systems using either geometry. State-of-the-art CT scanners use multi-row detectors; the resulting cone-beam geometry requires 3D reconstruction. <br>
 
 <p align="center" width="100%">
-    <img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Recon_Detector_Based__Coors.PNG"><br>
+    <img width="60%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Recon_Detector_Based__Coors.PNG"><br>
 <b>Figure 2: CatSim Detector-Based Coordinate Systems</b>
 </p>
 
