@@ -4,7 +4,7 @@ XCIST code is a hybrid of Python and C/C++. The high-level functions that define
 
 XCIST’s modular code is structured as shown in figure 1. The configuration files specify the phantom, model, simulation, and reconstruction parameters. Users can modify an existing configuration file or create a new one. Input data files are in simple text format. XCIST’s output includes projection data and images and reconstructed images. Output files are in the users’ choice of DICOM or simple binary format. <br>
 
-Figure TBD  below shows the hierarchical relationships between XCIST’s files. The main Experiment file contains references to configuration files and contains (optional) overrides to values in the configuration files. It also initiates the simulation, and can be used to loop through variable parameters, to create a record of  multiple-simulation experiments. The configuration files (CFG) contain simple data and specifications to other files, including Python functions that implement each model. Material data (Materials DAT) is used by nearly every model.<br>
+Figure 1 below shows the hierarchical relationships between XCIST’s files. The main Experiment file contains references to configuration files and contains (optional) overrides to values in the configuration files. It also initiates the simulation, and can be used to loop through variable parameters, to create a record of  multiple-simulation experiments. The configuration files (CFG) contain simple data and specifications to other files, including Python functions that implement each model. Material data (Materials DAT) is used by nearly every model.<br>
 
 <p align="center" width="100%">
     <img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Recon_Hierarchical_Software_architecture.PNG"><br>
@@ -12,7 +12,7 @@ Figure TBD  below shows the hierarchical relationships between XCIST’s files. 
 </p>
 
 
-Third-generation clinical CT scanners employ a fan-beam or cone-beam geometry with a curved detector (figure TBD, below), whereas projection x-ray systems(i.e. for radiography, diagnostic/interventional cardiology and neuroradiology, and mammography including 3D tomographic mammography), preclinical micro-CT and cone-beam CT (CBCT)scanners employ flat-panel detectors (figure 2, below). XCIST supports simulation of systems using either geometry, and reconstruction of projections from CT systems using either geometry. State-of-the-art CT scanners use multi-row detectors; the resulting cone-beam geometry requires 3D reconstruction. <br>
+Third-generation clinical CT scanners employ a fan-beam or cone-beam geometry with a curved detector (figure 2, left-hand diagram), whereas projection x-ray systems (i.e. for radiography, diagnostic/interventional cardiology and neuroradiology, and mammography including 3D tomographic mammography), preclinical micro-CT and cone-beam CT (CBCT) scanners employ flat-panel detectors (figure 2, right-hand diagram). XCIST supports simulation of systems using either geometry, and reconstruction of projections from CT systems using either geometry. State-of-the-art CT scanners use multi-row detectors; the resulting cone-beam geometry requires 3D reconstruction. <br>
 
 <p align="center" width="100%">
     <img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Recon_Detector_Based__Coors.PNG"><br>
@@ -79,9 +79,9 @@ recon.recon(cfg)
 
 ```
 **References:** <br>
-[1] Tang X et al 2006 A three-dimensional-weighted cone beam filtered backprojection (CB-FBP) algorithm for image reconstruction in volumetric CT-helical scanning. Phys. Med. Biol. 51 855–74.
-[2] Feldkamp L A, Davis L C and Kress J W 1984 Practical cone-beam algorithm J. Opt. Soc. Am. A 1 612
-[3] Wang G, Ye Y and Yu H 2007 Approximate and exact cone-beam reconstruction with standard and non-standard spiral scanning. Phys. Med. Biol. 52 R1–13
-[4] Parker D 1982 Optimal short scan convolution reconstruction for fanbeam CT Med. Phys. 9 254–7
+[1] Tang X et al 2006 "A three-dimensional-weighted cone beam filtered backprojection (CB-FBP) algorithm for image reconstruction in volumetric CT-helical scanning". Phys. Med. Biol. 51 855–74.<br>
+[2] Feldkamp L A, Davis L C and Kress J W 1984 "Practical cone-beam algorithm J. Opt. Soc. Am." A 1 612<br>
+[3] Wang G, Ye Y and Yu H 2007 "Approximate and exact cone-beam reconstruction with standard and non-standard spiral scanning". Phys. Med. Biol. 52 R1–13 <br>
+[4] Parker D 1982 "Optimal short scan convolution reconstruction for fanbeam CT" Med. Phys. 9 254–7<br>
 [5] Wu, Mingye, et al. "Xcist—an open access x-ray/ct simulation toolkit." Physics in Medicine & Biology 67.19 (2022): 194002.<br>
 [6] Tang, Xiangyang, et al. "A three-dimensional-weighted cone beam filtered backprojection (CB-FBP) algorithm for image reconstruction in volumetric CT—helical scanning." Physics in Medicine & Biology 51.4 (2006): 855.
