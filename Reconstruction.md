@@ -6,7 +6,7 @@ XCIST’s modular code is structured as shown in figure 1. The configuration fil
 
 Figure 1 below shows the hierarchical relationships between XCIST’s files. The main Experiment file contains references to configuration files and contains (optional) overrides to values in the configuration files. It also initiates the simulation, and can be used to loop through variable parameters, to create a record of  multiple-simulation experiments. The configuration files (CFG) contain simple data and specifications to other files, including Python functions that implement each model. Material data (Materials DAT) is used by nearly every model.<br>
 
-See the ["Reconstruction"](https://github.com/xcist/documentation/wiki/Manual#27reconstruction) section of the online manual for configuration parameter detials.
+Reconstruction configuration parameter details can be found at the [Reconstruction](https://github.com/xcist/documentation/wiki/Manual#27reconstruction) section of the Wiki manual.
 
 <p align="center" width="100%">
     <img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Recon_Hierarchical_Software_architecture.PNG"><br>
