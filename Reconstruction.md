@@ -2,7 +2,7 @@
 
 XCIST code is a hybrid of Python and C/C++. The high-level functions that define models and control program flow are written in Python; computationally intensive operations such as the projection and backprojection operations are performed in C/C++. All code is maintained as an open-access project on this GitHub.<br>
 
-XCIST’s modular code is structured as shown in figure 1. The configuration files specify the phantom, model, simulation, and reconstruction parameters. Users can modify an existing configuration file or create a new one. Input data files are in simple text format. XCIST’s output includes projection data and images and reconstructed images. Output files are in the users’ choice of DICOM or simple binary format. <br>
+XCIST’s modular code is structured as shown in figure 1. The configuration files specify the phantom, model, simulation, and <b>reconstruction</b> parameters. Users can modify an existing configuration file or create a new one. Input data files are in simple text format. XCIST’s output includes projection data and images and reconstructed images. Output files are in the users’ choice of DICOM or simple binary format. <br>
 
 Figure 1 below shows the hierarchical relationships between XCIST’s files. The main Experiment file contains references to configuration files and contains (optional) overrides to values in the configuration files. It also initiates the simulation, and can be used to loop through variable parameters, to create a record of  multiple-simulation experiments. The configuration files (CFG) contain simple data and specifications to other files, including Python functions that implement each model. Material data (Materials DAT) is used by nearly every model.<br>
 
