@@ -21,7 +21,7 @@ Third-generation clinical CT scanners employ a fan-beam or cone-beam geometry wi
 <b>Figure 2: CatSim Detector-Based Coordinate Systems</b>
 </p>
 
-Tang’s 3D weighting algorithm (Tang et al 2006 [1]) is an improved version of the classical Feldkamp-type cone-beam algorithm (Feldkamp et al 1984 [2], Wang et al 2007 [3]). This approximate yet practical algorithm is well tested on 16- and 64-slice CT scanners, offering a balanced combination of low cone-beam artifacts with good noise and spatial resolution performance. While its general formulation applies to helical cone-beam CT, it extrapolates well to the case of axial cone-beam scanning. Axial FDK-based algorithms are very popular and widely applied in clinical and preclinical applications. We include a few sample reconstruction kernels including ‘soft’, ‘standard’, and ‘bone’, which represent typical clinical reconstruction kernels. The modular design enables users to use custom kernels. Parker weighting (Parker 1982 [4]) is used for short-scan simulations
+Tang’s 3D weighting algorithm [[1]](#references) is an improved version of the classical Feldkamp-type cone-beam algorithm [[2,3]](#references). This approximate yet practical algorithm is well tested on 16- and 64-slice CT scanners, offering a balanced combination of low cone-beam artifacts with good noise and spatial resolution performance. While its general formulation applies to helical cone-beam CT, it extrapolates well to the case of axial cone-beam scanning. Axial FDK-based algorithms are very popular and widely applied in clinical and preclinical applications. We include a few sample reconstruction kernels including ‘soft’, ‘standard’, and ‘bone’, which represent typical clinical reconstruction kernels. The modular design enables users to use custom kernels. Parker weighting [[4]](#references) is used for short-scan simulations
 
 
 
@@ -31,7 +31,7 @@ Tang’s 3D weighting algorithm (Tang et al 2006 [1]) is an improved version of 
 Install XCIST using pip install gecatsim.
 
 ****How the recon code works:****
-The XCIST reconstruction code utilizes the FDK-type algorithm and supports both axial and helical scan modes. Implemented in C/C++ for enhanced performance, it can be accessed via a Python interface. In axial reconstruction, a ramp filter is applied first, followed by back projection. For helical reconstruction, the process involves fan-to-parallel rebinning of the sinogram data, followed by ramp filtering and then back projection. For further details, please refer to references shown below [5,6].
+The XCIST reconstruction code utilizes the FDK-type algorithm and supports both axial and helical scan modes. Implemented in C/C++ for enhanced performance, it can be accessed via a Python interface. In axial reconstruction, a ramp filter is applied first, followed by back projection. For helical reconstruction, the process involves fan-to-parallel rebinning of the sinogram data, followed by ramp filtering and then back projection. For further details, please refer to references shown below [[5,6]](#references).
 
 **Tunable Parameters:**
 The following parameters can be specified in XCIST to control the reconstruction process:<br>
@@ -80,7 +80,7 @@ cfg.do_Recon = 1
 recon.recon(cfg)
 
 ```
-**References:** <br>
+## References:<br>
 [1] Tang X et al 2006 "A three-dimensional-weighted cone beam filtered backprojection (CB-FBP) algorithm for image reconstruction in volumetric CT-helical scanning". Phys. Med. Biol. 51 855–74.<br>
 [2] Feldkamp L A, Davis L C and Kress J W 1984 "Practical cone-beam algorithm J. Opt. Soc. Am." A 1 612<br>
 [3] Wang G, Ye Y and Yu H 2007 "Approximate and exact cone-beam reconstruction with standard and non-standard spiral scanning". Phys. Med. Biol. 52 R1–13 <br>
