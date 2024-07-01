@@ -2,22 +2,20 @@
 
 XCIST code is a hybrid of Python and C/C++. The high-level functions that define models and control program flow are written in Python; computationally intensive operations such as the projection and backprojection operations are performed in C/C++. All code is maintained as an open-access project on this GitHub.<br>
 
-XCIST is modular to permit straightforward interchange of models, selectable through configuration files, which define and parameterize the models. Users can set parameters under different categories including imaging systems, scan protocols, phantoms, and reconstruction algorithms. <br>
-
-XCIST’s code is structured as shown in figure 3. The configuration files specify the phantom, model, simulation, and reconstruction parameters. Users can modify an existing configuration file or create a new one. Input data files are in simple text format. XCIST’s output includes projection data and images and reconstructed images. Output files are in the users’ choice of DICOM or simple binary format. <br>
+XCIST’s modular code is structured as shown in figure 3. The configuration files specify the phantom, model, simulation, and reconstruction parameters. Users can modify an existing configuration file or create a new one. Input data files are in simple text format. XCIST’s output includes projection data and images and reconstructed images. Output files are in the users’ choice of DICOM or simple binary format. <br>
 
 Figure TBD  below shows the hierarchical relationships between XCIST’s files. The main Experiment file contains references to configuration files and contains (optional) overrides to values in the configuration files. It also initiates the simulation, and can be used to loop through variable parameters, to create a record of  multiple-simulation experiments. The configuration files (CFG) contain simple data and specifications to other files, including Python functions that implement each model. Material data (Materials DAT) is used by nearly every model.<br>
 
 <p align="center" width="100%">
-<img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Recon_Hierarchical_Software_architecture.png"><br>
+    <img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Recon_Hierarchical_Software_architecture.png"><br>
 <b>Figure TBD: Software architecture</b>
 </p>
 
 
-Third-generation clinical CT scanners employ a fan-beam or cone-beam geometry with a curved detector (figure TBD, below), whereas projection x-ray systems(i.e. for radiography, diagnostic/interventional cardiology and neuroradiology, and mammography including 3D tomographic mammography), preclinical micro-CT and cone-beam CT (CBCT)scanners employ flat-panel detectors(figure 5, right). XCIST supports simulation of systems using either geometry, and reconstruction of projections from CT systems using either geometry. State-of-the-art CT scanners use multi-row detectors; the resulting cone-beam geometry requires 3D reconstruction. <br>
+Third-generation clinical CT scanners employ a fan-beam or cone-beam geometry with a curved detector (figure TBD, below), whereas projection x-ray systems(i.e. for radiography, diagnostic/interventional cardiology and neuroradiology, and mammography including 3D tomographic mammography), preclinical micro-CT and cone-beam CT (CBCT)scanners employ flat-panel detectors (figure TBD, below). XCIST supports simulation of systems using either geometry, and reconstruction of projections from CT systems using either geometry. State-of-the-art CT scanners use multi-row detectors; the resulting cone-beam geometry requires 3D reconstruction. <br>
 
 <p align="center" width="100%">
-<img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Recon_Detector_Based__Coors.png"><br>
+    <img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Recon_Detector_Based__Coors.png"><br>
 <b>Figure TBD: CatSim Detector-Based Coordinate Systems</b>
 </p>
 
