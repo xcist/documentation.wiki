@@ -1608,34 +1608,8 @@ All the modules can have a rotation around u vector, and a position offset along
 <br>
 
 
-The <code>cfg</code> variables are:<br>
 
-```
-% DEFINE PACK
-cfg.col_size = 1.0915;		                    % Detector column size or x-pitch (mm)
-cfg.row_size = 1.0915;			            % Detector row size or z-pitch (mm)
-cfg.col_cast = 0.120;			            % Reflector thickness at column direction (mm)
-cfg.row_cast = 0.120;			            % Reflector thickness at raw direction (mm)
-cfg.cols_per_pack = 8;			            % Number of detector columns per pack
-cfg.rows_per_pack = 16;			            % Number of detector rows per pack
 
-% DEFINE MODULE
-cfg.col_packs_per_mod = 2;		            % Number of column packs per module
-cfg.row_packs_per_mod = 2;		            % Number of row packs per module
-cfg.col_pack_gap = 0;			            % Inter-pack gap at column direction (mm)
-cfg.row_pack_gap = 0.12;		            % Inter-pack gap at row direction (mm) 
-
-% DEFINE DETECTOR
-cfg.mods_per_det_x = 52;                            % Number of modules per detector along X axis
-cfg.mods_per_det_z = 8;			            % Number of modules per detector along Z axis
-cfg.mod_gap_u = 0.;			            % Inter-module gap at column direction (mm)
-cfg.mod_gap_v = 0.1;			            % Inter-module gap at column direction (mm)
-cfg.col_offset = -4.25;			            % In-plane detector offset (in mm)
-cfg.mod_offset_w = zeros(1,cfg.mods_per_det_z);	    % module position offset along w vector
-cfg.mod_rotation_u = ones(1,cfg.mods_per_det_z)*0;  % module rotation around u vector
-cfg.mod_row_offset = zeros(1,cfg.mods_per_det_x);   % module position offset along row direction
-
-```
 
 # 22.	Anti-Scatter Grid
 ## 22.1	2D A-S-Grid Model
@@ -1656,17 +1630,7 @@ Suppose the grid materiel is powerful to block all the X-ray, i.e. the ideal cas
  
 
 
-The <code>cfg</code> variables:<br>
- 
-```
-cfg.callback_AntiScatterGrid = 'Grid_2D_Ideal';		% Build Anti-Scatter-Grid
-cfg.ideal_grid_width_u = 0.1;				% grid width along u direction
-cfg.ideal_grid_width_v = ones(1,16)*0.1;	 	% grid width along v direction
-```
-<br>
 
-The grid width is of the grid in one module, and the width can be individual for each grid. Currently only the ideal model is available.<br>
-<br>
 
 # 23.	Sampling
 See the <code>cfg</code> variable summary in section [36.12](#3612-oversampling-parameters).<br>
@@ -1770,45 +1734,6 @@ The following variables specify the detector performance.<br>
 
 ## 24.4	Lag<br>
 
-See the <code>cfg</code> variable summary in section [36.13.1](#36131-lag).<br>
-
-<table>
-
-<tr>
-<td><code>cfg.callback_lag</code></td>
-<td>computes lag. Default:<code>cfg.callback_lag='Detection_Lag';</code></td>
-<tr>
-
-<tr>
-<td><code>cfg.lag_constant</code></td>	
-<td>fraction of each view that is added to the next view due to lag, afterglow, or other memory effects. Use 0.0 to eliminate lag.
-</td>
-</tr>
-
-<tr>
-<td><code>cfg.lag_compute</code></td>	
-<td>boolean that specifies whether or not to include lag in the simulations
-</td>
-</tr>
-
-</table>
-
-## 24.5	Optical crosstalk<br>
-See the <code>cfg</code> variable summary in section [36.13.2](#36132-crosstalk).
-
-<table>
-<tr>
-
-<td><code>cfg.col_crosstalk_opt</code></td>	
-<td>fraction of the signal that is detected as optical cross-talk in neighboring detector columns. For example 0.05 means that each channel receives 5% of the x-rays from each of its neighboring channels. No longer used.
-<tr>
-
-<td><code>cfg.row_crosstalk_opt</code></td>	
-<td>fraction of the signal that is detected as optical cross-talk in neighboring detector rows.
-
-</tr>
-
-</table>
 
 ## 24.6	Accurate Detection Model<br>
 
@@ -1821,19 +1746,7 @@ We have developed a hybrid method that accurately models the X-ray detection pro
 
 The callback is <code>'Detection_Accurate_1D'</code><br>
 
-The <code>cfg</code> variables are<br>
-
-``` 
-cfg.detector_material = 'lumex';		                   % Detector conversion material
-cfg.detector_depth = 2.8;			                   % Depth of the conversion layer (mm)
-cfg.cast_material = 'cast';			                   % Cast reflector material
-cfg.lce_filename = 'LCE_sample.txt';	                           % Filename of light collection efficiency table to use
-cfg.detector_layers = 50;			                   % Number of conversion sublayers
-cfg.detector_depth_step = cfg.detector_depth/cfg.detector_layers;  % Depth of conversion sublayer to calculate position-dependente absorption and gain
-cfg.light_yield = 60;				                   % Conversion factor for absorbed x-ray energy to light photons, in photons/keV
-cfg.callback_lce_table = 'LCE_Table_Get';	                   % Light collection efficiency table reader callback
-cfg.pd_qe = 0.8;					           % Quantum efficiency of Si photodiodes
-cfg.include_PXT = 0;				                   % include detection efficiency and parallax cross-talk
+		                   % include detection efficiency and parallax cross-talk
 
 ```
 # 25.	DAS<br>
@@ -2198,224 +2111,6 @@ In the following tables, <b>Severity Level (SL)</b> indicates how important it i
 2 - A warning message is produced, since this value is usually specified in the configuration file.<br>
 3 - An error message is produced, since this value must be specified in the configuration file.
 </ul>
-
-
-
-## 36.1 Console output<br>
-<b>See section [9.2](#92level-2-configuring-a-catsim-simulation)</b>
-
-<code>
-<table>
-<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
-<tr><td>cfg.verbose_default</td><td></td><td>0</td><td>0</td></tr>
-<tr><td>cfg.verbose_main</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-<tr><td>cfg.verbose_loop</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-<tr><td>cfg.verbose_materials</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-<tr><td>cfg.verbose_source</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-<tr><td>cfg.verbose_spectrum</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-<tr><td>cfg.verbose_bowtie</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-<tr><td>cfg.verbose_filter</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-<tr><td>cfg.verbose_phantom</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-<tr><td>cfg.verbose_detector</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-<tr><td>cfg.verbose_gantry</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-<tr><td>cfg.verbose_projector</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-<tr><td>cfg.verbose_detection</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-<tr><td>cfg.verbose_recon</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-<tr><td>cfg.verbose_MC</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-<tr><td>cfg.verbose_dose</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-<tr><td>cfg.verbose_scatter</td><td></td><td>cfg.verbose_default</td><td>0</td></tr>
-
-</table>
-
-</code>
-
-
-## 36.2	Simulation mode and name<br>
-<b>See section [10](#10simulation-modes--output).</b>
-
-<code>
-<table>
-<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
-<tr><td>cfg.results_basename</td><td></td><td>'myfilename'</td><td>2</td></tr>
-<tr><td>cfg.this_is_an_airscan</td><td></td><td>0</td><td>0</td></tr>
-<tr><td>cfg.this_is_an_offsetscan</td><td></td><td>0</td><td>0</td></tr>
-<tr><td>cfg.compute_airscan</td><td></td><td>1</td><td>1</td></tr>
-<tr><td>cfg.compute_offsetscan</td><td></td><td>1</td><td>1</td></tr>
-<tr><td>cfg.convert_to_prep</td><td></td><td>1</td><td>1</td></tr>
-<tr><td>cfg.split_files_per_view</td><td></td><td>0</td><td>1</td></tr>
-
-
-</table>
-
-</code>
-
-
-
-## 36.3 Projector<br>
-<b>See section [11](#11projector).</b>
-
-<code>
-<table>
-<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
-<tr><td>cfg.callback_projector</td>
-<td>'C_Projector_Analytic'
-'C_Projector_NCAT'
-'C_Projector_Polygon'
-'C_Projector_Voxelized'</td><td>'C_Projector_Analytic’</td><td>1</td></tr>
-
-<tr><td>cfg.callback_setMaterial</td><td>'C_Materials_Analytic_Set'
-'C_Materials_NCAT_Set'
-'C_Materials_Polygonal_Set'
-'C_Materials_Voxelized_Set'</td>
-
-<td>if cfg.callback_projector=='C_Projector_Analytic'
-&nbsp;&nbsp;&nbsp;&nbsp;'C_Materials_Analytic_Set'
-if cfg.callback_projector=='C_Projector_NCAT'
-&nbsp;&nbsp;&nbsp;&nbsp;'C_Materials_NCAT_Set'
-if cfg.callback_projector=='C_Projector_Polygon'
-&nbsp;&nbsp;&nbsp;&nbsp;'C_Materials_Polygonal_Set'
-if cfg.callback_projector=='C_Projector_Voxelized'
-&nbsp;&nbsp;&nbsp;&nbsp;'C_Materials_Voxelized_Set'</td><td>0</td></tr>
-
-<tr><td>cfg.callback_setSource</td>
-<td>'C_Source_Analytic_Set'
-'C_Source_NCAT'
-'C_Source_Voxelized'</td>
-<td>if cfg.callback_projector=='C_Projector_Analytic
-&nbsp;&nbsp;&nbsp;&nbsp;'C_Source_Analytic_Set'
-if cfg.callback_projector=='C_Projector_NCAT'
-|| cfg.callback_projector=='C_Projector_Polygon'
-&nbsp;&nbsp;&nbsp;&nbsp;'C_Source_NCAT_Set'
-if cfg.callback_projector=='C_Projector_Voxelized'
-&nbsp;&nbsp;&nbsp;&nbsp;'C_Source_Voxelized_Set'</td><td>0</td></tr>
-
-<tr><td>cfg.callback_setDetector</td>
-<td>'C_Detector Analytic_Set'
-'C_Detector_NCAT_Set'
-'C_Detector_Voxelized_Set '</td>
-<td>if cfg.callback_projector=='C_Projector_Analytic'
-&nbsp;&nbsp;&nbsp;&nbsp;'C_Detector_Voxelized_Set'
-if cfg.callback_projector=='C_Projector_NCAT'
-|| cfg.callback_projector=='C_Projector_Polygon'
-&nbsp;&nbsp;&nbsp;&nbsp;'C_Detector_NCAT_Set' 
-if cfg.callback_projector=='C_Projector_Voxelized'
-&nbsp;&nbsp;&nbsp;&nbsp;'C_Detector_Voxelized_Set'</td><td>0</td></tr>
-
-<tr><td>cfg.n_threads</td><td></td><td>1</td><td>2</td></tr>
-<tr><td>cfg.detector_bounding_box_strategy</td><td></td><td>2</td><td>1</td></tr>
-<tr><td>cfg. enough_memory_for_voxelized_phantom</td><td>logical</td><td>1</td><td>1</td></tr>
-
-</table>
-
-</code>
-
-
-## 36.4 Geometry and Detector
-<b>See sections [12](#12gantry-geometry) and [21](#21detector-and-detector-modules).</b>
-
-<code>
-<table>
-<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
-<tr><td>cfg.sid</td><td></td><td>541</td><td>2</td></tr>
-
-<tr><td>cfg.sdd</td>
-<td></td><td>if isfield(cfg,'did')
-&nbsp;&nbsp;&nbsp;&nbsp;cfg.sid+cfg.did
-else
-&nbsp;&nbsp;&nbsp;&nbsp;949</td>
-<td>2</td></tr>
-
-<tr><td>cfg.did</td><td></td><td>cfg.sdd-cfg.sid</td><td>2</td></tr>
-<tr><td>cfg.callback_detector</td><td></td><td>'Detector_ThirdgenCurved'</td><td>2</td></tr>
-<tr><td>cfg.cols_per_mod</td><td></td><td>16</td><td>2</td></tr>
-<tr><td>cfg.rows_per_mod</td><td></td><td>1</td><td>2</td></tr>
-<tr><td>cfg.col_offset</td><td></td><td>0</td><td>2</td></tr>
-<tr><td>cfg.row_offset</td><td></td><td>0</td><td>1</td></tr>
-<tr><td>cfg.col_size</td><td></td><td>1.0239</td><td>2</td></tr>
-<tr><td>cfg.row_size</td><td></td><td>1.0915</td><td>2</td></tr>
-<tr><td>cfg.col_fillfraction</td><td></td><td>1</td><td>2</td></tr>
-<tr><td>cfg.row_fillfraction</td><td></td><td>1</td><td>2</td></tr>
-<tr><td>cfg.row_count</td><td></td><td>cfg.rows_per_mod</td><td>1</td></tr>
-<tr><td>cfg.col_count</td><td></td><td>888</td><td>2</td></tr>
-<tr><td>cfg.col_center</td><td></td><td>(1+cfg.col_count)/2.0-cfg.col_offset</td><td>0</td></tr>
-<tr><td>cfg.row_center</td><td></td><td>(1+cfg.row_count)/2.0-cfg.row_offset</td><td>0</td></tr>
-<tr><td>cfg.total_n_cells</td><td></td><td>cfg.col_count*cfg.row_count</td><td>0</td></tr>
-
-</table>
-
-</code>
-
-## 36.5 Scan protocol
-<b>See section [13](#13scan-protocol).</b>
-
-<code>
-<table>
-<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
-<tr><td>cfg.callback_gantry</td><td></td><td>'Gantry_Helical'</td><td>1</td></tr>
-<tr><td>cfg.views_per_rotation</td><td></td><td>984</td><td>2</td></tr>
-<tr><td>cfg.mA</td><td></td><td>500</td><td>2</td></tr>
-<tr><td>cfg.disable_xray_noise</td><td>logical</td><td>0</td><td>1</td></tr>
-<tr><td>cfg.seed</td><td></td><td>[ ]</td><td>1</td></tr>
-<tr><td>cfg.callback_mA_modulation</td><td></td><td>[ ]</td><td>1</td></tr>
-<tr><td>cfg.mA_modulation</td><td></td><td>0</td><td>1</td></tr>
-<tr><td>cfg.rotation_period</td><td></td><td>0.35</td><td>2</td></tr>
-<tr><td>cfg.start_time</td><td></td><td>0</td><td>1</td></tr>
-<tr><td>cfg.start_z</td><td></td><td>0</td><td>2</td></tr>
-<tr><td>cfg.table_speed</td><td></td><td>0</td><td>2</td></tr>
-<tr><td>cfg.total_n_views</td><td></td>
-<td>if isfield(cfg,'n_rotations')
-cfg.n_rotations*cfg.views_per_rotation
-else
-cfg.views_per_rotation
-</td><td>2</td></tr>
-<tr><td>cfg.n_rotations</td><td></td><td>cfg.total_n_views/float(cfg.views_per_rotation)</td><td>2</td></tr>
-<tr><td>cfg.tilt_angle</td><td></td><td>0</td><td>1</td></tr>
-<tr><td>cfg.start_angle</td><td></td><td>0</td><td>1</td></tr>
-<tr><td>cfg.rotation_direction</td><td>1, -1</td><td>1</td><td>1</td></tr>
-<tr><td>cfg.start_view</td><td></td><td>1</td><td>1</td></tr>
-<tr><td>cfg.stop_view</td><td></td><td>cfg.total_n_views</td><td>1</td></tr>
-<tr><td>cfg.start_view</td><td></td><td>max([cfg.start_view,1])</td><td></td></tr>
-<tr><td>cfg.stop_view</td><td></td><td>min([cfg.stop_view,cfg.total_n_views]</td><td></td></tr>
-<tr><td>cfg.airscan_total_n_views</td><td></td><td>1</td><td>1</td></tr>
-<tr><td>cfg.offsetscan_total_n_views</td><td></td><td>1</td><td>1</td></tr>
-<tr><td>cfg.continue_incomplete_simulation</td><td>logical</td><td>0</td><td>0</td></tr>
-<tr><td>prepfile</td><td></td><td>if (cfg.continue_incomplete_simulation)<br>[cfg.results_basename,'.prep']</td><td></td></tr>
-
-
-</table>
-
-</code>
-
-
-## 36.6 Source & focal spot dimensions
-<b>See section [14](#14x-ray-source-and-focal-spot).</b>
-
-<code>
-<table>
-<tr><td><b>Variable name</b></td><td><b>Supported values</b></td><td><b>Default value</b></td><td><b>SL</b></td></tr>
-<tr><td>cfg.callback_source</td>
-<td>'Source_Uniform'
-'Source_Gaussian'
-'Source_Performix'</td><td>'Source_Uniform'</td><td>2</td></tr>
-
-
-<tr><td>cfg.target_angle</td><td></td><td>7</td><td>2</td></tr>
-<tr><td>cfg.fs_width</td><td></td><td>1</td><td>2</td></tr>
-<tr><td>cfg.fs_thermal_length</td><td></td>
-<td>if isfield(cfg,'fs_length')
-&nbsp;&nbsp;&nbsp;&nbsp;abs(-cfg.fs_length/sin(cfg.target_angle*pi/180)
-else
-&nbsp;&nbsp;&nbsp;&nbsp;8</td><td>2</td></tr>
-
-
-
-<tr><td>cfg.fs_length</td><td></td><td>cfg.fs_thermal_length*sin(cfg.target_angle*pi/180)</td><td>2</td></tr>
-<tr><td>cfg.recompute_source</td><td>logical</td><td>0</td><td>1</td></tr>
-
-
-</table>
-
-</code>
 
 
 
