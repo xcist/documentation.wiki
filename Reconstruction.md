@@ -44,17 +44,17 @@ The XCIST reconstruction code utilizes the FDK-type algorithm and supports both 
 **Tunable Parameters:**
 The following parameters can be specified in XCIST to control the reconstruction process:<br>
 ```
-recon.fov = 400.0                       # diameter of the reconstruction field-of-view (in mm)
-recon.imageSize = 512                   # number of column/row pixels to be reconstructed (currently only square is supported)
-recon.sliceCount = 1                    # number of slices to reconstruct
-recon.sliceThickness = 0.625            # reconstruction slice thickness AND inter-slice interval (in mm)
+recon.fov                               # diameter of the reconstruction field-of-view (in mm)
+recon.imageSize                         # number of column/row pixels to be reconstructed (currently only square is supported)
+recon.sliceCount                        # number of slices to reconstruct
+recon.sliceThickness                    # reconstruction slice thickness AND inter-slice interval (in mm)
 recon.centerOffset = [0.0, 0.0, 0.0]    # reconstruction offset relative to center of rotation (in mm)
 recon.reconType = 'fdk_equiAngle'       # Name of the recon function to call, can be fdk_equiAngle for axial scan or helical_equiAngle for helical scan
 recon.kernelType = 'standard'           # reconstruction kernels. 'R-L' for the Ramachandran-Lakshminarayanan (R-L) filter, rectangular window function,'S-L' for the Shepp-Logan (S-L) filter, sinc window function, 'soft', 'standard', 'bone' for kernels similar to those on clinical scanners
 recon.startAngle = 0                    # in degrees; 0 is with the X-ray source at the top
 recon.unit = 'HU'                       # unit of recon images, can be '/mm', '/cm', or 'HU'
-recon.mu = 0.02                         # mu in /mm to convert recon to HU; typically around 0.02/mm
-recon.huOffset = -1000                  # unit is HU, -1000 HU by definition but sometimes something else is preferable
+recon.mu                                # mu in /mm to convert recon to HU; typically around 0.02/mm
+recon.huOffset                          # unit is HU, -1000 HU by definition but sometimes something else is preferable
 recon.printReconParameters = False      # Flag to print the recon parameters
 recon.saveImageVolume = True            # Flag to save all recon slices as one big file
 recon.saveSingleImages = False          # Flag to save recon results as individual images
