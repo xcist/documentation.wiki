@@ -14,7 +14,14 @@
 ## Acknowledgements
 The X-ray-based cancer imaging simulation toolkit (XCIST) project is supported by the National Cancer Institute of the National Institutes of Health under Award Number U01CA231860 (ITCR grant).
 
-This toolkit includes software developed by Members of the Geant4 Collaboration ( http://cern.ch/geant4 ). Specifically it builds on the X-ray attenuation cross-sections produced by Geant4.
+This toolkit includes material files and software developed by Members of the Geant4 Collaboration ( http://cern.ch/geant4 ). Specifically, it builds on the X-ray attenuation cross-sections produced by Geant4
+
+CatSim includes spectra produced using XSPECT (http://www.engin.umich.edu/class/ners580/ners-bioe_580/index580.html).
+
+
+## About Us
+CatSim was developed by Samit Basu, Jed Pack and Bruno De Man at the CT and X-ray Laboratory in GE Global Research (Niskayuna, NY). Many other people at GE Global Research, GE Healthcare and collaborating academic institutions contributed by means of code, feedback, and validation experiments. A generic version of CatSim (excluding project-specific data files) is shared with academic collaborators under a license agreement.
+
 
 ## What is XCIST? What is CatSim?
 The open-source XCIST project for X-ray-based cancer imaging aims to develop a simulation tool (CatSim) for accurate simulation of the X-ray and CT imaging process, including state-of-the-art CT reconstruction algorithms, detailed and realistic digital representations of patients (“phantoms”) with and without realistic tumors, and a dose estimation tool. More details in our publication: https://doi.org/10.1088/1361-6560/ac9174
