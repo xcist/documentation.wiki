@@ -1,5 +1,6 @@
 ## Welcome to the XCIST Wiki! 
 * [Acknowledgements](https://github.com/xcist/documentation/wiki#Acknowledgements)
+* [About Us](https://github.com/xcist/documentation/wiki#About-Us)
 * [Software license](https://github.com/xcist/main/blob/master/license/LICENSE)
 * [What is XCIST? What is CatSim?](https://github.com/xcist/documentation/wiki#what-is-xcist-what-is-catsim)
 * [Software release note](Release-Note)
@@ -14,7 +15,7 @@
 ## Acknowledgements
 The X-ray-based cancer imaging simulation toolkit (XCIST) project is supported by the National Cancer Institute of the National Institutes of Health under Award Number U01CA231860 (ITCR grant).
 
-This toolkit includes material files and software developed by Members of the Geant4 Collaboration ( http://cern.ch/geant4 ). Specifically, it builds on the X-ray attenuation cross-sections produced by Geant4
+This toolkit includes material files and software developed by Members of the Geant4 Collaboration ( http://cern.ch/geant4 ). Specifically, it builds on the X-ray attenuation cross-sections produced by Geant4.
 
 CatSim includes spectra produced using XSPECT (http://www.engin.umich.edu/class/ners580/ners-bioe_580/index580.html).
 
