@@ -8,12 +8,13 @@ Rather than a cryptic reminder to yourself, take a minute to write enough inform
 If you’re editing code, don’t copy it and comment it out, then revise. We have a revision-control system and we can always recover older versions. Commented-out code can be confusing and distracting, especially as it accumulates over time.<br>
 
 <li>Code replication<br>
-It’s a wide standard in programming to avoid replicating the same or similar functionality in multiple places (copy-paste programming). Much replicated m-code was reduced in CatSim 5.2. Please attempt to:</ol>
+It’s a wide standard in programming to avoid replicating the same or similar functionality in multiple places (copy-paste programming). Much replicated m-code was reduced in CatSim 5.2. Please attempt to:<br>
+
+\- <u>Avoid replicating code</u><br>
+\- If you need functionality that already exists as part of another function,
 
 
-- <u>Avoid replicating code</u><br>
-- If you need functionality that already exists as part of another function,
-<ol type='1'>
+<ol type="1">
     <li>Create a new function (use the naming conventions below).
     <li>Move the code you need into your new function.
     <li>Call the new function from the original place that you moved the code from.
@@ -30,14 +31,16 @@ It’s a wide standard in programming to avoid replicating the same or similar f
 </ol>
 </ul>
 
-D.     Whitespace in code<br>
-<ul>
+<br>
+
+<li>Whitespace in code<br>
+
 Leave space before and after<br>
 \= signs<br>
 \+ and – operators<br>
 comparison operators (e.g. ~=)<br>
 “dot” matrix operators (e.g. ./)<br>
-\: characters (array range delimiters) <br>
+: characters (array range delimiters) <br>
 
 Leave space after commas in argument lists (as if writing a sentence).<br>
 
