@@ -98,18 +98,21 @@ There are a few different types of functions found in CatSim code:
 
 In pre-5.2 versions, as one reviewed the code, it wasn’t obvious which type of function was being called, or what aspect of the model was being affected by the function call. Therefore, we have initiated the following standards. Many m-files have been re-named to conform to this.<br>
 
--	<b><u>Built-in Matlab functions</u></b><br>
+<ul>
+<li><b><u>Built-in Matlab functions</u></b><br>
 Named by Matlab, typically using all lower case.
--	<b><u>Catsim’s Matlab functions</u></b><br>
-Begin words with upper case character
-Names begin with component of model that is affected.
-Then, type of projector is identified.
-Then, action is identified.
+<li><b><u>Catsim’s Matlab functions</u></b><br>
+Begin words with upper case character<br>
+Names begin with component of model that is affected.<br>
+Then, type of projector is identified.<br>
+Then, action is identified.<br>
 Example: <b>Phantom_Analytic_BoundObjects.m</b>
--	<b><u>Catsim’s Matlab functions that are “wrappers” for calls to C functions</u></b><br>
-Names begin with C_.
+<li><b><u>Catsim’s Matlab functions that are “wrappers” for calls to C functions</u></b><br>
+Names begin with C_.<br>
 Then, conform to rules for other CatSim Matlab functions. 
 Example: C_Phantom_Analytic_SetBoundary.m
--	<b><u>C functions</u></b><br>
-These are not always consistently or clearly named, but have not been changed.
+<li><b><u>C functions</u></b><br>
+These are not always consistently or clearly named, but have not been changed.<br>
 All C functions should be called from a clearly named “wrapper” function.
+
+</ul>
