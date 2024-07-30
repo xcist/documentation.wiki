@@ -6,34 +6,30 @@ Rather than a cryptic reminder to yourself, take a minute to write enough inform
 Dead code
 <li> If you’re editing code, don’t copy it and comment it out, then revise. We have a revision-control system and we can always recover older versions. Commented-out code can be confusing and distracting, especially as it accumulates over time.
 <li> Code replication
-It’s a wide standard in programming to avoid replicating the same or similar functionality in multiple places (copy-paste programming). Much replicated m-code was reduced in CatSim 5.2. Please attempt to:<br>
+It’s a wide standard in programming to avoid replicating the same or similar functionality in multiple places (copy-paste programming). Much replicated m-code was reduced in CatSim 5.2. Please attempt to:</ol>
 
 <br>
 - <u>Avoid replicating code</u><br>
-- If you need functionality that already exists as part of another function,<br>
-<br>
-
-
+- If you need functionality that already exists as part of another function,
 <ol type='1'>
     <li>Create a new function (use the naming conventions below).
     <li>Move the code you need into your new function.
     <li>Call the new function from the original place that you moved the code from.
     <li>Test the original application for identical functionality with your new function.
     <li>Implement your new code with a call to your new function.
-<br>
+</ol>
 
 
-
--If you need functionality that is very similar to what already exists in another function,<br>
-
+\- If you need functionality that is very similar to what already exists in another function,
 <ol type='1'>
- <li>Do the above.
- <li>Add your variation to the new function, perhaps with an argument or with a “cfg” variable.
- <li>Test the original application for identical functionality with your new function (with variation disabled).
- <li>Implement your new code with a call your new function, with your variation enabled.<br>
+    <li>Do the above.
+    <li>Add your variation to the new function, perhaps with an argument or with a “cfg” variable.
+    <li>Test the original application for identical functionality with your new function (with variation disabled).
+    <li>Implement your new code with a call your new function, with your variation enabled.<br>
+</ol>
 
-<br>
-<li>Whitespace in code<br>
+<ol start="D">
+<li>Whitespace in code</li><br>
 
 
 
