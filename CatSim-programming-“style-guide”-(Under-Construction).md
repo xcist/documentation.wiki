@@ -28,31 +28,42 @@ It’s a wide standard in programming to avoid replicating the same or similar f
     <li>Implement your new code with a call your new function, with your variation enabled.<br>
 </ol>
 
-<ol start="D">
-<li>Whitespace in code</li><br>
+
+D.     Whitespace in code<br>
 
 
+Young people: old eyes have a hard time enough time already. Please give us a break. <br>
 
-Young people: old eyes have a hard time enough time already. Please give us a break. 
-Leave space before and after
-= signs
-+ and – operators
-comparison operators (e.g. ~=)
-“dot” matrix operators (e.g. ./)
-: characters (array range delimiters) 
-Leave space after commas in argument lists (as if writing a sentence).
-Some people like not to leave spaces around * and / operators, because this serves as a reminder of order of precedence – this is ok. Similarly, sometimes it’s clearer to not leave spaces around a delimiter. The idea is to make it easy to read, and easy to see the sequence of operations.
-Example:
-alphas=(double(1:n_modules)-double(n_modules+1)/2.0)*dalpha+offset
-is hard on old eyes. This is better:
-alphas = (double(1:n_modules) - double(n_modules+1)/2.0)*dalpha + offset;
+Leave space before and after<br>
+\= signs<br>
+\+ and – operators<br>
+comparison operators (e.g. ~=)<br>
+“dot” matrix operators (e.g. ./)<br>
+\: characters (array range delimiters) <br>
+
+Leave space after commas in argument lists (as if writing a sentence).<br>
+
+<i>Some people like <u>not</u> to leave spaces around * and / operators, because this serves as a reminder of order of precedence – this is ok. Similarly, sometimes it’s clearer to <u>not</u> leave spaces around a delimiter. The idea is to make it easy to read, and easy to see the sequence of operations.</i><br>
+
+Example:<br>
+
+<code> alphas=(double(1:n_modules)-double(n_modules+1)/2.0)*dalpha+offset</code>
+
+is hard on old eyes. This is better:<br>
+
+<code>alphas = (double(1:n_modules) - double(n_modules+1)/2.0)*dalpha + offset; </code>
+
 E.	Variable names
 In general, it’s better to use verbose names – this can improve readability and document functionality. A common practice is to use simple but unique names when developing (e.g. a1 or xx), then use search-and-replace to document your code with verbose names. Using a too-simple name like i makes it harder to replace with a more meaningful name.
-There are a number of commonly-used structures, structure fields, and values for fields in these structures. The names of these structures, and fields of these, are typically all lower case, with underscores between words. However, there is some inconsistency, as sometimes field names use upper case characters; these were all left unchanged. These include:
-cfg		contains many configuration parameters for the simulation
-src		contains source information
-spec	contains spectrum information
-det		contains detector information
+There are a number of commonly-used structures, structure fields, and values for fields in these structures. The names of these structures, and fields of these, are typically all lower case, with underscores between words. However, there is some inconsistency, as sometimes field names use upper case characters; these were all left unchanged. These include:<br>
+
+ 
+> cfg		contains many configuration parameters for the simulation<br>
+> src		contains source information<br>
+> spec	contains spectrum information<br>
+> det		contains detector information<br>
+
+
 Examples of structure field names (existing names kept)
 cfg.callback_flux
 src.corners
