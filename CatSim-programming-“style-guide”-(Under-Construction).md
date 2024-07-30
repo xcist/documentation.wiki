@@ -2,12 +2,15 @@ CatSim was originally developed in a somewhat ad hoc manner, without any formal 
 
 <ol type="A">
 <li>Comments<br>
+
 Rather than a cryptic reminder to yourself, take a minute to write enough information that someone other than you will understand your point.<br>
 
 <li>Dead code<br>
-If you’re editing code, don’t copy it and comment it out, then revise. We have a revision-control system and we can always recover older versions. Commented-out code can be confusing and distracting, especially as it accumulates over time.<br>
+
+If you’re editing code, <u>don’t</u> copy it and comment it out, then revise. We have a revision-control system and we can always recover older versions. Commented-out code can be confusing and distracting, especially as it accumulates over time.<br>
 
 <li>Code replication<br>
+
 It’s a wide standard in programming to avoid replicating the same or similar functionality in multiple places (copy-paste programming). Much replicated m-code was reduced in CatSim 5.2. Please attempt to:<br>
 
 \- <u>Avoid replicating code</u><br>
@@ -83,12 +86,15 @@ To set other variables apart from these, we’ve named many variables using the 
 
 
 
-<li> Function names
+<li> Function names<br>
+
 There are a few different types of functions found in CatSim code:
--	Built-in Matlab functions
--	Catsim’s Matlab functions
--	Catsim’s Matlab functions that are “wrappers” for calls to C functions
--	C functions (compiled and part of CatSim’s run-time library)<br>
+<ul>
+<li>Built-in Matlab functions
+<li>Catsim’s Matlab functions
+<li>Catsim’s Matlab functions that are “wrappers” for calls to C functions
+<li>C functions (compiled and part of CatSim’s run-time library)<br>
+</ul>
 
 In pre-5.2 versions, as one reviewed the code, it wasn’t obvious which type of function was being called, or what aspect of the model was being affected by the function call. Therefore, we have initiated the following standards. Many m-files have been re-named to conform to this.<br>
 
