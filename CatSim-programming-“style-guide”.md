@@ -6,11 +6,12 @@ Rather than a cryptic reminder to yourself, take a minute to write enough inform
 Dead code
 <li> If you’re editing code, don’t copy it and comment it out, then revise. We have a revision-control system and we can always recover older versions. Commented-out code can be confusing and distracting, especially as it accumulates over time.
 <li> Code replication
-It’s a wide standard in programming to avoid replicating the same or similar functionality in multiple places (copy-paste programming). Much replicated m-code was reduced in CatSim 5.2. Please attempt to:</br>
+It’s a wide standard in programming to avoid replicating the same or similar functionality in multiple places (copy-paste programming). Much replicated m-code was reduced in CatSim 5.2. Please attempt to:<br>
 
 <br>
-* <u>Avoid replicating code</u></br>
-* If you need functionality that already exists as part of another function,</br>
+- <u>Avoid replicating code</u><br>
+- If you need functionality that already exists as part of another function,<br>
+<br>
 
 
 <ol type='1'>
@@ -19,17 +20,21 @@ It’s a wide standard in programming to avoid replicating the same or similar f
     <li>Call the new function from the original place that you moved the code from.
     <li>Test the original application for identical functionality with your new function.
     <li>Implement your new code with a call to your new function.
-</ol>
+<br>
 
--	If you need functionality that is very similar to what already exists in another function,<br>
-1. Do the above.
-1. Add your variation to the new function, perhaps with an argument or with a “cfg” variable.
-1. Test the original application for identical functionality with your new function (with variation disabled).
-1. Implement your new code with a call your new function, with your variation enabled.<br>
 
-<ol type="D">
+
+-If you need functionality that is very similar to what already exists in another function,<br>
+
+<ol type='1'>
+ <li>Do the above.
+ <li>Add your variation to the new function, perhaps with an argument or with a “cfg” variable.
+ <li>Test the original application for identical functionality with your new function (with variation disabled).
+ <li>Implement your new code with a call your new function, with your variation enabled.<br>
+
+<br>
 <li>Whitespace in code<br>
-</ol>
+
 
 
 Young people: old eyes have a hard time enough time already. Please give us a break. 
