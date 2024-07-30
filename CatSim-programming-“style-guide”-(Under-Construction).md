@@ -54,44 +54,49 @@ is hard on old eyes. This is better:<br>
 <code>alphas = (double(1:n_modules) - double(n_modules+1)/2.0)*dalpha + offset; </code>
 
 E.	Variable names
-In general, it’s better to use verbose names – this can improve readability and document functionality. A common practice is to use simple but unique names when developing (e.g. a1 or xx), then use search-and-replace to document your code with verbose names. Using a too-simple name like i makes it harder to replace with a more meaningful name.
+In general, it’s better to use verbose names – this can improve readability and document functionality. A common practice is to use simple but unique names when developing (e.g. a1 or xx), then use search-and-replace to document your code with verbose names. Using a too-simple name like i makes it harder to replace with a more meaningful name.<br>
+
 There are a number of commonly-used structures, structure fields, and values for fields in these structures. The names of these structures, and fields of these, are typically all lower case, with underscores between words. However, there is some inconsistency, as sometimes field names use upper case characters; these were all left unchanged. These include:<br>
 
- 
-> cfg		contains many configuration parameters for the simulation<br>
-> src		contains source information<br>
-> spec	contains spectrum information<br>
-> det		contains detector information<br>
+`cfg`       contains many configuration parameters for the simulation<br>
+`src`		contains source information<br>
+`spec`	        contains spectrum information<br>
+`det`		contains detector information<br>
 
+Examples of structure field names (existing names kept)<br>
 
-Examples of structure field names (existing names kept)
-cfg.callback_flux
-src.corners
-det.modcoords
-spec.Evec
-To set other variables apart from these, we’ve named many variables using the convention that all words begin with upper case, and underscores are used only occasionally. Examples of other variable names:
-ViewNumber
-SourceRotation
-NumberOfMaterials
+`cfg.callback_flux`<br>
+`src.corners`<br>
+`det.modcoords`<br>
+`spec.Evec`<br>
+
+To set other variables apart from these, we’ve named many variables using the convention that all words begin with upper case, and underscores are used only occasionally. Examples of other variable names:<br>
+
+`ViewNumber`<br>
+`SourceRotation`<br>
+`NumberOfMaterials`<br>
+
 F.	Function names
 There are a few different types of functions found in CatSim code:
 -	Built-in Matlab functions
 -	Catsim’s Matlab functions
 -	Catsim’s Matlab functions that are “wrappers” for calls to C functions
--	C functions (compiled and part of CatSim’s run-time library)
-In pre-5.2 versions, as one reviewed the code, it wasn’t obvious which type of function was being called, or what aspect of the model was being affected by the function call. Therefore, we have initiated the following standards. Many m-files have been re-named to conform to this.
--	Built-in Matlab functions
+-	C functions (compiled and part of CatSim’s run-time library)<br>
+
+In pre-5.2 versions, as one reviewed the code, it wasn’t obvious which type of function was being called, or what aspect of the model was being affected by the function call. Therefore, we have initiated the following standards. Many m-files have been re-named to conform to this.<br>
+
+-	<b>Built-in Matlab functions</b><br>
 Named by Matlab, typically using all lower case.
--	Catsim’s Matlab functions
+-	<b>Catsim’s Matlab functions</b>
 Begin words with upper case character
 Names begin with component of model that is affected.
 Then, type of projector is identified.
 Then, action is identified.
-Example: Phantom_Analytic_BoundObjects.m
--	Catsim’s Matlab functions that are “wrappers” for calls to C functions
+Example: <b>Phantom_Analytic_BoundObjects.m</b>
+-	<b>Catsim’s Matlab functions that are “wrappers” for calls to C functions</b>
 Names begin with C_.
 Then, conform to rules for other CatSim Matlab functions. 
 Example: C_Phantom_Analytic_SetBoundary.m
--	C functions
+-	<b>C functions</b>
 These are not always consistently or clearly named, but have not been changed.
 All C functions should be called from a clearly named “wrapper” function.
