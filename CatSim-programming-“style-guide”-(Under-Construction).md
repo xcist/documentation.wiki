@@ -54,11 +54,11 @@ is hard on old eyes. This is better:<br>
 
 <code>alphas = (double(1:n_modules) - double(n_modules+1)/2.0)*dalpha + offset; </code>
 
-</ul>
 
-E.	Variable names<br>
 
-<ul>
+<li> Variable names<br>
+
+
 In general, it’s better to use verbose names – this can improve readability and document functionality. A common practice is to use simple but unique names when developing (e.g. a1 or xx), then use search-and-replace to document your code with verbose names. Using a too-simple name like i makes it harder to replace with a more meaningful name.<br>
 
 There are a number of commonly-used structures, structure fields, and values for fields in these structures. The names of these structures, and fields of these, are typically all lower case, with underscores between words. However, there is some inconsistency, as sometimes field names use upper case characters; these were all left unchanged. These include:<br>
@@ -81,9 +81,9 @@ To set other variables apart from these, we’ve named many variables using the 
 `SourceRotation`<br>
 `NumberOfMaterials`<br>
 
-</ul>
 
-F.	Function names
+
+<li> Function names
 There are a few different types of functions found in CatSim code:
 -	Built-in Matlab functions
 -	Catsim’s Matlab functions
