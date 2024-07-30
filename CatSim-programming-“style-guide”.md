@@ -91,8 +91,8 @@ To set other variables apart from these, we’ve named many variables using the 
 There are a few different types of functions found in CatSim code:
 <ul>
 <li>Built-in Matlab functions
-<li>Catsim’s Matlab functions
-<li>Catsim’s Matlab functions that are “wrappers” for calls to C functions
+<li>CatSim's Matlab functions
+<li>CatSim’s Matlab functions that are “wrappers” for calls to C functions
 <li>C functions (compiled and part of CatSim’s run-time library)<br>
 </ul>
 
@@ -101,13 +101,13 @@ In pre-5.2 versions, as one reviewed the code, it wasn’t obvious which type of
 <ul>
 <li><b><u>Built-in Matlab functions</u></b><br>
 Named by Matlab, typically using all lower case.
-<li><b><u>Catsim’s Matlab functions</u></b><br>
+<li><b><u>CatSim’s Matlab functions</u></b><br>
 Begin words with upper case character<br>
 Names begin with component of model that is affected.<br>
 Then, type of projector is identified.<br>
 Then, action is identified.<br>
 Example: <b>Phantom_Analytic_BoundObjects.m</b>
-<li><b><u>Catsim’s Matlab functions that are “wrappers” for calls to C functions</u></b><br>
+<li><b><u>CatSim’s Matlab functions that are “wrappers” for calls to C functions</u></b><br>
 Names begin with C_.<br>
 Then, conform to rules for other CatSim Matlab functions. 
 Example: C_Phantom_Analytic_SetBoundary.m
