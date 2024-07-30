@@ -1,14 +1,16 @@
 CatSim was originally developed in a somewhat ad hoc manner, without any formal attempt at consistency in programming style. Clearly, there are many different and entirely valid styles. However, to make it easier to understand and revise the code, an initiative was taken with version 5.1 to improve consistency in programming style. Please attempt to conform to the following.<br>
 
 <ol type="A">
-<li> Comments
-Rather than a cryptic reminder to yourself, take a minute to write enough information that someone other than you will understand your point.
-Dead code
-<li> If you’re editing code, don’t copy it and comment it out, then revise. We have a revision-control system and we can always recover older versions. Commented-out code can be confusing and distracting, especially as it accumulates over time.
-<li> Code replication
+<li>Comments<br>
+Rather than a cryptic reminder to yourself, take a minute to write enough information that someone other than you will understand your point.<br>
+
+<li>Dead code<br>
+If you’re editing code, don’t copy it and comment it out, then revise. We have a revision-control system and we can always recover older versions. Commented-out code can be confusing and distracting, especially as it accumulates over time.<br>
+
+<li>Code replication<br>
 It’s a wide standard in programming to avoid replicating the same or similar functionality in multiple places (copy-paste programming). Much replicated m-code was reduced in CatSim 5.2. Please attempt to:</ol>
 
-<br>
+
 - <u>Avoid replicating code</u><br>
 - If you need functionality that already exists as part of another function,
 <ol type='1'>
@@ -16,9 +18,8 @@ It’s a wide standard in programming to avoid replicating the same or similar f
     <li>Move the code you need into your new function.
     <li>Call the new function from the original place that you moved the code from.
     <li>Test the original application for identical functionality with your new function.
-    <li>Implement your new code with a call to your new function.
+    <li>Implement your new code with a call to your new function.<br>
 </ol>
-
 
 \- If you need functionality that is very similar to what already exists in another function,
 <ol type='1'>
@@ -27,13 +28,10 @@ It’s a wide standard in programming to avoid replicating the same or similar f
     <li>Test the original application for identical functionality with your new function (with variation disabled).
     <li>Implement your new code with a call your new function, with your variation enabled.<br>
 </ol>
-
+</ul>
 
 D.     Whitespace in code<br>
-
-
-Young people: old eyes have a hard time enough time already. Please give us a break. <br>
-
+<ul>
 Leave space before and after<br>
 \= signs<br>
 \+ and – operators<br>
@@ -53,7 +51,11 @@ is hard on old eyes. This is better:<br>
 
 <code>alphas = (double(1:n_modules) - double(n_modules+1)/2.0)*dalpha + offset; </code>
 
-E.	Variable names
+</ul>
+
+E.	Variable names<br>
+
+<ul>
 In general, it’s better to use verbose names – this can improve readability and document functionality. A common practice is to use simple but unique names when developing (e.g. a1 or xx), then use search-and-replace to document your code with verbose names. Using a too-simple name like i makes it harder to replace with a more meaningful name.<br>
 
 There are a number of commonly-used structures, structure fields, and values for fields in these structures. The names of these structures, and fields of these, are typically all lower case, with underscores between words. However, there is some inconsistency, as sometimes field names use upper case characters; these were all left unchanged. These include:<br>
@@ -75,6 +77,8 @@ To set other variables apart from these, we’ve named many variables using the 
 `ViewNumber`<br>
 `SourceRotation`<br>
 `NumberOfMaterials`<br>
+
+</ul>
 
 F.	Function names
 There are a few different types of functions found in CatSim code:
