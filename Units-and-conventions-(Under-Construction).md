@@ -75,3 +75,8 @@ We made this choice to be compatible with the format written by actual scanners,
   <img width="40%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_5.png"><br>
 <b>Figure 4: CatSim's "internal" image volume data storage</b>
 <p>
+
+# Examples
+There is a set of phantoms, and corresponding configuration files, which can be used to further understand these concepts. See
+https://github.com/xcist/main/tree/master/gecatsim/examples
+
