@@ -10,7 +10,7 @@ Unless specified otherwise, the standard units in CatSim are
 Figure 1 shows CatSim’s coordinate system, as viewed from the back of the gantry. Note that we use a left-handed system!<br>
 
 <p align="center" width="100%">
-    <img width="33%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_2.png"><br>
+    <img width="40%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_2.png"><br>
 <b>Figure 1: Schematic of CatSim coordinate system and conventions</b>
 </p>
 
