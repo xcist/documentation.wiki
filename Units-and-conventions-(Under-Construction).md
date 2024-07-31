@@ -43,7 +43,7 @@ However, for some functions, it’s more efficient to operate on the transform, 
 When a phantom is defined, the orientation of the phantom within the system is determined by the coordinate system shown in Figure 1. If the phantom is voxelized, then the ordering of the elements in the voxelized matrix is also determined by this system: increasing matrix indices correspond to increasing voxel coordinates, as shown in Figure 3. The same convention also applies to images produced using CatSimRecon. The actual coordinate of each voxel is determined by the voxel’s indices, combined with variables that define the origin and voxel size in each dimension.<br>
  
 <p align="center" width="100%">
-  <img width="33%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_4.png"><br>
+  <img width="40%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_4.png"><br>
 <b>Figure 3: CatSim's "internal" image volume data storage</b><br>
 </p>
 
@@ -70,7 +70,7 @@ Fortunately, the common display conventions are the same as CatSim’s conventio
 When CatSim writes projection images to file, they’re written in CatSim’s “internal” format. When displayed, these images appear as shown in Figure 4.
 We made this choice to be compatible with the format written by actual scanners, and because people who are familiar with working with projection images expect this format.<br>
 
-<p align="center" width="100%>
-  <img width="33%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_5.png"><br>
-<b>Figure 4: CatSim's "internal" image volume data storage.</b>
+<p align="center" width="100%">
+  <img width="40%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_5.png"><br>
+<b>Figure 4: CatSim's "internal" image volume data storage</b>
 <p>
