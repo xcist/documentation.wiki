@@ -24,7 +24,7 @@ The view angle is the angle from the positive Y axis to the central ray. Therefo
 We feel that the convention described below makes things conceptually easier when programming within Matlab, because the direction of the indices is the same as the direction of the coordinates. However, this does cause some issues, as discussed in the "Data storage in files" section below.<br>
 
 ## Projection images
-From Figure 2, we can see that detector rows are numbered in the same direction as the Z coordinates, and, when the source is at 0°, the detector columns are numbered in the same direction as the X axis. When projection data are produced in CatSim, these data are stored in internal Matlab matrices.<br>
+From Figure 1, we can see that detector rows are numbered in the same direction as the Z coordinates, and, when the source is at 0°, the detector columns are numbered in the same direction as the X axis. When projection data are produced in CatSim, these data are stored in internal Matlab matrices.<br>
 
 <p align="center" width="100%">
   <img width="40%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_3.png"><br> 
@@ -56,7 +56,8 @@ In this way, we can reference a single image “slice” (an XY plane at constan
 
 `ImageXYPlane = ImageVolume(:,:,k);`
 
-We can pass this image to another Matlab function or to a C function by reference, and the entire image slice will be stored in contiguous memory.
+We can pass this image to another Matlab function or to a C function by reference, and the entire image slice will be stored in contiguous memory.<br>
+
 For some CatSim functions, in particular C functions that use the Distance-Driven concept for forward or back-projection, it’s more efficient to operate on each XZ plane, rather than XY planes. In that case, the matrix must be reordered to be in Y-major, Z-minor order. This reordering is performed in the Matlab functions that act as “wrappers” to the C functions. Therefore, this housekeeping is generally transparent at the Matlab level; mention is made here primarily for informational purposes. Within the Matlab level of CatSim, one should think in terms of Figure 3, and reference matrices using the convention<br>
 
 `VoxelValue = ImageVolme(X, Y, Z)`
