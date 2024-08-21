@@ -7,7 +7,7 @@ The simulation software contained within XCIST is a new, Python version of CatSi
 Latest updates, for full history please see release notes {updated link will go here}<br>
 
 # Wiki Structure
-This Wiki is organized with the following pages: <br>
+This Wiki is organized into the following pages: <br>
 * Home Page<br>
 * Use Conditions<br>
 * About<br>
