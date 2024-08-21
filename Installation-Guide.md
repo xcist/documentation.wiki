@@ -273,7 +273,7 @@ This should run your python program and show any output in the "Run" window.
 
 ![pycharm-helloproject-run-results.png](./images/pycharm-helloproject-run-results.png)
 
-## Congratulations! You have got PyCharm set up and can start working with Python programs.
+## Congratulations! You have set up PyCharm up and can start working with Python programs.
 
 
 # Installing Ananconda
