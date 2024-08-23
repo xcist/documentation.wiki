@@ -194,7 +194,7 @@ The view angle is the angle from the positive Y axis to the central ray. Therefo
 We feel that the convention described below makes things conceptually easier when programming within Matlab, because the direction of the indices is the same as the direction of the coordinates. However, this does cause some issues, as discussed in section 7.4: Data storage in files.<br>
 
 ### Projection images
-From Figure 2, we can see that detector rows are numbered in the same direction as the Z coordinates, and, when the source is at 0°, the detector columns are numbered in the same direction as the X axis. When projection data are produced in CatSim, these data are stored in internal Matlab matrices as shown in Figure 2.
+From Figure 1, we can see that detector rows are numbered in the same direction as the Z coordinates, and, when the source is at 0°, the detector columns are numbered in the same direction as the X axis. When projection data are produced in CatSim, these data are stored in internal Matlab matrices.
 
 <p align="center" width="100%">
 <img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_3.png"><br>
