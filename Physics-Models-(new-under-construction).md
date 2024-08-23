@@ -453,8 +453,6 @@ The older spectrum files (sp_<i>kVp</i>.dat and VCT<i>kVp</i>N.dat, as well as a
 
 # Bowtie and flat filters
 
-See the <code>cfg</code> variable summary in sections [36.8](#368-bowtie) and [36.9](#369-filtration).<br>
-
 Bowtie filters are specified by the thickness (in cm) of Al, graphite, Cu, and Ti, as a function of alpha (the fan-angle of a detector column relative to the center channels).<br>
 
 <code>cfg.bowtie_filename = '<i>BowtieFilename</i>';</code><br>
@@ -550,7 +548,7 @@ which is the fraction of the signal that is detected as cross-talk in neighborin
 
 If a CatSim user defines his own <code>detector_callback</code> routine, some additional parameters may be required.<br>
 
-In the detector callback function, the detector is defined as a structure <code>det</code> containing the following fields: (see Figure 15: Detector definition)
+In the detector callback function, the detector is defined as a structure <code>det</code> containing the following fields: (see Detector definition figure below)
 
 <table>
 <tr>
@@ -632,7 +630,7 @@ In the detector callback function, the detector is defined as a structure <code>
 
 <p align="center" width=100%>
 <img width=100% src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_15.png"><br>
-<b>Figure 15: Detector definition</b>
+<b>Detector definition</b>
 </p>
 
 
