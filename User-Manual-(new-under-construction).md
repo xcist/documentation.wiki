@@ -174,11 +174,11 @@ Unless specified otherwise, the standard units in CatSim are<br>
 •	degrees for angles<br>
 
 ## Coordinate system<br>
-Figure 2 shows CatSim’s coordinate system, as viewed from the back of the gantry. Note that we use a left-handed system!
+Figure 1 shows CatSim’s coordinate system, as viewed from the back of the gantry. Note that we use a left-handed system!
 
 <p align="center" width="100%">
 <img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_2.png"><br>
-<b>Figure 2: Schematic of CatSim coordinate system and conventions</b><br>
+<b>Figure 1: Schematic of CatSim coordinate system and conventions</b><br>
 </p>
 
 
@@ -194,11 +194,11 @@ The view angle is the angle from the positive Y axis to the central ray. Therefo
 We feel that the convention described below makes things conceptually easier when programming within Matlab, because the direction of the indices is the same as the direction of the coordinates. However, this does cause some issues, as discussed in section 7.4: Data storage in files.<br>
 
 ### Projection images
-From Figure 2, we can see that detector rows are numbered in the same direction as the Z coordinates, and, when the source is at 0°, the detector columns are numbered in the same direction as the X axis. When projection data are produced in CatSim, these data are stored in internal Matlab matrices as shown in Figure 3.
+From Figure 2, we can see that detector rows are numbered in the same direction as the Z coordinates, and, when the source is at 0°, the detector columns are numbered in the same direction as the X axis. When projection data are produced in CatSim, these data are stored in internal Matlab matrices as shown in Figure 2.
 
 <p align="center" width="100%">
 <img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_3.png"><br>
-<b>Figure 3: CatSim's "internal" projection image data storage</b><br>
+<b>Figure 2: CatSim's "internal" projection image data storage</b><br>
 </p>
 
 
@@ -212,7 +212,7 @@ PixelValue = DetectorProjection(DetectorColumn, DetectorRow);
 However, for some functions, it’s more efficient to operate on the transform, so <u>be aware of situations where the detector projection is transformed!</u>
 
 ### Image volumes
-When a phantom is defined, the orientation of the phantom within the system is determined by the coordinate system shown in Figure 2. If the phantom is voxelized, then the ordering of the elements in the voxelized matrix is also determined by this system: increasing matrix indices correspond to increasing voxel coordinates, as shown in Figure 4. The same convention also applies to images produced using CatSimRecon. The actual coordinate of each voxel is determined by the voxel’s indices, combined with variables that define the origin and voxel size in each dimension.
+When a phantom is defined, the orientation of the phantom within the system is determined by the coordinate system shown in Figure 1. If the phantom is voxelized, then the ordering of the elements in the voxelized matrix is also determined by this system: increasing matrix indices correspond to increasing voxel coordinates, as shown in Figure 4. The same convention also applies to images produced using CatSimRecon. The actual coordinate of each voxel is determined by the voxel’s indices, combined with variables that define the origin and voxel size in each dimension.
 
 <p align="center" width="100%">
 <img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_4.png"><br>
@@ -220,7 +220,7 @@ When a phantom is defined, the orientation of the phantom within the system is d
 </p>
 
 
-From inside Matlab, we reference the voxels within an image volume matrix by applying the voxel’s indices in the order (X, Y, Z). Be careful to distinguish between this and the Matlab concept of referencing by (row, column). A Matlab “row” corresponds to a CatSim X index, and a Matlab “column” corresponds to a CatSim Y index. Therefore, a “row” of voxels in Figure 4 is <b><u>not</u></b> a Matlab “row”!!! This is confusing but correct, and necessary. The reason for this is that we want our data to be in “Z major, X minor” order, i.e. we want data to be stored in memory such that the fastest-changing dimension of our array to be the X dimension, and the slowest-changing to be the Z dimension. Mathematically stated, we want the data to be stored (in computer memory) in the sequence:
+From inside Matlab, we reference the voxels within an image volume matrix by applying the voxel’s indices in the order (X, Y, Z). Be careful to distinguish between this and the Matlab concept of referencing by (row, column). A Matlab “row” corresponds to a CatSim X index, and a Matlab “column” corresponds to a CatSim Y index. Therefore, a “row” of voxels in Figure 3 is <b><u>not</u></b> a Matlab “row”!!! This is confusing but correct, and necessary. The reason for this is that we want our data to be in “Z major, X minor” order, i.e. we want data to be stored in memory such that the fastest-changing dimension of our array to be the X dimension, and the slowest-changing to be the Z dimension. Mathematically stated, we want the data to be stored (in computer memory) in the sequence:
 
 
 
@@ -243,12 +243,12 @@ A long-standing convention in image display is to write from the top left corner
 Fortunately, the common display conventions are the same as CatSim’s conventions when it comes to which dimension is fastest-changing and which is slowest. In television “raster scanning” sweeps across all columns along a row (sweep X’s left to right, at constant Y) and then increments the row to create a 2D image. Subsequent images (in time) can be thought of as subsequent “slices”, or increasing Z. Therefore, our convention of “DetectorRow major” works out fine to display detector projections, and our convention of “Z major, X minor” works out fine to display image volumes.<br>
 
 ### Projection images
-When CatSim writes projection images to file, they’re written in CatSim’s “internal” format. When displayed, these images appear as shown in Figure 5. <br>
+When CatSim writes projection images to file, they’re written in CatSim’s “internal” format. When displayed, these images appear as shown in Figure 4. <br>
 We made this choice to be compatible with the format written by actual scanners, and because people who are familiar with working with projection images expect this format.
 
 <p align="center" width="100%">
 <img width="50%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_5.png"><br>
-<b>Figure 5: CatSim's "external" projection image data storage, as displayed</b><br>
+<b>Figure 4: CatSim's "external" projection image data storage, as displayed</b><br>
 </p>
 
 
