@@ -244,6 +244,7 @@ Fortunately, the common display conventions are the same as CatSim’s conventio
 
 ### Projection images
 When CatSim writes projection images to file, they’re written in CatSim’s “internal” format. When displayed, these images appear as shown in Figure 4. <br>
+
 We made this choice to be compatible with the format written by actual scanners, and because people who are familiar with working with projection images expect this format.
 
 <p align="center" width="100%">
