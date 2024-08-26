@@ -941,7 +941,7 @@ tissue in conventional 2-D mammography for breast cancer screening and diagnosis
 [Cited by 1](https://scholar.google.com/scholar?cites=745236139893909338&as_sdt=5,33&sciodt=0,33&hl=en) [Related articles](https://scholar.google.com/scholar?q=related:WucoIFKcVwoJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) 
 
 
-1. [Deep Convolutional Neural Network with Adversarial Training for Denoising Digital Breast Tomosynthesis Images Supplementary Materials](https://web.eecs.umich.edu/~gmingjie/doc/gao2021tmi_supplement.pdf)
+1. [Deep Convolutional Neural Network with Adversarial Training for Denoising Digital Breast Tomosynthesis Images Supplementary Materials](https://ieeexplore.ieee.org/abstract/document/9380534)
 M Gao, [JA Fessler](https://scholar.google.com/citations?user=J5f4Gq8AAAAJ&hl=en&oi=sra), [HP Chan](https://scholar.google.com/citations?user=sMAYcEcAAAAJ&hl=en&oi=sra) - eecs.umich.edu
 We designed the network structure of the denoiser based on the DnCNN [1]. The original
 DnCNN structure consisted of 17 to 20 convolutional layers, each included 64 filters of 3× 3 …
