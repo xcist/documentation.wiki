@@ -639,8 +639,7 @@ In this research project the main goals were a) to implement a method for the co
 the volumetric breast density (VBD), and b) to propose an improved quantity for the …
 [Cited by 5](https://scholar.google.com/scholar?cites=13848160647542009078&as_sdt=5,33&sciodt=0,33&hl=en) [Related articles](https://scholar.google.com/scholar?q=related:9uxI_byMLsAJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 5 versions](https://scholar.google.com/scholar?cluster=13848160647542009078&hl=en&as_sdt=5,33&sciodt=0,33) 
 
-1. [Reconstruction for time-domain in vivo EPR 3D multigradient oximetric imaging: a parallel processing perspective](https://dl.acm.org/doi/abs/10.1155/2009/538389)
-CD Dharmaraj, K Thadikonda, [AR Fletcher](https://scholar.google.com/citations?user=ja9ZdW0AAAAJ&hl=en&oi=sra)… - Journal of Biomedical …, 2009 - dl.acm.org
+1. [Reconstruction for time-domain in vivo EPR 3D multigradient oximetric imaging: a parallel processing perspective](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2721150) CD Dharmaraj, K Thadikonda, [AR Fletcher](https://scholar.google.com/citations?user=ja9ZdW0AAAAJ&hl=en&oi=sra)… - Journal of Biomedical …, 2009 - dl.acm.org
 Three-dimensional Oximetric Electron Paramagnetic Resonance Imaging using the Single
 Point Imaging modality generates unpaired spin density and oxygen images that can readily …
 [Cited by 9](https://scholar.google.com/scholar?cites=2936521205313499046&as_sdt=5,33&sciodt=0,33&hl=en) [Related articles](https://scholar.google.com/scholar?q=related:pu8cVnqewCgJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 20 versions](https://scholar.google.com/scholar?cluster=2936521205313499046&hl=en&as_sdt=5,33&sciodt=0,33)
