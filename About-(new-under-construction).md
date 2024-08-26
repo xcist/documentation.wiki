@@ -53,7 +53,7 @@ The standard components are being developed by:
 XCIST citations can be found in the following links:
 
 
-1. [Deep learning for tomographic image reconstruction](https://www.nature.com/articles/s42256-020-00273-z.)
+1. [Deep learning for tomographic image reconstruction](https://www.nature.com/articles/s42256-020-00273-z)
 G Wang, [JC Ye](https://scholar.google.com/citations?user=HNMjoNEAAAAJ&hl=en&oi=sra), [B De Man](https://scholar.google.com/citations?user=ATJT5oUAAAAJ&hl=en&oi=sra) - Nature machine intelligence, 2020 - nature.com
 Deep-learning-based tomographic imaging is an important application of artificial
 intelligence and a new frontier of machine learning. Deep learning has been widely used in …
