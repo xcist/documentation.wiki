@@ -392,7 +392,7 @@ recon.centerOffset = [0.0,0.0,0.0] # reconstruction offset relative to center of
 
 ## ImageJ
 
-ImageJ is a widely-used image viewer. This page is intended for users who are unfamiliar with ImageJ, and to help all users understand the specifics related to XCIST image files. ImageJ can be downloaded from [here](https://imagej.nih.gov/ij/download.html).
+ImageJ is a widely-used image viewer. This page is intended for users who are unfamiliar with ImageJ, and to help all users understand the specifics related to XCIST image files. ImageJ can be downloaded from [here](https://imagej.net/).
 
 ## XCIST's image files
 
