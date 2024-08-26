@@ -990,7 +990,7 @@ two locations, the aorta and the knee, in CT angiography lower-extremity runoff 
 [Related articles](https://scholar.google.com/scholar?q=related:5DFfqN4m-FAJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 3 versions](https://scholar.google.com/scholar?cluster=5834456055007883748&hl=en&as_sdt=5,33&sciodt=0,33)
 
 
-1. [Upper-Bound on Dose Reduction in CT Reconstruction for Nodule Detection](https://scholar.archive.org/work/4bnhgscxajhrzienqp7ragsbmq/access/wayback/https:/ieeexplore.ieee.org/ielx7/6287639/7419931/07516711.pdf?tp=&arnumber=7516711&isnumber=7419931)
+1. [Upper-Bound on Dose Reduction in CT Reconstruction for Nodule Detection](https://ieeexplore.ieee.org/abstract/document/7516711)
 [S HSIEH](https://scholar.google.com/citations?user=jNM2IXIAAAAJ&hl=en&oi=sra), [N PELC](https://scholar.google.com/citations?user=ztXPci4AAAAJ&hl=en&oi=sra) - scholar.archive.org
 The success of X-ray computed tomography (CT) as a widespread medical diagnosis tool
 has led to concerns about possible harm due to the increased average radiation dose to the …
