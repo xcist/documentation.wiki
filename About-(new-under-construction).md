@@ -53,7 +53,7 @@ The standard components are being developed by:
 XCIST citations can be found in the following links:
 
 1. [Deep learning for tomographic image reconstruction](https://www.nature.com/articles/s42256-020-00273-z.)
-[G Wang](https://scholar.google.com/citations?user=pjK2mQwAAAAJ&hl=en&oi=sra), [JC Ye](https://scholar.google.com/citations?user=HNMjoNEAAAAJ&hl=en&oi=sra), [B De Man](https://scholar.google.com/citations?user=ATJT5oUAAAAJ&hl=en&oi=sra) - Nature machine intelligence, 2020 - nature.com
+[G Wang](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs42256-020-00273-z&data=05%7C02%7Cmahonym%40gehealthcare.com%7C9e891113e3214c08e72008dcc5e0ae4e%7C9a309606d6ec4188a28a298812b4bbbf%7C0%7C0%7C638602815983425800%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=%2BjESz2J7BUwl7%2Bgq%2By5DhZgv78uSxIN56m7cE%2FgWeWA%3D&reserved=0), [JC Ye](https://scholar.google.com/citations?user=HNMjoNEAAAAJ&hl=en&oi=sra), [B De Man](https://scholar.google.com/citations?user=ATJT5oUAAAAJ&hl=en&oi=sra) - Nature machine intelligence, 2020 - nature.com
 Deep-learning-based tomographic imaging is an important application of artificial
 intelligence and a new frontier of machine learning. Deep learning has been widely used in …
 [Cited by 395](https://scholar.google.com/scholar?cites=14222280835292605434&as_sdt=5,33&sciodt=0,33&hl=en) [Related articles](https://scholar.google.com/scholar?q=related:-it2GxGxX8UJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 4 versions](https://scholar.google.com/scholar?cluster=14222280835292605434&hl=en&as_sdt=5,33&sciodt=0,33)
