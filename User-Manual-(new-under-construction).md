@@ -133,6 +133,9 @@ Example:
 >
 > You can find answers to those questions and more here: [Viewing XCIST image files using ImageJ](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ).
 
+> You can find answers to those questions and more here: [Viewing XCIST image files using ImageJ](#Viewing-XCIST-image-files-using-ImageJ).
+
+
 
 
 # Software architecture
