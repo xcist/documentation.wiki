@@ -54,7 +54,7 @@ XCIST citations can be found in the following links:
 
 
 1. [Deep learning for tomographic image reconstruction](https://www.nature.com/articles/s42256-020-00273-z.)
-[G Wang](https://www.nature.com/articles/s42256-020-00273-z), [JC Ye](https://scholar.google.com/citations?user=HNMjoNEAAAAJ&hl=en&oi=sra), [B De Man](https://scholar.google.com/citations?user=ATJT5oUAAAAJ&hl=en&oi=sra) - Nature machine intelligence, 2020 - nature.com
+G Wang, [JC Ye](https://scholar.google.com/citations?user=HNMjoNEAAAAJ&hl=en&oi=sra), [B De Man](https://scholar.google.com/citations?user=ATJT5oUAAAAJ&hl=en&oi=sra) - Nature machine intelligence, 2020 - nature.com
 Deep-learning-based tomographic imaging is an important application of artificial
 intelligence and a new frontier of machine learning. Deep learning has been widely used in …
 [Cited by 395](https://scholar.google.com/scholar?cites=14222280835292605434&as_sdt=5,33&sciodt=0,33&hl=en) [Related articles](https://scholar.google.com/scholar?q=related:-it2GxGxX8UJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33) [All 4 versions](https://scholar.google.com/scholar?cluster=14222280835292605434&hl=en&as_sdt=5,33&sciodt=0,33)
