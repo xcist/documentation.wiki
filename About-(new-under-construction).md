@@ -3,7 +3,7 @@ The X-ray-based cancer imaging simulation toolkit (XCIST) project is supported b
 
 This toolkit includes material files and software developed by Members of the Geant4 Collaboration ( http://cern.ch/geant4 ). Specifically, it builds on the X-ray attenuation cross-sections produced by Geant4.
 
-CatSim includes spectra produced using XSPECT (http://www.engin.umich.edu/class/ners580/ners-bioe_580/index580.html).
+CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners580/ners-bioe_580/labs/_doc/XSPECT_v3-5c.pdf).
 
 
 # Release Notes
