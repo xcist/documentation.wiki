@@ -4,7 +4,7 @@ The open-source XCIST project for X-ray-based cancer imaging aims to develop a s
 The simulation software contained within XCIST is a new, Python version of CatSim. CatSim stands for “computer assisted tomography simulator”. CatSim is software for simulating X-ray projections, including those for computed tomography (CT). CatSim is a simple customizable set of functions that incorporates many of the physical phenomena underlying X-ray projection formation. Its flexibility allows the user to define new features and components, resulting in an improvement and enlargement of its main purposes.
 
 # News
-Latest updates, for full history please see [Release Notes](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-(under-construction/Release-Notes) in the [About](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-(under-construction)) Wiki page.
+Latest updates, for full history please see [Release Notes](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-(under-construction)/Release-Notes) in the [About](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-(under-construction)) Wiki page.
 
 # Wiki Structure
 This Wiki is organized into the following pages: <br>
