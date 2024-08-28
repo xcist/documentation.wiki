@@ -397,7 +397,7 @@ ImageJ is a widely-used image viewer. This page is intended for users who are un
 ## XCIST's image files
 
 In XCIST, there are several types of image files:
-* [Input data files (e.g. some phantom-related files)](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ/#Input-image-files)
+* [Input data files (e.g. some phantom-related files)](#Input-image-files)
 * [Projections (the result of the simulation phase using CatSim)](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ/#Projections)
 * [Reconstructed image files (the result of the reconstruction phase)](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ/#Reconstructed-images)
 
