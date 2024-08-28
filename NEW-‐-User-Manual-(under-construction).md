@@ -407,7 +407,7 @@ In XCIST, there are several types of image files:
 
 The phantom used for a particular simulation is specified in Phantom.cfg. For example, see [Phantom.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Phantom.cfg).
 
-There are several different phantom types, including voxelized, analytic, polygonal, and NURBS. The latter three are specified in text files, and are not applicable to this discussion. For information about XCIST's phantom types, see [Phantoms and projectors](Phantoms-and-projectors).
+There are several different phantom types, including voxelized, analytic, polygonal, and NURBS. The latter three are specified in text files, and are not applicable to this discussion. For information about XCIST's phantom types, see [Phantoms and projectors](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Physics-Models-(under-construction)\Phantoms-and-projectors).
 
 For details about the file format for voxelized phantom files, see [Phantom files: Voxelized format](https://github.com/xcist/documentation/wiki/Phantom-files:-Voxelized-format).
 
