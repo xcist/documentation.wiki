@@ -580,7 +580,7 @@ In ImageJ,
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_01.PNG)
 
-3. Assuming that you installed the [ImageJ rotate-flip shortcuts](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ/#Rotate-flip-shortcuts), press F1, then F2. You should see this image:
+3. Assuming that you installed the [ImageJ rotate-flip shortcuts](#Rotate-flip-shortcuts), press F1, then F2. You should see this image:
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_02.PNG)
 
