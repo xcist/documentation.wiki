@@ -3,6 +3,8 @@
 `pip install gecatsim`
 <br><br>
 
+This will install from the PyPI server - https://pypi.org/project/gecatsim/
+
 Note: If you are installing this while behind a company firewall, you might need to specify your company proxy information to the pip command using the "--proxy" option, e.g., pip --proxy <http://your-company-proxy-info> install gecatsim. Ask your IT for your proxy information.
 
 ## Option 2 (for developers): Get source code from GitHub.com
