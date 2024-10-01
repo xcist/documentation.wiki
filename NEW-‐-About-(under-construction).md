@@ -30,7 +30,7 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 The standard components are being developed by:
 * **Simulation and validation** - *GE HealthCare Technology & Innovation Center*
   - [Bruno De Man (Principal Investigator)](https://scholar.google.com/citations?user=ATJT5oUAAAAJ&hl=en&oi=sra)
-  - [Mingye Wu](https://www.ge.com/research/people/mingye-wu)
+  - [Mingye Wu](https://www.linkedin.com/in/mingye-wu-b20844133/)
   - [Brion Sarachan](https://www.linkedin.com/in/brion-sarachan-a342772/)
   - [Paul FitzGerald](https://scholar.google.com/citations?hl=en&user=KLSdyCcAAAAJ)
   - [Stephen Araujo](https://www.linkedin.com/in/stephen-araujo-83067015/)
