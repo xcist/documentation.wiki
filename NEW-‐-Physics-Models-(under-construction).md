@@ -347,7 +347,7 @@ An example of a hybrid projector configuration file, Phantom_Sample_Hybrid.cfg, 
 
 (https://github.com/xcist/main/blob/master/gecatsim/examples/cfg/Phantom_Sample_Hybrid.cfg)
 
-An example of the corresponding simulation script file can be found at:
+An example of the corresponding simulation script file, Sim_Sample_Hybrid.py, can be found at:
 
 (https://github.com/xcist/main/blob/master/gecatsim/examples/Sim_Sample_Hybrid.py)
 
