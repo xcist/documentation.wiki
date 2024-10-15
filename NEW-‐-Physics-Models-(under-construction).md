@@ -341,6 +341,27 @@ The <i>material_id</i> is a number from 0 to 16 that specifies the material. The
 
 ## Hybrid
 
+We recommend using a "list" configuration for the Hybrid projector implementation.
+
+An example is shown below for using both voxelized and analytic phantoms:
+
+```Phantom.callback = [Phantom_Voxelized, Phantom_Analytic]
+Phantom.projectorCallback = [C_Projector_Voxelized, C_Projector_Analytic]
+Phantom.filename = [‘vox.json’, ‘ana.json’]
+Phantom.centeroffset = [[0, 0, 0], [0, 0, 0]]
+Phantom.scale = [1, 1]
+Phantom.uniqueproperty[3] = [None, 1]
+Phantom.uniqueproperty = [[], [], [], []]
+```
+
+
+
+
+
+
+
+
+
 
 ## Dynamic Phantoms                                  
 
