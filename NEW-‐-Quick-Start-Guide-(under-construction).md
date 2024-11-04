@@ -8,7 +8,14 @@ python Sim_Recon_Sample.py
 You may find all the examples in gecatsim/examples. <br>
 
 # Usage Overview
-XCIST will be downloadable as a straighforward, ready-to-use, GUI-driven Python application that will run under both Linux and Windows. (The compute-intensive work will be done in run-time-linked binary libraries.) To perform a simulation, users will need to have [Python installed](https://github.com/xcist/documentation/wiki/Installing-Python). Then, using either our GUI or simple configuration files, you will simply need to
+XCIST will be downloadable as a straighforward, ready-to-use, GUI-driven Python application that will run under both Linux and Windows. (The compute-intensive work will be done in run-time-linked binary libraries.) To perform a simulation, users will need to install CatSim: 
+
+## How to install CatSim:
+* [Setup Python environment](Python-environment-setup)
+* [Install CatSim Python package](How-to-install-CatSim-Python-package)
+* (Optional) [Setup Python IDE](CatSim-Python-IDE-setup)
+
+Then, using either our GUI or simple configuration files, you will simply need to
 1. Select an imaging system configuration from a pre-defined standard system with or without variations based on several available component models (or advanced users can develop their own models).
 2. Select a scan protocol from several pre-defined protocols and multiple user-selectable variations such as kVp, mA, rotation time, focal spot, bowtie, etc.
 3. Select simulation options from several pre-defined configurations and multiple user-selectable variations including oversampling, with or without quantum and/or electronic noise, etc.
