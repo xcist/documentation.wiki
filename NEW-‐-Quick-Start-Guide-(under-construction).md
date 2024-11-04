@@ -13,7 +13,7 @@ XCIST will be downloadable as a straighforward, ready-to-use, GUI-driven Python 
 ## How to install CatSim:
 * [Setup Python environment](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Installation-Guide-(under-construction)#python-environment-setup)
 * [Install CatSim Python package](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Installation-Guide-(under-construction)#how-to-install-catsim-python-package)
-* (Optional) [Setup Python IDE](CatSim-Python-IDE-setup)
+* (Optional) [Setup Python IDE](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Installation-Guide-(under-construction)#catsim-python-ide-setup)
 
 Then, using either our GUI or simple configuration files, you will simply need to
 1. Select an imaging system configuration from a pre-defined standard system with or without variations based on several available component models (or advanced users can develop their own models).
