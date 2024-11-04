@@ -284,7 +284,7 @@ For these phantoms, use<br>
 
 Two programs, which are not part of CatSim, are used to produce phantoms in this format. These programs, developed by Paul Segars, et. al., are called NCAT and XCAT. Therefore, the resulting phantoms, and the functions associated with using them, often contain NCAT or XCAT in their names. Both NCAT and XCAT produce phantoms in the NURB format.<br>
 
-<u>Note to GE’s academic collaborators</u>: To obtain the software required to produce NCAT phantoms, please contact Paul Segars at [paul.segars@duke.edu](mailto:paul.segars@duke.edu).<br>
+<u>Note to GE’s academic collaborators</u>: To obtain the software required to produce NCAT phantoms, please contact Paul Segars at [paul.segars@duke.edu](https://radiology.duke.edu/profile/william-paul-segars).<br>
 
 NCAT and XCAT phantoms are described in files with the .nrb extension. This format is used to specify non-uniform rational b-spline (NURBS) objects for use with the ncat projector. There are <i>m × n</i> control points that specify a mesh that controls the shape of the NURBS object.  For more information on NURBS, Wikipedia is a good resource. The files have a series of objects, with each object specified as follows:<br>
 
