@@ -12,7 +12,7 @@ XCIST will be downloadable as a straighforward, ready-to-use, GUI-driven Python 
 
 ## How to install CatSim:
 * [Setup Python environment](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Installation-Guide-(under-construction)#python-environment-setup)
-* [Install CatSim Python package](How-to-install-CatSim-Python-package)
+* [Install CatSim Python package](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Installation-Guide-(under-construction)#option-2-for-developers-get-source-code-from-githubcom)
 * (Optional) [Setup Python IDE](CatSim-Python-IDE-setup)
 
 Then, using either our GUI or simple configuration files, you will simply need to
