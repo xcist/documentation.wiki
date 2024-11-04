@@ -11,7 +11,7 @@ You may find all the examples in gecatsim/examples. <br>
 XCIST will be downloadable as a straighforward, ready-to-use, GUI-driven Python application that will run under both Linux and Windows. (The compute-intensive work will be done in run-time-linked binary libraries.) To perform a simulation, users will need to install CatSim: 
 
 ## How to install CatSim:
-* [Setup Python environment](# Python environment setup)
+* [Setup Python environment](NEW--‐Installation-Guide-(under-construction)#Python-environment-setup)
 * [Install CatSim Python package](How-to-install-CatSim-Python-package)
 * (Optional) [Setup Python IDE](CatSim-Python-IDE-setup)
 
