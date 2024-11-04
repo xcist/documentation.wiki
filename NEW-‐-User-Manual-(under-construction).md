@@ -596,8 +596,6 @@ In ImageJ,
 
 # How to add large phantom files to LFS
 
-
-## How to add large phantom files to LFS
 If you have phantom files that are large, you will need to add it to the GitHub LFS (Large File System).
 First, install LFS on your computer by following these instructions:
 https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage?platform=windows
