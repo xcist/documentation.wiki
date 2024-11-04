@@ -17,7 +17,7 @@ XCIST will be downloadable as a straighforward, ready-to-use, GUI-driven Python 
 6. Launch your simulation.
 7. Review the results! (available as simple binary files and/or in DICOM format)
 
-**The code repository is [here](https://github.com/xcist/code).**
+**The code repository is [here](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2Fxcist%2Fmain&data=05%7C02%7Cmahonym%40gehealthcare.com%7C87d9b53d02b647727e7308dcfad4514b%7C9a309606d6ec4188a28a298812b4bbbf%7C0%7C0%7C638661037006351186%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=WDMk2X0fRvd2cQMtboig%2BCdYUyV9IZiMNXCQbjYqSmA%3D&reserved=0).**
 
 # Simulation modes & output
 A typical CatSim simulation model is given by:
