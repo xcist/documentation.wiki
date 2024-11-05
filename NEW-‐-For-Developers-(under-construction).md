@@ -112,7 +112,7 @@ The command must be run from the gecatsim/tests directory. Additionally, if you 
 
 # Functional Tests
 
-Functional tests can be found in the [gecatsim/tests/test_functional](https://github.com/xcist/main/commits/b7980ff01e84b642a75c546c385e86171150daf3/gecatsim/tests/test_functional) directory:
+Functional tests can be found in the [gecatsim/tests/test_functional](https://github.com/xcist/main/tree/b7980ff01e84b642a75c546c385e86171150daf3/gecatsim/tests/test_functional) directory:
 
 
 
