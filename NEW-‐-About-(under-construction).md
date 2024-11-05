@@ -7,7 +7,7 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 
 
 # Release Notes
-## 1.0 (2023-12-07)
+## 1.0.0 (2023-12-07)
 * First public release on GitHub, builds on Alpha release:
 
 <b>Features:</b>
