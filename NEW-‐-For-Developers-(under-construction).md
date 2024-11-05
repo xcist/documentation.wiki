@@ -112,6 +112,9 @@ The command must be run from the gecatsim/tests directory. Additionally, if you 
 
 # Functional Tests
 
+Functional tests can be found in the gecatsim/tests/test_functional directory
+
+
 # Packaging XCIST using PyInstaller
 
 # Introduction
