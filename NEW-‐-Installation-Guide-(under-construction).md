@@ -12,7 +12,7 @@ XCIST includes the following repositories
 * Documentation
   * [this Wiki](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Home-(under-construction))
   * [images used in the Wiki](https://github.com/xcist/documentation/tree/master/images)
-  * [files](https://github.com/xcist/documentation) for XCIST's [Web page](https://xcist.github.io/documentation/)
+  * [files](https://github.com/xcist/documentation) for XCIST's [Web page](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Home-(under-construction))
 
 * [main](https://github.com/xcist/main) includes
   * a [README](https://github.com/xcist/main/blob/master/README.md) file with acknowledgements
