@@ -119,9 +119,6 @@ Functional tests can be found in the [gecatsim/tests/test_functional](https://gi
 
 
 # Packaging XCIST using PyInstaller
-
-# Introduction
-
 We would like it to be as easy as possible for users to install XCIST.  For this reason, we have been investigating the use of [PyInstaller](https://www.pyinstaller.org), which "freezes (packages) Python applications into standalone executables" under all common operating systems.
 
 For the most part PyInstaller seems to work well.  However, we have identified a few issues and limitations for its use on XCIST that are described below.
