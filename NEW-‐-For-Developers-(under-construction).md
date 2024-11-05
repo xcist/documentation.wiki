@@ -100,7 +100,7 @@ All C functions should be called from a clearly named “wrapper” function.<br
 
 # Unit tests
 
-Unit tests can be found in the [gecatsim/tests](https://github.com/xcist/main/commits/b7980ff01e84b642a75c546c385e86171150daf3/gecatsim/tests) directory. There are two separate sub-directories named test_catsim and test_recon.
+Unit tests can be found in the [gecatsim/tests](https://github.com/xcist/main/tree/b7980ff01e84b642a75c546c385e86171150daf3/gecatsim/tests) directory. There are two separate sub-directories named test_catsim and test_recon.
 
 These tests are automatically run when code is checked in to the repository. To run them manually, use the pytest module in Python, e.g.:
 
