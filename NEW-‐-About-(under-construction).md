@@ -80,7 +80,6 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 * Revised NCAT materials and water_* materials
 * Added scatter convolution model and revised scatter correction
 * Added BHC and analytic projector
-* Updated test_CheckModule.py and test_CommonTools.py
 
 ## 0.1.2 (2020-11-09)
 * Fixed a bug with monochromatic simulation and added support to int8 raw
