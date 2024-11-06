@@ -37,10 +37,7 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 * Bug and typo fixes and added comments
 * Changed compiling to static
 * Changed Windows build file with new location
-* Made changes for MacOS: 
-> * Related to inline assembly code
-> * Created a MacOS version of libcatsim
-> * Added code so that malloc.h will not be considered for MacOS platform.
+* Made changes for MacOS: inline assembly code, created a MacOS version of libcatsim, malloc.h not considered for MacOS platform
 * Compiled C lib for Linux
 * Updated reconstruction and spectrum generation code (now works for all kVps)
 * Reorganized directory structure
