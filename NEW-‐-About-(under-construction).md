@@ -32,6 +32,34 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 
 ## 1.0.0 (2023-12-07)
 
+* Added comments
+* Added testcase prepView
+* Added a recon sample
+* Changed the test cases to new folder format gecatsim.
+* Updated build.yml
+* Updated test_CheckModule.py
+* Updated test_CommonTools.py
+* Bug fixes
+* Fixed test_ReadMaterialFile
+* Updated build.yml
+
+
+## 0.3.2 (2023-09-22)
+* Renamed dose_data to dose
+* Added phantoms
+* Revised Scatter Correction
+* Added support for row-dependent spectrum (heel effects) and gain factor and corrected heel effects in spectrum
+* Typo fixes
+* Added unit tests
+* Added more testcases
+* Added test_Phantom_Voxelized
+* Made changes for MacOS related to the inline assembly code.
+* Updated code to incorporate review comments
+* Commented out inline assembly code
+
+
+## 0.2.1 and 0.2.2 (2023-08-01)
+
 * Updated executable
 * Updated configuration files
 * Added phantoms and associated options
@@ -54,24 +82,6 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 * Added scatter convolution model and revised scatter correction
 * Added BHC and analytic projector
 * Updated test_CheckModule.py and test_CommonTools.py
-
-
-## 0.3.2 (2023-09-22)
-* Renamed dose_data to dose
-* Added phantoms
-* Revised Scatter Correction
-* Added support for row-dependent spectrum (heel effects) and gain factor and corrected heel effects in spectrum
-* Typo fixes
-* Added unit tests
-* Added more testcases
-* Added test_Phantom_Voxelized
-* Made changes for MacOS related to the inline assembly code.
-* Updated code to incorporate review comments
-* Commented out inline assembly code
-
-
-## 0.2.1 and 0.2.2 (2023-08-01)
-
 
 ## 0.1.0 (2020-09-03)
 
