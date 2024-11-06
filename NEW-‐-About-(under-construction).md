@@ -50,7 +50,8 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 * Improved efficiency of GetMu
 * Revised detector gain and e-noise in Scanner_Default
 * Revised NCAT materials and water_* materials
-* Revised Scatter Correction
+* Added scatter convolution model and revised scatter correction
+* Added BHC and analytic projector
 * Updated test_CheckModule.py and test_CommonTools.py
 
 ## 0.1.0 (2020-09-03)
