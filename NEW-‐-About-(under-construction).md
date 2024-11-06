@@ -21,6 +21,18 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 
 ## 1.1.0 (2024-02-08)
 
+* Added import module
+* Added new unit tests
+* Changes for sonar coverage
+* Error fixes
+* Ignore all tests, not just test_catsim
+* Minor change - uncomment line
+* Revert "Sonartest fix final"
+* Unit test: Detection_DAS added
+* Update build.yml to consider gecatsim as the new source folder
+* Update sonar-project.properties to consider gecatsim as new source
+
+
 ## 1.0.0 (2023-12-07)
 
 ## 0.1.0 (2020-09-03)
