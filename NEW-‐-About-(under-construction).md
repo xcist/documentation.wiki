@@ -32,6 +32,22 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 
 ## 1.0.0 (2023-12-07)
 
+* Updated configuration files
+* Added phantoms and associated options
+* Bug and typo fixes and added comments
+* Changed compiling to static
+* Changed Windows build file with new location
+* Made changes for MacOS: related to the inline assembly code and created a MacOS version of libcatsim
+* Added code so that malloc.h will not be considered for MacOS platform.
+* Compiled C lib for Linux
+* Updated reconstruction and spectrum generation code (now works for all kVps)
+* Reorganized directory structure
+* Added unit tests
+* Added XCIST spectrum and 1000-view sinogram
+* FDK reconstruction algorithm
+
+
+
 ## 0.1.0 (2020-09-03)
 
 <b>Alpha release</b>
