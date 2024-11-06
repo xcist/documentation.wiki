@@ -45,6 +45,16 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 * Added unit tests
 * Added XCIST spectrum and 1000-view sinogram
 * FDK reconstruction algorithm
+* NCAT/XCAT projector
+* Improved afterglow model
+* Improved efficiency of GetMu
+* Revised detector gain and e-noise in Scanner_Default
+* Revised NCAT materials and water_* materials
+* Revised Scatter Correction
+* Updated test_CheckModule.py and test_CommonTools.py
+
+
+
 
 
 
