@@ -34,6 +34,7 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 
 * Updated configuration files
 * Added phantoms and associated options
+* Added test cases and materials files
 * Bug and typo fixes and added comments
 * Changed compiling to static
 * Changed Windows build file with new location
