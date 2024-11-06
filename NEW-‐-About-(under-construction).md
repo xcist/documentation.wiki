@@ -67,8 +67,7 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 * Bug and typo fixes and added comments
 * Changed compiling to static
 * Changed Windows build file with new location
-* Made changes for MacOS: inline assembly code, created a MacOS version of libcatsim, malloc.h not considered for MacOS platform
-* Compiled C lib for Linux
+* Made changes for MacOS: created a MacOS version of libcatsim, malloc.h not considered for MacOS platform
 * Updated reconstruction and spectrum generation code (now works for all kVps)
 * Reorganized directory structure
 * Added unit tests
@@ -82,6 +81,17 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 * Added scatter convolution model and revised scatter correction
 * Added BHC and analytic projector
 * Updated test_CheckModule.py and test_CommonTools.py
+
+## 0.1.2 (2020-11-09)
+* Fixed a bug with monochromatic simulation and added support to int8 raw
+* Updated executable
+* Updated dll lib to include DD3Proj
+* Added DD3Proj wrapper and sample
+* Fixed typos
+* Added phantom scale option
+* Compiled C lib for Linux
+* Revised voxelized projector
+
 
 ## 0.1.0 (2020-09-03)
 
