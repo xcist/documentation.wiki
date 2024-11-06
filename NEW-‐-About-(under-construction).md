@@ -62,16 +62,17 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 
 * Updated executable
 * Updated configuration files
-* Added phantoms and associated options
+* Added phantom funtionality and materials
 * Added test cases and materials files
 * Bug and typo fixes and added comments
 * Changed compiling to static
-* Changed Windows build file with new location
+* Changed Windows build file with new location and added compilation instructions
 * Made changes for MacOS: created a MacOS version of libcatsim, malloc.h not considered for MacOS platform
 * Updated reconstruction and spectrum generation code (now works for all kVps)
 * Reorganized directory structure
 * Added unit tests
-* Added XCIST spectrum and 1000-view sinogram
+* Added XCIST spectrum
+* Added 1000-view sinogram
 * FDK reconstruction algorithm
 * NCAT/XCAT projector
 * Improved afterglow model
@@ -80,6 +81,7 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 * Revised NCAT materials and water_* materials
 * Added scatter convolution model and revised scatter correction
 * Added BHC and analytic projector
+* cleaned up files
 
 ## 0.1.2 (2020-11-09)
 * Fixed a bug with monochromatic simulation and added support to int8 raw
