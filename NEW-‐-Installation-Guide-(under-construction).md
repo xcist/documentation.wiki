@@ -15,7 +15,7 @@ XCIST includes the following repositories:
   
 
 * [main](https://github.com/xcist/main) includes:
-  * a [README](https://github.com/xcist/main/blob/master/README.md) file with acknowledgements
+  * [README](https://github.com/xcist/main/blob/master/README.md) file with acknowledgements
   * [License](https://github.com/xcist/main/tree/master/licenses) files
   * all code and associated files, including: CatSim simulator Python code, configuration, dose estimation, examples, C source code and compiled libraries, data, and tests are located in subdirectories in this repository:
 
