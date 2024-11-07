@@ -10,12 +10,11 @@ CatSim uses Python3 syntax.
 XCIST includes the following repositories:
 
 * [documentation](https://github.com/xcist/documentation) includes:
-  * We are currently using the [Wiki]()
-) page of the Documentation repository for the XCIST Wiki
-  * [Images used in the Wiki](https://github.com/xcist/documentation/tree/master/images)
+  * We are currently using the [Wiki](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Home-(under-construction)) page of the documentation repository for the XCIST Wiki
+  * [Images](https://github.com/xcist/documentation/tree/master/images) used in the Wiki
   
 
-* [main](https://github.com/xcist/main) includes
+* [main](https://github.com/xcist/main) includes:
   * a [README](https://github.com/xcist/main/blob/master/README.md) file with acknowledgements
   * [License](https://github.com/xcist/main/tree/master/licenses) files
   * all code and associated files, including: CatSim simulator Python code, configuration, dose estimation, examples, C source code and compiled libraries, data, and tests are located in subdirectories in this repository:
