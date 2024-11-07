@@ -9,14 +9,14 @@ CatSim uses Python3 syntax.
 
 XCIST includes the following repositories
 
-* Documentation
-  * [this Wiki](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Home-(under-construction))
-  * [images used in the Wiki](https://github.com/xcist/documentation/tree/master/images)
-  * [files](https://github.com/xcist/documentation) for XCIST's [Web page](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Home-(under-construction))
+* Documentation: Note: we are currently using the Wiki page of the Documentation repository for the project Wiki.
+  * [This Wiki](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Home-(under-construction))
+  * [Images used in the Wiki](https://github.com/xcist/documentation/tree/master/images)
+  
 
 * [main](https://github.com/xcist/main) includes
   * a [README](https://github.com/xcist/main/blob/master/README.md) file with acknowledgements
-  * [license](https://github.com/xcist/main/tree/master/license) files
+  * [License](https://github.com/xcist/main/tree/master/licenses) files
   * all code and associated files, including
     * [primary CatSim Python code](https://github.com/xcist/main/tree/master/catsim)
     * simulation experiment [configuration files](https://github.com/xcist/main/tree/master/catsim/cfg), [input data files](https://github.com/xcist/main/tree/master/catsim/data), and [run-time libraries](https://github.com/xcist/main/tree/master/catsim/lib)
