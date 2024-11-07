@@ -22,7 +22,7 @@ XCIST includes the following repositories
     * [primary CatSim Python code](https://github.com/xcist/main/tree/master/gecatsim)
    
 
-These repositories contain phantom files, which can be rather large. We recommend only downloading those that you need.
+The following repositories contain phantom files, which can be rather large. We recommend only downloading those that you need.
 * [phantoms-NURBS](https://github.com/xcist/phantoms-NURBS)
 * [phantoms-polygonal](https://github.com/xcist/phantoms-polygonal)
 * [phantoms-voxelized](https://github.com/xcist/phantoms-voxelized)
