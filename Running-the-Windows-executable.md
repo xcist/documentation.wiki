@@ -17,7 +17,7 @@ Example:
 >Note that your command prompt, to the left of the '>', will be different from mine, shown in this example.
 >Also, the path to the executable (to the right of the '>' in the first line), depends on where you unzipped the executable code that you downloaded.
 
-    C:\Users\200003237>cd C:\Catsim\main-master\EXE
+    C:\Users\user_name>cd C:\Catsim\main-master\EXE
 
     C:\Catsim\main-master\EXE>catsim
     Airscan
