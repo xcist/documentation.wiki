@@ -21,7 +21,7 @@ XCIST includes the following repositories
 
     * [primary CatSim Python code](https://github.com/xcist/main/tree/master/gecatsim)
 
-The Examples repository is located [here](https://github.com/xcist/example)
+The example repository is located [here](https://github.com/xcist/example)
     
 
 These repositories contain phantom files, which can be rather large. We recommend only downloading those that you need.
