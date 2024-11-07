@@ -17,12 +17,14 @@ XCIST includes the following repositories
 * [main](https://github.com/xcist/main) includes
   * a [README](https://github.com/xcist/main/blob/master/README.md) file with acknowledgements
   * [License](https://github.com/xcist/main/tree/master/licenses) files
-  * all code and associated files, including: Python code, configuration, dose estimation, examples, C source code and compiled libraries, data, and tests are located in subdirectories in:
+  * all code and associated files, including: Python code, configuration, dose estimation, examples, C source code and compiled libraries, data, and tests are located in subdirectories in this repository:
 
     * [primary CatSim Python code](https://github.com/xcist/main/tree/master/gecatsim)
+
+The Examples repository is located [here](https://github.com/xcist/example)
     
 
-The remaining repositories contain phantom files, which can be rather large. We recommend only downloading those that you need.
+These repositories contain phantom files, which can be rather large. We recommend only downloading those that you need.
 * [phantoms-NURBS](https://github.com/xcist/phantoms-NURBS)
 * [phantoms-polygonal](https://github.com/xcist/phantoms-polygonal)
 * [phantoms-voxelized](https://github.com/xcist/phantoms-voxelized)
