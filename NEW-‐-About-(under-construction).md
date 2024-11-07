@@ -133,7 +133,7 @@ The standard components are being developed by:
 * **Flat-panel-based system models** - *Johns Hopkins University*
   - [Webster Stayman](https://scholar.google.com/citations?hl=en&user=pn8ZDP4AAAAJ)
   
-**You are invited to join our project! The code repository is [here](https://github.com/xcist/code).**
+**You are invited to join our project! Installation insformation is [here](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Installation-Guide-(under-construction)).**
 
 
 
