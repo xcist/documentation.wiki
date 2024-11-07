@@ -20,14 +20,15 @@ XCIST includes the following repositories
   * all code and associated files, including: Python code, configuration, dose estimation, examples, C source code and compiled libraries, data, and tests are located in subdirectories in this repository:
 
     * [primary CatSim Python code](https://github.com/xcist/main/tree/master/gecatsim)
-
-The example repository is located [here](https://github.com/xcist/example)
-    
+   
 
 These repositories contain phantom files, which can be rather large. We recommend only downloading those that you need.
 * [phantoms-NURBS](https://github.com/xcist/phantoms-NURBS)
 * [phantoms-polygonal](https://github.com/xcist/phantoms-polygonal)
 * [phantoms-voxelized](https://github.com/xcist/phantoms-voxelized)
+
+The example repository is located [here](https://github.com/xcist/example)
+ 
 
 # CatSim Python IDE setup
 ## Option 1 - VSCode (Visual Studio Code)
