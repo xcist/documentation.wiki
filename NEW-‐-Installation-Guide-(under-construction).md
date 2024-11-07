@@ -7,7 +7,7 @@ CatSim uses Python3 syntax.
 
 ## XCIST repositories
 
-XCIST includes the following repositories
+XCIST includes the following repositories:
 
 * Documentation: 
   * [XCIST Wiki](https://github.com/xcist/documentation) (we are currently using the Wiki page of the Documentation repository for the XCIST Wiki)
