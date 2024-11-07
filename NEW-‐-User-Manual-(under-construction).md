@@ -417,7 +417,7 @@ In ImageJ,
 
 1. Select File -> Import -> Raw, browse to one of the "density" files (location depends on your installation of XCIST, but they will be under Catsim\main-master\catsim\data\phantom), and click Open. For this example, we'll view **CatSim_logo.density_1**.
 
-2. In the dialog box, enter the data (which you learned from the .json file discussed in [Phantom files: Voxelized format](https://github.com/xcist/documentation/wiki/Phantom-files:-Voxelized-format)) as shown, and click OK.
+2. In the dialog box, enter the data (which you learned from the .json file discussed in [Phantom files: Voxelized format](https://github.com/xcist/phantoms-voxelized) as shown, and click OK.
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_01.PNG)
 
