@@ -53,7 +53,7 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 * Added unit tests
 * Added more testcases
 * Added test_Phantom_Voxelized
-* Made changes for MacOS related to the inline assembly code.
+* Made changes for MacOS related to the inline assembly code
 * Updated code to incorporate review comments
 * Commented out inline assembly code
 
@@ -81,7 +81,7 @@ CatSim includes spectra produced using XSPECT (https://websites.umich.edu/~ners5
 * Revised NCAT materials and water_* materials
 * Added scatter convolution model and revised scatter correction
 * Added BHC and analytic projector
-* cleaned up files
+* Cleaned up files
 
 ## 0.1.2 (2020-11-09)
 * Fixed a bug with monochromatic simulation and added support to int8 raw
