@@ -27,9 +27,8 @@ These repositories contain phantom files, which can be rather large. We recommen
 * [phantoms-polygonal](https://github.com/xcist/phantoms-polygonal)
 * [phantoms-voxelized](https://github.com/xcist/phantoms-voxelized)
 
-The example repository is located [here](https://github.com/xcist/example)
+Files associated with public applications, such as the AAPM Data Challenge, are located [in this repository](https://github.com/xcist/example)
  
-
 # CatSim Python IDE setup
 ## Option 1 - VSCode (Visual Studio Code)
 * Install VSCode: https://code.visualstudio.com/download
