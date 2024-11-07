@@ -3,7 +3,7 @@
 
 
 
-[Home OLD](https://github.com/xcist/documentation/wiki)
+[Home OLD](https://github.com/xcist/documentation/wiki/Home-OLD)
 
 [Structure of the XCIST organization](https://github.com/xcist/documentation/wiki/Structure-of-the-XCIST-organization)
 
