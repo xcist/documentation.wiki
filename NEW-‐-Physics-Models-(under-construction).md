@@ -355,8 +355,6 @@ The <i>material_id</i> is a number from 0 to 34 that specifies the material. The
 32      ncat_testis
 33      ncat_thyroid
 34      ncat_bladder
-
-
 ```
 
 ## Hybrid
