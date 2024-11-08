@@ -337,6 +337,26 @@ The <i>material_id</i> is a number from 0 to 16 that specifies the material. The
 14	ncat_cartilage
 15	ncat_brain
 16	ncat_spleen
+17      ncat_iodine_blood
+18      ncat_iron
+19      ncat_pmma
+20      ncat_aluminum
+21      ncat_titanium
+22      ncat_air
+23      ncat_graphite
+24      ncat_lead
+25      ncat_breast_mammary
+26      ncat_skin
+27      ncat_iodine
+28      ncat_eye_lens
+29      ncat_ovary
+30      ncat_red_marrow
+31      ncat_yellow_marrow
+32      ncat_testis
+33      ncat_thyroid
+34      ncat_bladder
+
+
 ```
 
 ## Hybrid
