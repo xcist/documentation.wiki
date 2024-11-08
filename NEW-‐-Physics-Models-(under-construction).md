@@ -318,7 +318,7 @@ c(m,1)<br>
 ...<br>
 c(m,n)</i><br>
 
-The <i>material_id</i> is a number from 0 to 16 that specifies the material. The ncat materials are as follows:<br>
+The <i>material_id</i> is a number from 0 to 34 that specifies the material. The ncat materials are as follows:<br>
 ```
 0	ncat_water
 1	ncat_muscle
