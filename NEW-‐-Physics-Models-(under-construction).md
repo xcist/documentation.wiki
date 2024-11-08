@@ -276,6 +276,33 @@ If this header is included, you can specify an object in a variable called obj a
 
 Furthermore, loops can be used to add many objects (e.g. resolution bars) with a small amount of code.<br>
 
+## Polygonal/Mesh Syntax
+
+Body phantoms are described in the NCAT NURB syntax, while lesion phantoms are described as mesh, triangular polygons.
+
+The mesh syntax is described as follows:
+* The file name starts with "tmod_" to indicate a mesh phantom
+* the first line in the file describes the phantom
+* the second line denotes the material
+* the third line is an integer describing the total number of triangles that make up the phantom
+* Each line that follows consists of three sets of x,y,z coordinates that represent the three vertices of a triangle
+
+Example: the file "tmod_lung_lesion_8mm.nrb" describes an 8 mm-long lesion of muscle material, made up of 80,636 triangles. The first five lines of the file are shown below:
+
+```
+tmod_lung_lesion_8mm
+1
+80636
+-11.842316,12.247543,122.757446 -11.817810,12.261429,122.778320 -11.836731,12.230606,122.772827 
+-11.836731,12.230606,122.772827 -11.817810,12.261429,122.778320 -11.845520,12.235504,122.801025 
+-11.817810,12.261429,122.778320 -11.842712,12.252777,122.817139 -11.845520,12.235504,122.801025 
+...
+```
+
+
+
+
+
 ## NURB Syntax
 
 
