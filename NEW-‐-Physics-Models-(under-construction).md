@@ -278,7 +278,7 @@ Furthermore, loops can be used to add many objects (e.g. resolution bars) with a
 
 ## Polygonal/Mesh File Format
 
-Body phantoms are described in the NCAT NURB syntax, while lesion phantoms are described as mesh, triangular polygons. Several phantoms can be described in a single file.
+Body phantoms are described in the NCAT NURB syntax, while lesion phantoms are described as mesh, triangular polygons. Several lesion phantoms can be described in a single file.
 
 The mesh syntax is described as follows:
 * The file name starts with "tmod_" to indicate a mesh phantom
