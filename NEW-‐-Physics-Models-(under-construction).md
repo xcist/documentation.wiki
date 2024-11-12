@@ -284,7 +284,7 @@ The polygonal mesh syntax is described as follows:
 * The file name starts with "tmod_" to indicate a mesh phantom
 * For each lesion model described in the file:
      * The first line describes the phantom object
-     * The second line denotes the material
+     * The second line denotes the [material](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Physics-Models-%28under-construction%29/_edit#:~:text=Table%202%3A%20NCAT%20Materials)
      * The third line is an integer describing the total number of triangles that make up the phantom
      * Each line that follows consists of three sets of x,y,z coordinates that describe the three vertices of a triangle in three-dimensional space.
 
@@ -353,43 +353,48 @@ c(m,1)<br>
 c(m,n)</i><br>
 
 The <i>material_id</i> is a number from 0 to 34 that specifies the material. The ncat materials are as follows:<br>
-```
-0	ncat_water
-1	ncat_muscle
-2	ncat_lung
-3	ncat_dry_spine
-4	ncat_dry_rib
-5	ncat_adipose
-6	ncat_blood
-7	ncat_heart
-8	ncat_kidney
-9	ncat_liver
-10	ncat_lymph
-11	ncat_pancreas
-12	ncat_intestine
-13	ncat_skull
-14	ncat_cartilage
-15	ncat_brain
-16	ncat_spleen
-17      ncat_iodine_blood
-18      ncat_iron
-19      ncat_pmma
-20      ncat_aluminum
-21      ncat_titanium
-22      ncat_air
-23      ncat_graphite
-24      ncat_lead
-25      ncat_breast_mammary
-26      ncat_skin
-27      ncat_iodine
-28      ncat_eye_lens
-29      ncat_ovary
-30      ncat_red_marrow
-31      ncat_yellow_marrow
-32      ncat_testis
-33      ncat_thyroid
-34      ncat_bladder
-```
+
+<table>
+<figcaption><b>Table 2: NCAT Materials</b></figcaption>
+<tr><td><b>material_id</b></td>	<td><b>Material</b></td></tr>
+<tr><td>0</td>	<td>ncat_water</td></tr>
+<tr><td>1</td>	<td>ncat_muscle</td></tr>
+<tr><td>2</td>	<td>	ncat_lung</td></tr>
+<tr><td>3</td>	<td>	ncat_dry_spine</td></tr>
+<tr><td>4</td>	<td>	ncat_dry_rib</td></tr>
+<tr><td>5</td>	<td>	ncat_adipose</td></tr>
+<tr><td>6</td>	<td>	ncat_blood</td></tr>
+<tr><td>7</td>	<td>	ncat_heart</td></tr>
+<tr><td>8</td>	<td>	ncat_kidney</td></tr>
+<tr><td>9</td>	<td>	ncat_liver</td></tr>
+<tr><td>10</td>	<td>	ncat_lymph</td></tr>
+<tr><td>11</td>	<td>	ncat_pancreas</td></tr>
+<tr><td>12</td>	<td>	ncat_intestine</td></tr>
+<tr><td>13</td>	<td>	ncat_skull</td></tr>
+<tr><td>14</td>	<td>	ncat_cartilage</td></tr>
+<tr><td>15</td>	<td>	ncat_brain</td></tr>
+<tr><td>16</td>	<td>	ncat_spleen</td></tr>
+<tr><td>17</td>	<td>      ncat_iodine_blood</td></tr>
+<tr><td>18</td>	<td>      ncat_iron</td></tr>
+<tr><td>19</td>	<td>      ncat_pmma</td></tr>
+<tr><td>20</td>	<td>      ncat_aluminum</td></tr>
+<tr><td>21</td>	<td>      ncat_titanium</td></tr>
+<tr><td>22 </td>	<td>     ncat_air</td></tr>
+<tr><td>23</td>	<td>      ncat_graphite</td></tr>
+<tr><td>24 </td>	<td>     ncat_lead</td></tr>
+<tr><td>25 </td>	<td>     ncat_breast_mammary</td></tr>
+<tr><td>26</td>	<td>      ncat_skin</td></tr>
+<tr><td>27 </td>	<td>     ncat_iodine</td></tr>
+<tr><td>28 </td>	<td>     ncat_eye_lens</td></tr>
+<tr><td>29</td>	<td>      ncat_ovary</td></tr>
+<tr><td>30 </td>	<td>     ncat_red_marrow</td></tr>
+<tr><td>31 </td>	<td>     ncat_yellow_marrow</td></tr>
+<tr><td>32</td>	<td>      ncat_testis</td></tr>
+<tr><td>33 </td>	<td>     ncat_thyroid</td></tr>
+<tr><td>34 </td>	<td>     ncat_bladder</td></tr>
+</table>
+
+
 
 ## Hybrid
 
