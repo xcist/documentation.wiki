@@ -287,7 +287,7 @@ The mesh syntax is described as follows:
 * the third line is an integer describing the total number of triangles that make up the phantom
 * Each line that follows consists of three sets of x,y,z coordinates that describe the three vertices of a triangle in three-dimensional space.
 
-Example: the file "tmod_lung_lesion_8mm.nrb" describes an 8 mm-long lesion of muscle material, made up of 80,636 triangles. The first sixlines of the file are shown below:
+Example: the file "tmod_lung_lesion_8mm.nrb" describes an 8 mm-long lesion of muscle material, made up of 80,636 triangles. The first six lines of the file are shown below:
 
 ```
 tmod_lung_lesion_8mm
