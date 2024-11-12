@@ -284,11 +284,11 @@ The polygonal mesh syntax is described as follows:
 * The file name starts with "tmod_" to indicate a mesh phantom
 * For each lesion model described in the file:
      * The first line describes the phantom object
-     * The second line denotes the [material](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Physics-Models-%28under-construction%29/_edit#:~:text=Table%202%3A%20NCAT%20Materials)
+     * The second line denotes the [material](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Physics-Models-(under-construction)#:~:text=Table%202%3A%20NCAT%20Materials)
      * The third line is an integer describing the total number of triangles that make up the phantom
      * Each line that follows consists of three sets of x,y,z coordinates that describe the three vertices of a triangle in three-dimensional space.
 
-https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Physics-Models-(under-construction)#:~:text=Table%202%3A%20NCAT%20Materials
+
 
 
 Example: the file "tmod_lung_lesion_8mm.nrb" describes six different lesion phantoms made up of muscle material: 8 mm-, 7 mm-, 6 mm-, 11 mm-, another 11 mm-, and another 6 mm-long lesion. The first six lines for the 8 mm and 7 mm phantoms are excerpted from "tmod_lung_lesion_8mm.nrb" below: the 8 mm is made up of 80,636 triangles, the 7 mm is made of 49,938 triangles:
