@@ -50,7 +50,7 @@ Because voxelized phantoms are specified as images, they can be visualized using
 [Viewing image files using ImageJ](NEW-‐-User-Manual-(under-construction)#viewing-xcist-image-files-using-imagej).
 
 The latter three phantom types are specified in text files, each with their own unique format. For details about those formats, see
-* [Phantom files: Analytic format](https://github.com/xcist/documentation/wiki/Phantom-files:-Analytic-format)
+* [Phantom files: Analytic format](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Physics-Models-(under-construction)#analytical--forbild)
 * [Phantom files: Polygonal format](https://github.com/xcist/documentation/wiki/Phantom-files:-Polygonal-format)
 * [Phantom files: NURBS format](https://github.com/xcist/documentation/wiki/Phantom-files:-NURBS-format)
 
