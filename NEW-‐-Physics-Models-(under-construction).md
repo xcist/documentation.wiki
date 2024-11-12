@@ -282,10 +282,11 @@ Body phantoms are described in the NCAT NURB syntax, while lesion phantoms are d
 
 The polygonal mesh syntax is described as follows:
 * The file name starts with "tmod_" to indicate a mesh phantom
-* The first line describes the phantom object
-* The second line denotes the material
-* The third line is an integer describing the total number of triangles that make up the phantom
-* Each line that follows consists of three sets of x,y,z coordinates that describe the three vertices of a triangle in three-dimensional space.
+* For each lesion model described in the file:
+     * The first line describes the phantom object
+     * The second line denotes the material
+     * The third line is an integer describing the total number of triangles that make up the phantom
+     * Each line that follows consists of three sets of x,y,z coordinates that describe the three vertices of a triangle in three-dimensional space.
 
 Example: the file "tmod_lung_lesion_8mm.nrb" describes six different lesion phantoms made up of muscle material: 8 mm-, 7 mm-, 6 mm-, 11 mm-, another 11 mm-, and another 6 mm-long lesion. The first six lines for the 8 mm and 7 mm phantoms are excerpted from "tmod_lung_lesion_8mm.nrb" below: the 8 mm is made up of 80,636 triangles, the 7 mm is made of 49,938 triangles:
 
