@@ -50,7 +50,7 @@ Because voxelized phantoms are specified as images, they can be visualized using
 [Viewing image files using ImageJ](NEW-‐-User-Manual-(under-construction)#viewing-xcist-image-files-using-imagej).
 
 The latter three phantom types are specified in text files, each with their own unique format. For details about those formats, see
-* [Phantom files: Analytic format](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Physics-Models-(under-construction)#analytical--forbild-file-format)
+* [Phantom files: Analytic format](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Physics-Models-(under-construction)#analytical-file-format)
 * [Phantom files: Polygonal format](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Physics-Models-(under-construction)#polygonal-file-format)
 * [Phantom files: NURBS format](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Physics-Models-(under-construction)#nurb-file-format)
 
@@ -145,7 +145,7 @@ All experiments were performed under the following conditions:
 5.	Oversampling of 11 was used when voxelizing the phantoms.<br>
 
 
-## Analytical / FORBILD File Format
+## Analytical File Format
 <img align="right" width="20%" src="https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_Section_18.2.png">
 
 CatSim was originally developed to simulate the following analytic objects: cylinders, ellipsoids, boxes, and clipping planes. Subsequently, the capability to simulate other analytic objects has been added including hyperboloids of one plane, hyperboloids of two planes, cones, and tori (see figure to the right). However, the FORBILD syntax does not support all these objects. For this and other reasons, we developed a new phantom format that’s based on Matlab syntax. We use the extension <code>.ppm</code> for the new (Matlab-based) format.
