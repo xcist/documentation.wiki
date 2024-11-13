@@ -90,49 +90,49 @@ Therefore, it's preferable to first open a command window, then run the executab
 1. Close the plot, and press a key when prompted. After several seconds (while the executable cleans up and closes), you should get a command prompt.
 
 Example:
+<ul>
+Note that your command prompt, to the left of the '>', will be different from mine, shown in this example.
+Also, the path to the executable (to the right of the '>' in the first line), depends on where you unzipped the executable code that you downloaded.
+</ul>
 
->Note that your command prompt, to the left of the '>', will be different from mine, shown in this example.
->Also, the path to the executable (to the right of the '>' in the first line), depends on where you unzipped the executable code that you downloaded.
-
-    C:\Users\user_name>cd C:\Catsim\main-master\EXE
-
-    C:\Catsim\main-master\EXE>catsim
-    Airscan
-    Loading GEANT4/EDLP97 cross section database...compton..rayleigh..photo..scatter..form..done
-    Scan sim time: 4.5 s
-    Offset scan
-    Scan sim time: 0.3 s
-    Phantom scan
-    in C> Preparing to allocate memory for material volume data...
-    in C> Allocated memory for image volume for material  1
-    in C> Copying data for material  1 into C memory...in C>  done.
-    in C> Allocated memory for image volume for material  2
-    in C> Copying data for material  2 into C memory...in C>  done.
-    in C> Allocated a total of      2 MB.
-    Simulated view 80/800, time: 10.8 s
-    Simulated view 160/800, time: 21.4 s
-    Simulated view 240/800, time: 32.5 s
-    Simulated view 320/800, time: 43.1 s
-    Simulated view 400/800, time: 53.5 s
-    Simulated view 480/800, time: 64.1 s
-    Simulated view 560/800, time: 74.6 s
-    Simulated view 640/800, time: 85.8 s
-    Simulated view 720/800, time: 96.5 s
-    Simulated view 800/800, time: 107.0 s
-    Scan sim time: 107.0 s
-    Prep view
-    Simulation is done
+```
+C:\Users\user_name>cd C:\Catsim\main-master\EXE
+C:\Catsim\main-master\EXE>catsim
+Airscan
+Loading GEANT4/EDLP97 cross section database...compton..rayleigh..photo..scatter..form..done
+Scan sim time: 4.5 s
+Offset scan
+Scan sim time: 0.3 s
+Phantom scan
+in C> Preparing to allocate memory for material volume data...
+in C> Allocated memory for image volume for material  1
+in C> Copying data for material  1 into C memory...in C>  done.
+in C> Allocated memory for image volume for material  2
+in C> Copying data for material  2 into C memory...in C>  done.
+in C> Allocated a total of      2 MB.
+Simulated view 80/800, time: 10.8 s
+Simulated view 160/800, time: 21.4 s
+Simulated view 240/800, time: 32.5 s
+Simulated view 320/800, time: 43.1 s
+Simulated view 400/800, time: 53.5 s
+Simulated view 480/800, time: 64.1 s
+Simulated view 560/800, time: 74.6 s
+Simulated view 640/800, time: 85.8 s
+Simulated view 720/800, time: 96.5 s
+Simulated view 800/800, time: 107.0 s
+Scan sim time: 107.0 s
+Prep view
+Simulation is done
     
-    Press any key to continue . . .
+Press any key to continue . . .
     
-    C:\Catsim\main-master\EXE>
+C:\Catsim\main-master\EXE>
+```
 
----
-
-> **Once complete, you may ask: What happened? What were the inputs and outputs? How do I know it really worked?**
->
-> You can find answers to those questions and more here: [Viewing XCIST image files using ImageJ](#Viewing-XCIST-image-files-using-ImageJ).
-
+<ul>
+Once complete, you may ask: What happened? What were the inputs and outputs? How do I know it really worked?<br>
+You can find answers to those questions and more here: [Viewing XCIST image files using ImageJ](#Viewing-XCIST-image-files-using-ImageJ).
+</ul>
 
 
 
@@ -425,7 +425,7 @@ In ImageJ,
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_02.PNG)
 
->Note that the image is rotated and flipped - that's because CatSim's image file format (column, row) is different from ImageJ's expectation.
+<ul>Note that the image is rotated and flipped - that's because CatSim's image file format (column, row) is different from ImageJ's expectation.</ul>
 
 4. Select Image -> Transform -> Rotate 90 degrees Right.
 
@@ -434,12 +434,13 @@ In ImageJ,
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_03.PNG)
 
 ##### Rotate-flip shortcuts
->
->**So that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:**
->
->Plugins -> Shortcuts -> Add Shortcut, Dropdown F1, Dropdown "Rotate 90 Degrees Right", OK.
->
->Plugins -> Shortcuts -> Add Shortcut, Dropdown F2, Dropdown "Flip Horizontally", OK.
+<ul>
+<b>So that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:</b>
+
+Plugins -> Shortcuts -> Add Shortcut, Dropdown F1, Dropdown "Rotate 90 Degrees Right", OK.
+
+Plugins -> Shortcuts -> Add Shortcut, Dropdown F2, Dropdown "Flip Horizontally", OK.
+</ul>
 
 6. Select File -> Import -> Raw, browse to CatSim_logo.density_2 (location depends on your installation of XCIST), and click Open.
 
