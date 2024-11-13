@@ -89,11 +89,10 @@ Therefore, it's preferable to first open a command window, then run the executab
 1. When the simulation is complete, a plot should open.
 1. Close the plot, and press a key when prompted. After several seconds (while the executable cleans up and closes), you should get a command prompt.
 
-Example:
-<ul>
-Note that your command prompt, to the left of the '>', will be different from mine, shown in this example.
+<b>Example:</b><br>
+Note that your command prompt, to the left of the '>', will be different from mine, shown in this example.<br>
 Also, the path to the executable (to the right of the '>' in the first line), depends on where you unzipped the executable code that you downloaded.
-</ul>
+
 
 ```
 C:\Users\user_name>cd C:\Catsim\main-master\EXE
@@ -129,16 +128,16 @@ Press any key to continue . . .
 C:\Catsim\main-master\EXE>
 ```
 
-<ul>
+
 Once complete, you may ask: What happened? What were the inputs and outputs? How do I know it really worked?<br>
 You can find answers to those questions and more here: [Viewing XCIST image files using ImageJ](#Viewing-XCIST-image-files-using-ImageJ).
-</ul>
+
 
 
 
 # Software architecture
 
-CatSim is written in Python (py-files) and C (c-files)<br>
+CatSim is written in Python (py-files) and C (C files)<br>
 
 The intersection lengths <i>l<sub>iso</i> are computed in the projector. This is CatSim’s engine and it is written in C for efficiency. In the case of analytic objects, all object intersections for a given line are sorted and the incremental path lengths are computed. For voxelized objects, path lengths are computed using the Distance Driven Projector. The Monte Carlo scatter and dose simulations also support voxelized objects. <br>
 
@@ -263,9 +262,9 @@ Simulation experiments are defined by five configuration files
 * Physics_name.cfg : configuration file that defines the simulation-level parameters that determine the accuracy at which the simulation is performed
 * Recon_name.cfg : configuration file that defines the reconstruction parameters
 
-We recommend to stick to these configuration filename conventions and parameter grouping. This will allow for easily mix-and-matching phantoms, scanner models, etc.
+We recommend sticking to these configuration filename conventions and parameter grouping. This will allow for easily mix-and-matching phantoms, scanner models, etc.
 
-The specific configuration parameters include :
+The specific configuration parameters include:
 
 #* Scanner geometry
 scanner.detectorCallback = "Detector_ThirdgenCurved" # name of function that defines the detector shape and model
@@ -433,14 +432,11 @@ In ImageJ,
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_03.PNG)
 
-##### Rotate-flip shortcuts
+<ul><b>Rotate-flip shortcuts:</b> So that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:
 <ul>
-<b>So that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:</b>
-
-Plugins -> Shortcuts -> Add Shortcut, Dropdown F1, Dropdown "Rotate 90 Degrees Right", OK.
-
+Plugins -> Shortcuts -> Add Shortcut, Dropdown F1, Dropdown "Rotate 90 Degrees Right", OK.<br>
 Plugins -> Shortcuts -> Add Shortcut, Dropdown F2, Dropdown "Flip Horizontally", OK.
-</ul>
+</ul></ul>
 
 6. Select File -> Import -> Raw, browse to CatSim_logo.density_2 (location depends on your installation of XCIST), and click Open.
 
@@ -494,7 +490,7 @@ In ImageJ,
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_02.PNG)
 
-> You are now looking at a projection of the phantom from one angle (looking through the phantom edgewise). The vertical lines are because the phantom is constant in the Z direction; the variation in the X direction is due to the various path lengths through the features in the phantom.
+<ul> You are now looking at a projection of the phantom from one angle (looking through the phantom edgewise). The vertical lines are because the phantom is constant in the Z direction; the variation in the X direction is due to the various path lengths through the features in the phantom.</ul>
 
 5. You can quickly zoom in in the image by pressing control-+. Do this five times and you should see:
 
@@ -516,9 +512,9 @@ and the image should look like this:
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_07.PNG)
 
-> With this relatively narrow window, you can see that there is some variability along each column in the image; this is due to the noise introduced by the simulated X-ray and detector physics.
->
->You can move the "Level" slider in the "W&L" dialog box to vary the brightness - this will allow viewing the noise along each column.
+<ul> With this relatively narrow window, you can see that there is some variability along each column in the image; this is due to the noise introduced by the simulated X-ray and detector physics.
+
+You can move the "Level" slider in the "W&L" dialog box to vary the brightness - this will allow viewing the noise along each column.</ul>
 
 9. Until now, you have been looking at one projection from an angle midway through the scan. To review other projections, move the slider at the bottom of the image window.
 
@@ -557,19 +553,19 @@ Once we read in images, most visualization tools (including ImageJ) permit scali
     recon.sliceCount = 1             # number of slices to reconstruct
     recon.sliceThickness = 1.0       # reconstruction inter-slice interval (in mm)
 
-> Background information: The detector's pixel dimensions are specified at the detector. At isocenter (the center of rotation of the scanner), the resulting "native" voxel size is determined by the scanner's geometric magnification, which is the source-to-detector distance (SDD) divided by the source-to-isocenter distance (SID). All the relevant parameters are specified in [Scanner.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Scanner.cfg):
+Background information: The detector's pixel dimensions are specified at the detector. At isocenter (the center of rotation of the scanner), the resulting "native" voxel size is determined by the scanner's geometric magnification, which is the source-to-detector distance (SDD) divided by the source-to-isocenter distance (SID). All the relevant parameters are specified in [Scanner.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Scanner.cfg):
 
     scanner.sid = 540.0              # source-to-iso distance (in mm)
     scanner.sdd = 950.0              # source-to-detector distance (in mm)
     scanner.detectorColSize = 1.0    # detector column pitch or size (in mm)
     scanner.detectorRowSize = 1.0    # detector row pitch or size (in mm)
 
->The "native" voxel dimensions at isocenter are the pixel dimensions at the detector divided by the geometric magnification. For this example, M = SDD/SID = 950 mm/540 mm = 1.76, and the "native" voxel dimensions at isocenter are 1.0 mm/1.76 = 0.57 mm.
->
->A reconstruction can be done using the native voxel size, but it doesn't necessarily need to be that, and a slightly larger voxel size could be chosen  to maintain the scanner's native 500-mm FOV (the native FOV is determined by the detector geometry and the SDD, and is 500 mm for this example scanner).
->However, for this recon, a 300-mm FOV was chosen, to zoom in on the phantom, which is approximately 220 mm in diameter. The resulting pixel size in the reconstructed image is 300 mm / 512 pixels = 0.586 mm/pixel.
+The "native" voxel dimensions at isocenter are the pixel dimensions at the detector divided by the geometric magnification. For this example, M = SDD/SID = 950 mm/540 mm = 1.76, and the "native" voxel dimensions at isocenter are 1.0 mm/1.76 = 0.57 mm.<br>
 
-XCIST's reconstruction tools have been implemented, but we are currently in the process of integrating and testing these. Therefore, The example that you ran did not produce reconstructed images. However, we provided an example image for review (reconstructed by Mingye, using the projections that you reviewed and a "manual" reconstruction tool).
+A reconstruction can be done using the native voxel size, but it doesn't necessarily need to be that, and a slightly larger voxel size could be chosen  to maintain the scanner's native 500-mm FOV (the native FOV is determined by the detector geometry and the SDD, and is 500 mm for this example scanner).
+However, for this recon, a 300-mm FOV was chosen, to zoom in on the phantom, which is approximately 220 mm in diameter. The resulting pixel size in the reconstructed image is 300 mm / 512 pixels = 0.586 mm/pixel.<br>
+
+XCIST's reconstruction tools have been implemented, but we are currently in the process of integrating and testing these. Therefore, The example that you ran did not produce reconstructed images. However, we provided an example image for review (reconstructed by Mingye, using the projections that you reviewed and a "manual" reconstruction tool).<br>
 
 ##### Viewing the file
 
@@ -585,7 +581,7 @@ In ImageJ,
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_02.PNG)
 
-> Note that the size of the CatSim logo appears to be smaller than that of the original phantom in the above figures. That is due to the choice of a 300-mm FOV. If a 220-mm FOV had been specified, they should have appeared identical in size. However, the choice of a 300-mm FOV provides the opportunity to evaluate the geometric scaling of the entire simulation & reconstruction process.
+<ul> Note that the size of the CatSim logo appears to be smaller than that of the original phantom in the above figures. That is due to the choice of a 300-mm FOV. If a 220-mm FOV had been specified, they should have appeared identical in size. However, the choice of a 300-mm FOV provides the opportunity to evaluate the geometric scaling of the entire simulation & reconstruction process.</ul>
 
 4. Using ImageJ, you can compare the size of the logo in the original phantom with the size of the logo in the reconstructed image by scaling both images to mm using Image -> Properties. You can then measure the same feature in each image using ImageJ's line tool. I found the images to be in close agreement (below). This isn't perfectly precise due to the manual line drawing, but it's reasonable confirmation that the entire simulation chain is working correctly from a geometric perspective.
 
