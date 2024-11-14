@@ -1,15 +1,16 @@
 <b> THIS IS THE NEW HOME PAGE UNDER CONSTRUCTION </B>
 
- * [CatSim](#catsim)
+* [here](#what-is-catsim?)
+* [here](#what-is-xcist?) 
  
-# What is CatSim? What is XCIST?
-
+# What is CatSim? 
 **CatSim** is a CT and X-ray simulator created by GE HealthCare in 2002 and continuously improved since then.
 CatSim includes detailed physics models for realistic simulation of X-ray imaging systems.
 CatSim was originally designed specifically for computed tomography (CT), but later has also been adapted for mammography and other X-ray applications.
 CatSim is intended to be easy to use but also to be flexible so users can define their own simulation parameters and integrate their own custom simulation models.
 CatSim also includes digital phantoms, reconstruction algorithms, and radiation dose simulation capability.
 
+# What is XCIST?
 **XCIST** stands for _X-ray-based Cancer Imaging Simulation Toolkit_. XICST is an open-source simulation toolkit funded by NIH NCI ITCR grant U01CA231860 and includes:
 * CatSim (open-source Python version)
 * CT reconstruction algorithms
