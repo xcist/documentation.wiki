@@ -1,5 +1,6 @@
 <b> THIS IS THE NEW HOME PAGE UNDER CONSTRUCTION </B>
 
+# Content
 * [What is CatSim?](#what-is-catsim?)
 * [What is XCIST?](#what-is-xcist?) 
 * [News](#news) 
@@ -27,12 +28,12 @@ Latest updates, for full history please see [Release Notes](https://github.com/x
 # Wiki Structure
 This Wiki is organized into the following pages: <br>
 * Home Page<br>
-* Use Conditions<br>
 * About<br>
-* Quick Start Guide<br>
-* Installation Guide<br>
-* User Manual<br>
-* Physics Models<br>
 * FAQ<br>
-* For Developers<br>
+* For developers<br>
+* Installation Guide<br>
+* Physics Models<br>
+* Quick Start Guide<br>
+* Use Conditions<br>
+* User Manual<br>
 
