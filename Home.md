@@ -3,7 +3,7 @@
 # Content
 * [What is CatSim?](#what-is-catsim?)
 * [What is XCIST?](#what-is-xcist?) 
-* [News](#news) 
+* [Latest News](#latest-news) 
 * [Wiki Structure](#wiki-structure) 
  
 # What is CatSim? 
@@ -23,9 +23,9 @@ CatSim also includes digital phantoms, reconstruction algorithms, and radiation 
 More details are found in our XCIST overview publication: https://doi.org/10.1088/1361-6560/ac9174
 
 # Latest News
-We're refining the WIKI pages.
+"We're currently refining the WIKI pages."
 
-For a full history please see [Release Notes](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-(under-construction)#release-notes) in the [About](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-(under-construction)) Wiki page.
+For a full release history please see [Release Notes](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-(under-construction)#release-notes) in the [About](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-(under-construction)) Wiki page.
 
 # Wiki Structure
 This Wiki is organized into the following pages: <br>
