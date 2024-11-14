@@ -456,7 +456,7 @@ You have now viewed the phantom files for input to CatSim. If you ran the exampl
 
 The output format depends on parameters that are specified in several configuration files (*.cfg). Four output files are produced by a typical scan:  *.offset, *.air, *.scan, and *.prep, where * is the resultsName specified in Protocol.cfg, [example here](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Protocol.cfg).
 
-> These files are always in "float" (32-bit) datatype.
+<ul>These files are always in "float" (32-bit) datatype.</ul>
 
 *.offset and *.air are usually relatively simple, so we will focus on *.scan and *.prep. These files are "sinograms" - three-dimensional files of dimensions (NumRows, NumColumns, NumViews). *.scan files can have a very wide dynamic range, so they're generally difficult to visualize. *.prep files are usually "post-log", i.e., contain the log of the data from *.scan files. Therefore, they're easier to visualize.
 
@@ -508,7 +508,7 @@ In ImageJ,
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_06.PNG)
 
-and the image should look like this:
+<ul>and the image should look like this:</ul>
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_07.PNG)
 
@@ -520,19 +520,20 @@ You can move the "Level" slider in the "W&L" dialog box to vary the brightness -
 
 10. You can save a video of the projections: File -> Save as -> AVI. Here is the [video](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_08.AVI) I saved. You should be able to download it and view it with your computer's video viewer.
 
-As you can see, it saved the entire un-zoomed images - not very interesting, because the pixels are too small.
+<ul>As you can see, it saved the entire un-zoomed images - not very interesting, because the pixels are too small.</ul>
 
 11. So, you can crop the entire stack of projections. First, drag a rectangle over the zoomed image (note the yellow boundary in this image:
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_09.PNG)
 
-Then select Image -> Crop.
+<ul>Then select Image -> Crop.</ul>
 
 12. Make another video, but use a faster playback speed:
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_10.PNG)
 
-[Here's what I got.](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_11.avi) Voila!
+&nbsp;&nbsp;&nbsp;&nbsp;[Here's what I got.](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_11.avi) Voila!
+
 
 ### Output files
 
@@ -540,7 +541,7 @@ Then select Image -> Crop.
 
 ##### File format
 
-<ul>These files are always in "float" (32-bit) datatype.</ul>
+These files are always in "float" (32-bit) datatype.
 
 In XCIST, reconstructed images are stored individually; therefore, only the XY matrix size is required to view the images. However, it is often helpful to review an entire image "stack" and scroll through the slices. Therefore, to read in a reconstructed dataset, we want to know the XY matrix size and the number of slices.
 
