@@ -1,9 +1,18 @@
 <b> THIS IS THE NEW HOME PAGE UNDER CONSTRUCTION </B>
 
-# What is XCIST? What is CatSim?
-The open-source XCIST project for X-ray-based cancer imaging aims to develop a simulation tool (CatSim) for accurate simulation of the X-ray and CT imaging process, including state-of-the-art CT reconstruction algorithms, detailed and realistic digital representations of patients (“phantoms”) with and without realistic tumors, and a dose estimation tool. More details in our publication: https://doi.org/10.1088/1361-6560/ac9174
+# What is CatSim? What is XCIST?
 
-The simulation software contained within XCIST is a new, Python version of CatSim. CatSim stands for “computer assisted tomography simulator”. CatSim is software for simulating X-ray projections, including those for computed tomography (CT). CatSim is a simple customizable set of functions that incorporates many of the physical phenomena underlying X-ray projection formation. Its flexibility allows the user to define new features and components, resulting in an improvement and enlargement of its main purposes.
+CatSim is a CT and X-ray simulator created by GE HealthCare in 2002 and continuously improved since then.
+CatSim includes detailed physics models for realistic simulation of X-ray imaging systems (including dose simulation).
+It was originally designed specifically for computed tomography (CT), but since has also been adapted for mammography and other X-ray applications.
+CatSim is intended to be easy to use but at the same time offer the flexibility for users to define their own parameters and integrate their own physics models.
+
+XCIST (X-ray-based Cancer Imaging Simulation Toolkit) is an open-source simulation toolkit funded by NCI ITCR grant
+XCIST includes:
+* an open-source Python version of CatSim
+* CT reconstruction algorithms
+* A set of XCAT phantoms: detailed and realistic digital representations of patients (“phantoms”) with and without realistic tumors
+More details are found in our XCIST overview publication: https://doi.org/10.1088/1361-6560/ac9174
 
 # News
 Latest updates, for full history please see [Release Notes](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-(under-construction)#release-notes) in the [About](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-(under-construction)) Wiki page.
