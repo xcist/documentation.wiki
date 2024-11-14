@@ -432,11 +432,11 @@ In ImageJ,
 
 ![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_03.PNG)
 
-<ul><b>Rotate-flip shortcuts:</b> So that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:
-<ul>
-Plugins -> Shortcuts -> Add Shortcut, Dropdown F1, Dropdown "Rotate 90 Degrees Right", OK.<br>
-Plugins -> Shortcuts -> Add Shortcut, Dropdown F2, Dropdown "Flip Horizontally", OK.
-</ul></ul>
+<ul><b>Rotate-flip shortcuts:</b> so that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:
+
+* Plugins -> Shortcuts -> Add Shortcut, Dropdown F1, Dropdown "Rotate 90 Degrees Right", OK.<br>
+* Plugins -> Shortcuts -> Add Shortcut, Dropdown F2, Dropdown "Flip Horizontally", OK.
+</ul>
 
 6. Select File -> Import -> Raw, browse to CatSim_logo.density_2 (location depends on your installation of XCIST), and click Open.
 
@@ -540,7 +540,7 @@ Then select Image -> Crop.
 
 ##### File format
 
-> These files are always in "float" (32-bit) datatype.
+<ul>These files are always in "float" (32-bit) datatype.</ul>
 
 In XCIST, reconstructed images are stored individually; therefore, only the XY matrix size is required to view the images. However, it is often helpful to review an entire image "stack" and scroll through the slices. Therefore, to read in a reconstructed dataset, we want to know the XY matrix size and the number of slices.
 
