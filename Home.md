@@ -7,11 +7,12 @@ CatSim includes detailed physics models for realistic simulation of X-ray imagin
 It was originally designed specifically for computed tomography (CT), but later has also been adapted for mammography and other X-ray applications.
 CatSim is intended to be easy to use but at the same time offer the flexibility for users to define their own parameters and integrate their own customized simulation models.
 
-XCIST (X-ray-based Cancer Imaging Simulation Toolkit) is an open-source simulation toolkit funded by NCI ITCR grant U01CA231860.
+XCIST stands for X-ray-based Cancer Imaging Simulation Toolkit: an open-source simulation toolkit funded by NCI ITCR grant U01CA231860.
 XCIST includes:
-* an open-source Python version of CatSim
+* CatSim (open-source Python version)
 * CT reconstruction algorithms
 * A set of XCAT phantoms: detailed and realistic digital representations of patients (“phantoms”) with and without realistic tumors
+
 More details are found in our XCIST overview publication: https://doi.org/10.1088/1361-6560/ac9174
 
 # News
