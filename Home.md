@@ -1,7 +1,9 @@
 <b> THIS IS THE NEW HOME PAGE UNDER CONSTRUCTION </B>
 
-* [here](#what-is-catsim?)
-* [here](#what-is-xcist?) 
+* [What is CatSim?](#what-is-catsim?)
+* [What is XCIST?](#what-is-xcist?) 
+* [News](#news) 
+* [Wiki structure](#wiki-structure) 
  
 # What is CatSim? 
 **CatSim** is a CT and X-ray simulator created by GE HealthCare in 2002 and continuously improved since then.
