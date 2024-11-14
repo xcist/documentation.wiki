@@ -418,11 +418,11 @@ In ImageJ,
 
 2. In the dialog box, enter the data (which you learned from the .json file discussed in [Phantom files: Voxelized format](https://github.com/xcist/phantoms-voxelized) as shown, and click OK.
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_01.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_01.PNG)
 
 3. You should see an image that looks like this:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_02.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_02.PNG)
 
 <ul>Note that the image is rotated and flipped - that's because CatSim's image file format (column, row) is different from ImageJ's expectation.</ul>
 
@@ -430,7 +430,7 @@ In ImageJ,
 
 5. Select Image -> Transform -> Flip Horizontally. The image should now look like this:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_03.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_03.PNG)
 
 <ul><b>Rotate-flip shortcuts:</b> so that you can quickly do this rotate/flip when you load XCIST images, you can add shortcuts to ImageJ:
 
@@ -444,7 +444,7 @@ In ImageJ,
 
 8. Press F1, then F2. You should see this image:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_04.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_001_04.PNG)
 
 You have now viewed the phantom files for input to CatSim. If you ran the example simulation that uses these, you can now view the results.
 
@@ -484,33 +484,33 @@ In ImageJ,
 
 2. In the dialog box, enter the data (which you learned from the *.cfg files above) as shown, and click OK.
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_01.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_01.PNG)
 
 3. You should see this image:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_02.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_02.PNG)
 
 <ul> You are now looking at a projection of the phantom from one angle (looking through the phantom edgewise). The vertical lines are because the phantom is constant in the Z direction; the variation in the X direction is due to the various path lengths through the features in the phantom.</ul>
 
 4. You can quickly zoom in in the image by pressing control-+. Do this five times and you should see:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_03.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_03.PNG)
 
 5. ImageJ automatically chooses a window/level. You can change it by selecting Image -> Adjust -> Window/Level. You should see this:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_04.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_04.PNG)
 
 6. click "Set", enter these, and press "OK":
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_05.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_05.PNG)
 
 7. You should see:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_06.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_06.PNG)
 
 <ul>and the image should look like this:</ul>
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_07.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_07.PNG)
 
 <ul> With this relatively narrow window, you can see that there is some variability along each column in the image; this is due to the noise introduced by the simulated X-ray and detector physics.
 
@@ -524,13 +524,13 @@ You can move the "Level" slider in the "W&L" dialog box to vary the brightness -
 
 10. So, you can crop the entire stack of projections. First, drag a rectangle over the zoomed image (note the yellow boundary in this image:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_09.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_09.PNG)
 
 <ul>Then select Image -> Crop.</ul>
 
 11. Make another video, but use a faster playback speed:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_10.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_10.PNG)
 
 &nbsp;&nbsp;&nbsp;&nbsp;[Here's what I got.](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_11.avi) Voila!
 
@@ -576,17 +576,17 @@ In ImageJ,
 
 2. In the dialog box, enter the data (which you learned from the *.cfg files above) as shown, and click OK.
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_01.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_01.PNG)
 
 3. Assuming that you installed the [ImageJ rotate-flip shortcuts](#Rotate-flip-shortcuts), press F1, then F2. You should see this image:
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_02.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_02.PNG)
 
 <ul> Note that the size of the CatSim logo appears to be smaller than that of the original phantom in the above figures. That is due to the choice of a 300-mm FOV. If a 220-mm FOV had been specified, they should have appeared identical in size. However, the choice of a 300-mm FOV provides the opportunity to evaluate the geometric scaling of the entire simulation & reconstruction process.</ul>
 
 4. Using ImageJ, you can compare the size of the logo in the original phantom with the size of the logo in the reconstructed image by scaling both images to mm using Image -> Properties. You can then measure the same feature in each image using ImageJ's line tool. I found the images to be in close agreement (below). This isn't perfectly precise due to the manual line drawing, but it's reasonable confirmation that the entire simulation chain is working correctly from a geometric perspective.
 
-![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_03.PNG)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_03.PNG)
 
 ### You have now reviewed images from XCIST's entire image chain. Congratulations!
 
