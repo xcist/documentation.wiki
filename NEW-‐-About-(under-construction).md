@@ -1,3 +1,9 @@
+# Content
+* [Latest News](#latest-news) 
+* [What is CatSim?](#what-is-catsim?)
+* [What is XCIST?](#what-is-xcist?) 
+* [Wiki Structure](#wiki-structure) 
+
 #  Acknowledgements
 The X-ray-based cancer imaging simulation toolkit (XCIST) project is supported by the National Cancer Institute of the National Institutes of Health under Award Number U01CA231860 (ITCR grant).
 
