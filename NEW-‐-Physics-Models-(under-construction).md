@@ -108,7 +108,7 @@ In general, we recommend that the voxelized phantom contain voxels where<br>
 
 In some cases, a voxelized phantom with somewhat large voxels (e.g. > 1 mm) may be perfectly adequate for the application. But typically, the voxelized phantom should have sub-millimeter voxels.<br>
 
-The effect of the choice of phantom voxel size relative to reconstruction voxel size is illustrated in section [Voxelized projector validation](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Physics-Models-%28under-construction%29/_edit#voxelized-projector-validation).<br>
+The effect of the choice of phantom voxel size relative to reconstruction voxel size is illustrated in section [Voxelized projector validation](Physics-Models-%28under-construction%29/_edit#voxelized-projector-validation).<br>
 
 Because voxelized phantoms are image volumes for each material, the total memory required for a phantom of many materials could be large, especially if the phantom represents a large object (in XY and Z), is made with high resolution (many small voxels), and includes many materials.<br>
 
