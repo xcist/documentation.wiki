@@ -1,8 +1,8 @@
-* [Acknowledgements](#latest-news) 
+* [Acknowledgements](#latest-news)
 * [Key Contributors](#what-is-catsim?)
 * [History](#what-is-xcist?) 
-* [Release notes](#wiki-structure) 
-* [Citations](#wiki-structure) 
+* [Release notes](https://github.com/xcist/documentation/wiki/Release-notes) 
+* [Citations](https://github.com/xcist/documentation/wiki/Citations) 
 
 
 #  Acknowledgements
