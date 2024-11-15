@@ -2,4 +2,4 @@
 * [Key Contributors](https://github.com/xcist/documentation/wiki/Key-Contributors)
 * [History](https://github.com/xcist/documentation/wiki/History) 
 * [Release notes](https://github.com/xcist/documentation/wiki/Release-notes) 
-* [Citations](https://github.com/xcist/documentation/wiki/Citations) 
+* [XCIST Citations](https://github.com/xcist/documentation/wiki/Citations) 
