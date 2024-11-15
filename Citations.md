@@ -1,4 +1,4 @@
-XCIST citations can be found in the following links:
+
 
 1. [Deep learning for tomographic image reconstruction](https://www.nature.com/articles/s42256-020-00273-z.)
 [G Wang](https://scholar.google.com/citations?user=pjK2mQwAAAAJ&hl=en&oi=sra), [JC Ye](https://scholar.google.com/citations?user=HNMjoNEAAAAJ&hl=en&oi=sra), [B De Man](https://scholar.google.com/citations?user=ATJT5oUAAAAJ&hl=en&oi=sra) - Nature machine intelligence, 2020 - nature.com
