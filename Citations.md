@@ -1074,3 +1074,8 @@ M Anna
 1. [CITATION] THESE POUR LE DOCTORAT EN MEDECINE
 D DELACOUR - 2018
 [Related articles](https://scholar.google.com/scholar?q=related:ldvOOVU6UYEJ:scholar.google.com/&scioq=&hl=en&as_sdt=5,33&sciodt=0,33)
+
+
+
+
+[Back to "About" menu](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-(under-construction))
