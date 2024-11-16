@@ -357,3 +357,7 @@ _(not required if you only use the executable version)_<br><br>
   
 _**Recommended:** A Python development environment (IDE), e.g., VSCode, PyCharm; Or use an editor that provides python syntax checking, such as Notepad++._
  
+
+
+
+[Back to Main menu](https://github.com/xcist/documentation/wiki)
