@@ -6,7 +6,7 @@ CatSim is intended to be easy to use but also to be flexible so users can define
 CatSim also includes digital phantoms, reconstruction algorithms, and radiation dose simulation capability.
 
 # What is XCIST?
-**XCIST** stands for _X-ray-based Cancer Imaging Simulation Toolkit_. XICST is an open-source simulation toolkit funded by NIH NCI ITCR grant U01CA231860 and includes:
+**XCIST** stands for _X-ray-based Cancer Imaging Simulation Toolkit_. XCIST is an open-source simulation toolkit funded by NIH NCI ITCR grant U01CA231860 and includes:
 * CatSim (open-source Python version)
 * CT reconstruction algorithms
 * A set of XCAT phantoms: digital representations of patients with and without realistic tumors
