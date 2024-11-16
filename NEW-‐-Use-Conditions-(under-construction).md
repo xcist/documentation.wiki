@@ -3,4 +3,9 @@
 https://github.com/xcist/main/blob/master/licenses/LICENSE
 
 # How to refer to XCIST in publications
-The authors request that any publications that rely on CatSim cite the project by referencing the used release on GitHub and/or a [relevant publication found on ResearchGate](https://www.researchgate.net/project/XCIST-X-ray-based-Cancer-Imaging-Toolkit).
+The authors request that any publications that rely on XCIST include a reference to its release number, to our XCIST overview publication, and to the XCIST GitHub website.
+For example: "All simulations were performed with the CatSim simulator in the open-source X-ray and CT simulation toolkit XCIST (release 1.4.4) [1-2].
+
+[1] Wu, M., FitzGerald, P., Zhang, J., Segars, W.P., Yu, H., Xu, Y. and De Man, B., 2022. XCIST—an open access x-ray/CT simulation toolkit. Physics in Medicine & Biology, 67(19), p.194002.
+
+[2] XCIST WIKI pages. URL:https://github.com/xcist/documentation/wiki.
