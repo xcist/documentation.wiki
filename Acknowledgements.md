@@ -8,4 +8,4 @@ The XCIST toolkit includes spectra produced using XSPECT (https://websites.umich
 
 
 
-[Back to About menu](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-(under-construction))
+[Back to "About" menu](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-(under-construction))
