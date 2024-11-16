@@ -5,3 +5,7 @@
 * If you're on an newer MacOS computer that uses the M1 chip, make sure that your Anaconda installation is for the M1 and not x86_64. Anaconda added support for M1 only in 2022. https://www.anaconda.com/blog/new-release-anaconda-distribution-now-supporting-m1
 
 
+
+
+
+[Back to Main menu](https://github.com/xcist/documentation/wiki)
