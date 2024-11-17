@@ -3,7 +3,7 @@ The standard components are being developed by:
   - [Mingye Wu](https://www.linkedin.com/in/mingye-wu-b20844133/) (XCIST lead developer and physics modeling)
   - [Bruno De Man](https://scholar.google.com/citations?user=ATJT5oUAAAAJ&hl=en&oi=sra) (XCIST principal investigator and CatSim creator)
   - [Samit Basu](https://www.linkedin.com/in/samit-basu-23471533/) (CatSim creator)
-  - [Jed Pack](https://scholar.google.com/citations?user=ATJT5oUAAAAJ&hl=en&oi=sra) (CatSim re-creator)
+  - [Jed Pack](https://www.linkedin.com/in/jed-pack-9501118/) (CatSim re-creator)
   - [Stephen Araujo](https://www.linkedin.com/in/stephen-araujo-83067015/)  (Experimental validation)
   - [Paul FitzGerald](https://scholar.google.com/citations?hl=en&user=KLSdyCcAAAAJ)  (Experimental validation)
   - [Jiayong Zhang](https://scholar.google.com/citations?hl=en&user=KLSdyCcAAAAJ) (Experimental validation)
