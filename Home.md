@@ -1,4 +1,4 @@
-# <B> THIS IS THE NEW XCIST HOME PAGE UNDER CONSTRUCTION </B>
+# <B> THIS IS THE NEW XCIST HOME PAGE (UNDER CONSTRUCTION) </B>
 
 # Latest News
 "We're currently refining the XCIST WIKI pages."
