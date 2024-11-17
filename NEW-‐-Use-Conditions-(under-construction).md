@@ -1,5 +1,6 @@
 # Software license
 
+XCIST is distributed under the BSD 3-Clause License:
 https://github.com/xcist/main/blob/master/licenses/LICENSE
 
 # How to refer to XCIST in publications
