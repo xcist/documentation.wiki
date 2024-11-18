@@ -10,6 +10,7 @@
   - [James Jobin](https://www.linkedin.com/in/jjobin) (Software Architect)
   - [Nandan Reddy](https://www.linkedin.com/in/nandanreddy/) (Software Engineer)
   - [Anupama Debnath](https://www.linkedin.com/in/anupama-debnath-8a9136138/) (Software Engineer)
+  - [Ilya Liflyand](https://www.linkedin.com/in/ilya-liflyand-1200ab72/) (Software Engineer)
 * **Mammography models** - *GE HealthCare Women's Health*
   - [Ann-Katherine Carton](https://www.linkedin.com/in/ann-katherine-carton-2a10206/)
   - [Pablo Milioni](https://www.linkedin.com/in/pablo-milioni-429973233/)
