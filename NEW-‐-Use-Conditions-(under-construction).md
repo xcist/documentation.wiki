@@ -10,7 +10,7 @@ For example the following sentence may be used: "All simulations were performed 
 
 [1] Wu, M., FitzGerald, P., Zhang, J., Segars, W.P., Yu, H., Xu, Y. and De Man, B., 2022. XCIST—an open access x-ray/CT simulation toolkit. Physics in Medicine & Biology, 67(19), p.194002.
 
-[2] XCIST GitHub website. URL:https://github.com/xcist/documentation/wiki.
+[2] XCIST GitHub website. URL:https://github.com/xcist.
 
 
 
