@@ -17,4 +17,4 @@ More details are found in our XCIST overview publication: https://doi.org/10.108
 
 
 
-[Back to "About" menu](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-(under-construction))
+[Back to "About" menu](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-XCIST-(under-construction))
