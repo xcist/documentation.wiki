@@ -1,4 +1,3 @@
-The standard components are being developed by:
 * **CatSim and XCIST** - *GE HealthCare Technology & Innovation Center*
   - [Mingye Wu](https://www.linkedin.com/in/mingye-wu-b20844133/) (XCIST lead developer and physics modeling)
   - [Bruno De Man](https://www.linkedin.com/in/brunodeman/) (XCIST principal investigator and CatSim creator)
