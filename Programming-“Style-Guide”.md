@@ -1,12 +1,12 @@
 CatSim was originally developed in a somewhat ad hoc manner, without any formal attempt at consistency in programming style. Clearly, there are many different and entirely valid styles. However, to make it easier to understand and revise the code, an initiative was taken with version 5.1 to improve consistency in programming style. Please attempt to conform to the following.<br>
 
-# A.   Comments<br>
+# Comments<br>
 Rather than a cryptic reminder to yourself, take a minute to write enough information that someone other than you will understand your point.<br>
 
-# B. Dead code<br>
+# Dead code<br>
 If you’re editing code, don’t copy it and comment it out, then revise. We have a revision-control system and we can always recover older versions. Commented-out code can be confusing and distracting, especially as it accumulates over time.<br>
 
-# C. Code replication<br>
+# Code replication<br>
 It’s a wide standard in programming to avoid replicating the same or similar functionality in multiple places (copy-paste programming). Much replicated m-code was reduced in CatSim 5.2. Please attempt to:<br><br>
      <u>Avoid replicating code<br>
 
@@ -23,7 +23,7 @@ It’s a wide standard in programming to avoid replicating the same or similar f
   3.	Test the original application for identical functionality with your new function (with variation disabled).
   4.	Implement your new code with a call your new function, with your variation enabled.
 
-# D.	Whitespace in code<br>
+# Whitespace in code<br>
 Young people: old eyes have a hard time enough time already. Please give us a break. 
 Leave space before and after:
 
@@ -45,7 +45,7 @@ is hard on old eyes. This is better:<br>
 
 ```alphas = (double(1:n_modules) - double(n_modules+1)/2.0)*dalpha + offset;```<br>
 
-# E.	Variable names<br>
+# Variable names<br>
 In general, it’s better to use verbose names – this can improve readability and document functionality. A common practice is to use simple but unique names when developing (e.g. a1 or xx), then use search-and-replace to document your code with verbose names. Using a too-simple name like i makes it harder to replace with a more meaningful name.<br>
 
 There are a number of commonly-used structures, structure fields, and values for fields in these structures. The names of these structures, and fields of these, are typically all lower case, with underscores between words. However, there is some inconsistency, as sometimes field names use upper case characters; these were all left unchanged. These include:<br>
@@ -72,7 +72,7 @@ NumberOfMaterials
 ```
 
 
-# F.	Function names<br>
+# Function names<br>
 There are a few different types of functions found in CatSim code:
 -	Built-in Matlab functions
 -	Catsim’s Matlab functions
@@ -97,3 +97,6 @@ Example: C_Phantom_Analytic_SetBoundary.m<br>
 These are not always consistently or clearly named, but have not been changed.<br>
 All C functions should be called from a clearly named “wrapper” function.<br>
 
+<br>
+
+[Back to Main menu](https://github.com/xcist/documentation/wiki)
