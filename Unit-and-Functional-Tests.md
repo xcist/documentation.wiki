@@ -10,7 +10,7 @@ The command must be run from the gecatsim/tests directory. Additionally, if you 
 
 `python -m pytest -s test_catsim/test_GetMy.py`
 
-# Functional Tests
+# Functional tests
 
 Functional tests can be found in the [gecatsim/tests/test_functional](https://github.com/xcist/main/tree/b7980ff01e84b642a75c546c385e86171150daf3/gecatsim/tests/test_functional) directory.
 
