@@ -3,7 +3,7 @@ XCIST is a Python application that will run under Linux, Windows, and MacOS. (Th
 
 * [Setup Python environment](https://github.com/xcist/documentation/wiki/Python-environment-setup)
 * [Install CatSim Python package](https://github.com/xcist/documentation/wiki/How-to-install-CatSim-Python-package)
-* (Optional) [Setup Python IDE](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Installation-Guide-(under-construction)#catsim-python-ide-setup)
+* (Optional) [Setup Python IDE](https://github.com/xcist/documentation/wiki/CatSim-Python-IDE-setup)
 
 ## How to run a simulation
 The gecatsim/examples directory contains several sample programs that you can experiment with. You can utilize these scripts as a starting point for your experiments, taking advantage of predefined elements and structures. <br>
