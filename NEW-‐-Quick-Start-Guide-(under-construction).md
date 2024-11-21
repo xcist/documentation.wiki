@@ -1,20 +1,16 @@
-# Getting started
-The gecatsim/examples directory contains several sample programs that you can experiment with. These files are designed to facilitate the execution of simulation experiments. You can utilize these scripts as a starting point for your experiments, taking advantage of predefined elements and structures. (For more details on how to define the simulation experiments, see the next section below.) To run any of them, you can 
-* Double-click on the icon. Alternatively, right click on the icon and choose Run.
-* To run from the command line, you can specify the name of the program, e.g.:
-```
-python Sim_Recon_Sample.py
-```
-You may find all the examples in gecatsim/examples. <br>
+## Usage Overview
+XCIST is a Python application that will run under Linux, Windows, and MacOS. (The compute-intensive work will be done in run-time-linked binary libraries.) To perform a simulation, users will need to have a Python environment and install CatSim:
 
-# Usage Overview
-XCIST will be downloadable as a straighforward, ready-to-use, GUI-driven Python application that will run under both Linux and Windows. (The compute-intensive work will be done in run-time-linked binary libraries.) To perform a simulation, users will need to install CatSim: 
-
-## How to install CatSim:
 * [Setup Python environment](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Installation-Guide-(under-construction)#python-environment-setup)
 * [Install CatSim Python package](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Installation-Guide-(under-construction)#how-to-install-catsim-python-package)
 * (Optional) [Setup Python IDE](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Installation-Guide-(under-construction)#catsim-python-ide-setup)
 
+## How to run a simulation
+The gecatsim/examples directory contains several sample programs that you can experiment with. You can utilize these scripts as a starting point for your experiments, taking advantage of predefined elements and structures. <br>
+You can run a testing simulation with:
+```
+python Sim_Recon_Sample.py
+```
 Then, using either our GUI or simple configuration files, you will simply need to
 1. Select an imaging system configuration from a pre-defined standard system with or without variations based on several available component models (or advanced users can develop their own models).
 2. Select a scan protocol from several pre-defined protocols and multiple user-selectable variations such as kVp, mA, rotation time, focal spot, bowtie, etc.
@@ -26,7 +22,7 @@ Then, using either our GUI or simple configuration files, you will simply need t
 
 **The code repository is [here](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2Fxcist%2Fmain&data=05%7C02%7Cmahonym%40gehealthcare.com%7C87d9b53d02b647727e7308dcfad4514b%7C9a309606d6ec4188a28a298812b4bbbf%7C0%7C0%7C638661037006351186%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=WDMk2X0fRvd2cQMtboig%2BCdYUyV9IZiMNXCQbjYqSmA%3D&reserved=0).**
 
-# Simulation modes & output
+## Simulation modes & output
 A typical CatSim simulation model is given by:
 
 ![](https://github.com/xcist/documentation/blob/master/images/CatSim%20Manual%20Section%2010%20Equation.PNG)
@@ -64,7 +60,7 @@ CatSim will automatically add an extension to complete the file name:
 ```
 
 
-# Simulation results explained
+## Simulation results explained
 
 The output/results of CatSim are binary data in float32. <br>
 cfg.resultsName defines the basename of the result files, which can be full path and name or just the name. <br>
