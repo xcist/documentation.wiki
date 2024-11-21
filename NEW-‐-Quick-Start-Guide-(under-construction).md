@@ -1,5 +1,5 @@
 ## Usage Overview
-XCIST is a Python application that will run under Linux, Windows, and MacOS. (The compute-intensive work will be done in run-time-linked binary libraries.) To perform a simulation, users will need to have a Python environment and install CatSim:
+XCIST is a Python application (The compute-intensive work are written in C/C++) that will run on Linux, Windows, and MacOS. To perform a simulation, users can simply run the executable or install CatSim in the Python environment:
 
 * [Setup Python environment](https://github.com/xcist/documentation/wiki/Python-environment-setup)
 * [Install CatSim Python package](https://github.com/xcist/documentation/wiki/How-to-install-CatSim-Python-package)
