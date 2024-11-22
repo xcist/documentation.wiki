@@ -1,6 +1,3 @@
-# How to define and run a simulation experiment
-
-
 The simulation is defined in a Python script, which is the primary input to CatSim, whether running the executable or running from within Python.
 Sample scripts are included in the release; users can revise to create their own.
 We recommend to use filename Sim_name.py for all simulation experiments.
