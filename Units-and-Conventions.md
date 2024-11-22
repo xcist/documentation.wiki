@@ -1,13 +1,11 @@
-#  Units and conventions
-
-## Units<br>
+# Units<br>
 
 Unless specified otherwise, the standard units in CatSim are<br>
 •	mm for length<br>
 •	s for time<br>
 •	degrees for angles<br>
 
-## Coordinate system<br>
+# Coordinate system<br>
 Figure 1 shows CatSim’s coordinate system, as viewed from the back of the gantry. Note that we use a left-handed system!
 
 <p align="center" width="100%">
@@ -24,10 +22,10 @@ The patient table, when withdrawn from the scanner, lies along the positive Z ax
 
 The view angle is the angle from the positive Y axis to the central ray. Therefore, for a view angle of 90°, the source is at <br>(X = -SID, Y = 0).
 
-## Data storage within Matlab variables
+# Data storage within Matlab variables
 We feel that the convention described below makes things conceptually easier when programming within Matlab, because the direction of the indices is the same as the direction of the coordinates. However, this does cause some issues.
 
-### Projection images
+## Projection images
 From Figure 1, we can see that detector rows are numbered in the same direction as the Z coordinates, and, when the source is at 0°, the detector columns are numbered in the same direction as the X axis. When projection data are produced in CatSim, these data are stored in internal Matlab matrices.
 
 <p align="center" width="100%">
@@ -45,7 +43,7 @@ PixelValue = DetectorProjection(DetectorColumn, DetectorRow);
 
 However, for some functions, it’s more efficient to operate on the transform, so <u>be aware of situations where the detector projection is transformed!</u>
 
-### Image volumes
+## Image volumes
 When a phantom is defined, the orientation of the phantom within the system is determined by the coordinate system shown in Figure 1. If the phantom is voxelized, then the ordering of the elements in the voxelized matrix is also determined by this system: increasing matrix indices correspond to increasing voxel coordinates, as shown in Figure 3. The same convention also applies to images produced using CatSimRecon. The actual coordinate of each voxel is determined by the voxel’s indices, combined with variables that define the origin and voxel size in each dimension.
 
 <p align="center" width="100%">
@@ -71,12 +69,12 @@ For some CatSim functions, in particular C functions that use the Distance-Drive
 VoxelValue = ImageVolme(X, Y, Z)
 ```
 
-## Data storage in files
+# Data storage in files
 A long-standing convention in image display is to write from the top left corner of the display – the display columns are therefore written from left to right (like Figure 2), but the display rows are written from top to bottom (unlike Figure 2). Television works this way, and therefore a great number of image display software standards assume this format by default (such as the DICOM standard, and commonly-used utilities like ImageJ). Therefore, if we write data to files in the CatSim’s “internal” format as defined above, the lowest index (and therefore lowest coordinate) gets written first. When such a files is displayed, the lowest index (coordinate) gets written first, at the top of the display. Therefore, the image appears to be flipped top-to-bottom.<br>
 
 Fortunately, the common display conventions are the same as CatSim’s conventions when it comes to which dimension is fastest-changing and which is slowest. In television “raster scanning” sweeps across all columns along a row (sweep X’s left to right, at constant Y) and then increments the row to create a 2D image. Subsequent images (in time) can be thought of as subsequent “slices”, or increasing Z. Therefore, our convention of “DetectorRow major” works out fine to display detector projections, and our convention of “Z major, X minor” works out fine to display image volumes.<br>
 
-### Projection images
+## Projection images
 When CatSim writes projection images to file, they’re written in CatSim’s “internal” format. When displayed, these images appear as shown in Figure 4. <br>
 
 We made this choice to be compatible with the format written by actual scanners, and because people who are familiar with working with projection images expect this format.
