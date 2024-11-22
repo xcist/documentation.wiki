@@ -38,7 +38,12 @@ CatSim will automatically add an extension to complete the file name:
 
 # Software architecture
 
-CatSim is written in Python (py-files) and C (C files)<br>
+CatSim is written in Python (py-files) and C (C files), and defines simulations with five types of configuration files. The software architecture is shown below in Figure 1. <br>
+
+<p align="center" width="100%">
+    <img width="60%" src="https://github.com/xcist/documentation/blob/master/images/Wu%20Figure%204%20CatSim%20Software%20Architecture.PNG"><br>
+<b>Figure 1: CatSim software architecture.</b>
+</p>
 
 The intersection lengths <i>l<sub>iso</i> [described above](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-User-Manual-(under-construction)#simulation-models--output) are computed in the projector. This is CatSim’s engine and it is written in C for efficiency. In the case of analytic objects, all object intersections for a given line are sorted and the incremental path lengths are computed. For voxelized objects, path lengths are computed using the Distance Driven Projector. The Monte Carlo scatter and dose simulations also support voxelized objects. <br>
 
