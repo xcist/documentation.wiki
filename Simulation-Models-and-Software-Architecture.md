@@ -190,20 +190,30 @@ recon.centerOffset = [0.0,0.0,0.0] # reconstruction offset relative to center of
  
 
 ## Simulation Results
-All results of CatSim and related commands are written to files for which the base name is specified in the cfg structure:
+The output/results of CatSim are binary data in float32. <br>
 
-<code>cfg.results_basename = *'Basename'*;</code>
+All results of CatSim and related commands are written to files for which the base name is specified in the cfg structure.
+
+cfg.resultsName defines the basename of the result files, which can be full path and name or just the name. <br>
+
+The result files are:
+
+```
+[basename].air - air scan data, dim: [Ebin, column, row, view_air] <br>
+[basename].offset - offset scan data (X-ray off), dim: [Ebin, column, row, view_offset] <br>
+[basename].scan - phantom scan data, dim: [Ebin, column, row, view] <br>
+[basename].prep - prep data, dim: [Ebin, column, row, view] <br>
+[basename]_512x512x4.raw - reconstructed image, dim: [recon.imageSize, recon.imageSize, recon.sliceCount], here is 512x512x4 <br>
+[basename].recon	reconstructed image or volume
+```
+
+where
+* <i>Ebin</i> is the energy bin, for energy integration CT, it's 1. <br>
+* <i>column</i> and <i>row</i> are detector pixels in x and z direction. <br>
+* <i>view</i> is the scan views, <i>view_air</i> and <i>view_offset</i> are 1 by default. <br>
 
 <i>Basename</i> can (optionally) include a full path. If a <i>Basename</i> is provided without a full path, then the <i>Basename</i> will be interpreted relative to the current Matlab working directory.<br>
 
-CatSim will automatically add an extension to complete the file name:
-```
-.scan	regular scan, without prep
-.offset	offset scan
-.air	air scan
-.prep	prepped scan
-.recon	reconstructed image or volume
-```
 
 <br>
 
