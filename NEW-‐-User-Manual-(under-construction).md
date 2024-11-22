@@ -72,7 +72,7 @@ The syntax of the different file types is discussed in subsequent sections.
 
 ## Key configuration parameter definitions
 
-Simulation experiments are defined by five configuration files
+Simulation experiments are defined by these five configuration files
 * <b>Scanner_name.cfg</b>: configuration file that defines the scanner itself, including the geometry and some inherent parameters of the particular scanner
 * <b>Phantom_name.cfg</b>: configuration file that defines the phantom to be 'scanned'
 * <b>Protocol_name.cfg</b>: configuration file that defines the scan protocol, including scan technique, spectrum, filtration, etc.
