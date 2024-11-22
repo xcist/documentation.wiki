@@ -194,6 +194,8 @@ recon.sliceCount = 1        # number of slices to reconstruct
 recon.sliceThickness = 1.0  # reconstruction inter-slice interval (mm)
 recon.centerOffset = [0.0,0.0,0.0] # reconstruction offset relative to center of rotation (mm)
 
+## How to create new callback functions
+ <br>
 
 # Define a simulation experiment
 
@@ -298,7 +300,6 @@ You can find answers to those questions and more here: [Viewing XCIST image file
 
 
 
-# How to create new callback functions
 
 
 
