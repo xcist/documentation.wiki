@@ -202,7 +202,7 @@ recon.centerOffset = [0.0,0.0,0.0] # reconstruction offset relative to center of
 ## How to create new callback functions
  <br>
 
-# Define a simulation experiment
+# How to define and run a simulation experiment
 
 
 The simulation is defined in a Python script, which is the primary input to CatSim, whether running the executable or running from within Python.
@@ -237,9 +237,9 @@ ct.run_all()
 ```
 
 
-# Running XCIST from the python command line
+## Running XCIST from the python command line
 
-# Running the Windows executable
+## Running the Windows executable
 
 
 After downloading the .zip file, un-zip it to a folder of your choice (e.g. I put it directly in C:). Please rename the top-level extracted folder to simply CatSim (it might be named main-master, or main-master (1), or the like). 
