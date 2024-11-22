@@ -30,6 +30,10 @@ ct.protocol.enableQuantumNoise = 1
 ct.run_all()
 ```
 
+# Results
+
+Simulation results are described on [this page](https://github.com/xcist/documentation/wiki/Simulation-Models-and-Software-Architecture#simulation-results).
+
 
 # Running XCIST from the python command line
 (Future content)
