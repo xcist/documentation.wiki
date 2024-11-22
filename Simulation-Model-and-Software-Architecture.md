@@ -1,4 +1,4 @@
-# Simulation Models & Output
+# Simulation Models
 
 A typical CatSim simulation model is given by:
 
@@ -21,20 +21,6 @@ CatSim was originally developed to produce sinograms to be used in the process o
 
 In general, these can be invoked after running CatSim, and the same configuration file can be used for prep and reconstruction as was used for the simulation itself, provided that the fields required by catprep and catsimrecon are specified in the configuration file.<br>
 
-All results of CatSim and related commands are written to files for which the base name is specified in the cfg structure:
-
-<code>cfg.results_basename = *'Basename'*;</code>
-
-<i>Basename</i> can (optionally) include a full path. If a <i>Basename</i> is provided without a full path, then the <i>Basename</i> will be interpreted relative to the current Matlab working directory.<br>
-
-CatSim will automatically add an extension to complete the file name:
-```
-.scan	regular scan, without prep
-.offset	offset scan
-.air	air scan
-.prep	prepped scan
-.recon	reconstructed image or volume
-```
 
 # Software architecture
 
@@ -201,6 +187,22 @@ recon.centerOffset = [0.0,0.0,0.0] # reconstruction offset relative to center of
 
 ## How to create new callback functions
  
+
+## Simulation Results
+All results of CatSim and related commands are written to files for which the base name is specified in the cfg structure:
+
+<code>cfg.results_basename = *'Basename'*;</code>
+
+<i>Basename</i> can (optionally) include a full path. If a <i>Basename</i> is provided without a full path, then the <i>Basename</i> will be interpreted relative to the current Matlab working directory.<br>
+
+CatSim will automatically add an extension to complete the file name:
+```
+.scan	regular scan, without prep
+.offset	offset scan
+.air	air scan
+.prep	prepped scan
+.recon	reconstructed image or volume
+```
 
 <br>
 
