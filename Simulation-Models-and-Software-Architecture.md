@@ -214,6 +214,7 @@ where
 
 <i>Basename</i> can (optionally) include a full path. If a <i>Basename</i> is provided without a full path, then the <i>Basename</i> will be interpreted relative to the current Matlab working directory.<br>
 
+Output files can be viewed using the ImageJ application, described on [this page](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ#output-files).
 
 <br>
 
