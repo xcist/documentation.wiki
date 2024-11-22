@@ -48,7 +48,7 @@ The two levels (Python and C-code) are talking to each other through a clearly d
 
 
 
-# File types and directories
+## File types and directories
 
 
 CatSim uses a number of different input and output files, which by default (but not necessarily) are located in the different sub-directories, beneath the above-listed directories.
@@ -65,7 +65,7 @@ src/	      C source code
 ```
 The syntax of the different file types is discussed in subsequent sections.
 
-# Key configuration parameter definitions
+## Key configuration parameter definitions
 
 Simulation experiments are defined by five configuration files
 * <b>Scanner_name.cfg</b>: configuration file that defines the scanner itself, including the geometry and some inherent parameters of the particular scanner
