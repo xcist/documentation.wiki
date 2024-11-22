@@ -1,7 +1,7 @@
-Units and conventions
-Simulation Model and Software Architecture
-How to define and run a simulation experiment
-Viewing XCIST image files using ImageJ
+* [Units and conventions]
+* [Simulation Model and Software Architecture]
+* [How to define and run a simulation experiment]
+* [Viewing XCIST image files using ImageJ]
 
 <br>
 
