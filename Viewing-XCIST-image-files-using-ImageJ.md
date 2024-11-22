@@ -1,20 +1,17 @@
-# Viewing XCIST image files using ImageJ
-
-
-## ImageJ
+# ImageJ
 
 ImageJ is a widely-used image viewer. This page is intended for users who are unfamiliar with ImageJ, and to help all users understand the specifics related to XCIST image files. ImageJ can be downloaded from [here](https://imagej.net/).
 
-## XCIST's image files
+# XCIST's image files
 
 In XCIST, there are several types of image files:
 * [Input data files (e.g. some phantom-related files)](#Input-image-files)
 * [Projections (the result of the simulation phase using CatSim)](#Projections)
 * [Reconstructed image files (the result of the reconstruction phase)](#Reconstructed-images)
 
-### Input image files
+## Input image files
 
-#### Phantom files
+### Phantom files
 
 The phantom used for a particular simulation is specified in Phantom.cfg. For example, see [Phantom.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Phantom.cfg).
 
@@ -22,7 +19,7 @@ There are several different phantom types, including voxelized, analytic, polygo
 
 For details about the file format for voxelized phantom files, see [Phantom files: Voxelized format](https://github.com/xcist/phantoms-voxelized).
 
-##### Viewing the file
+#### Viewing the file
 
 In ImageJ,
 
@@ -60,11 +57,11 @@ In ImageJ,
 
 You have now viewed the phantom files for input to CatSim. If you ran the example simulation that uses these, you can now view the results.
 
-### Output files
+## Output files
 
-#### Projections
+### Projections
 
-##### File format
+#### File format
 
 The output format depends on parameters that are specified in several configuration files (*.cfg). Four output files are produced by a typical scan:  *.offset, *.air, *.scan, and *.prep, where * is the resultsName specified in Protocol.cfg, [example here](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Protocol.cfg).
 
@@ -88,7 +85,7 @@ In [Protocol.cfg](https://github.com/xcist/CatSim/blob/master/EXE/cfg/Protocol.c
 
 So for this example, the file dimensions (NumRows, NumColumns, NumViews) = (16, 900, 800).
 
-##### Viewing the file
+#### Viewing the file
 
 In ImageJ,
 
@@ -147,7 +144,7 @@ You can move the "Level" slider in the "W&L" dialog box to vary the brightness -
 &nbsp;&nbsp;&nbsp;&nbsp;[Here's what I got.](https://github.com/xcist/documentation/blob/master/images/ImageJ_002_11.avi) Voila!
 
 
-### Output files
+## Output files
 
 #### Reconstructed images
 
@@ -180,7 +177,7 @@ However, for this recon, a 300-mm FOV was chosen, to zoom in on the phantom, whi
 
 XCIST's reconstruction tools have been implemented, but we are currently in the process of integrating and testing these. Therefore, The example that you ran did not produce reconstructed images. However, we provided an example image for review (reconstructed by Mingye, using the projections that you reviewed and a "manual" reconstruction tool).<br>
 
-##### Viewing the file
+#### Viewing the file
 
 In ImageJ,
 
@@ -200,7 +197,7 @@ In ImageJ,
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/xcist/documentation/blob/master/images/ImageJ_003_03.PNG)
 
-### You have now reviewed images from XCIST's entire image chain. Congratulations!
+## You have now reviewed images from XCIST's entire image chain. Congratulations!
 
 <br>
 
