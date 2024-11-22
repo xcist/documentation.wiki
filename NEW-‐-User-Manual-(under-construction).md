@@ -38,7 +38,7 @@ CatSim will automatically add an extension to complete the file name:
 
 # Software architecture
 
-CatSim is written in Python (py-files) and C (C files), and defines simulations with five types of configuration files. The software architecture is shown below in Figure 1. <br>
+CatSim is written in Python (py-files) and C (C files), and defines simulations with five types of configuration files (.cfg). The software architecture is shown below in Figure 1. <br>
 
 <p align="center" width="100%">
     <img width="60%" src="https://github.com/xcist/documentation/blob/master/images/Wu%20Figure%204%20CatSim%20Software%20Architecture.PNG"><br>
