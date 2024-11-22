@@ -1,4 +1,4 @@
-# Simulation modes & output
+# Simulation Models & Output
 
 A typical CatSim simulation model is given by:
 
@@ -19,7 +19,7 @@ Performing all of these requires many different models, applied at different ste
 
 CatSim was originally developed to produce sinograms to be used in the process of developing new reconstruction algorithms. Therefore, the focus is on simulation, rather than reconstruction. However, CatSim is also used by non-reconstruction experts, for producing reconstructed images following simulation. Therefore, some basic “prep” and reconstruction functionality is included with CatSim.<br>
 
-In general, these can be invoked after running catsim, and the same configuration file can be used for prep and reconstruction as was used for the simulation itself, provided that the fields required by catprep and catsimrecon are specified in the configuration file.<br>
+In general, these can be invoked after running CatSim, and the same configuration file can be used for prep and reconstruction as was used for the simulation itself, provided that the fields required by catprep and catsimrecon are specified in the configuration file.<br>
 
 All results of CatSim and related commands are written to files for which the base name is specified in the cfg structure:
 
