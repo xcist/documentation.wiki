@@ -202,3 +202,6 @@ In ImageJ,
 
 ### You have now reviewed images from XCIST's entire image chain. Congratulations!
 
+<br>
+
+[Back to Main menu](https://github.com/xcist/documentation/wiki)
