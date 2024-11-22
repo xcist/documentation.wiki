@@ -30,6 +30,8 @@ ct.protocol.enableQuantumNoise = 1
 ct.run_all()
 ```
 
+The input phantom images can be viewed using ImageJ, [described here](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ#input-image-files).
+
 # Results
 
 Simulation results are described on [this page](https://github.com/xcist/documentation/wiki/Simulation-Models-and-Software-Architecture#simulation-results).
