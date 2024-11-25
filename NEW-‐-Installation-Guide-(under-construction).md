@@ -3,7 +3,7 @@ The pre-built executable runs on Windows 7 and Windows 10 64-bit.
 The pre-built libraries that are called from python run on Windows 7, Windows 10 64-bit, Linux 64-bit, and Mac OS (x86-64).
 CatSim uses Python3 syntax.
 
-# Structure of the XCIST organization
+# Structure of the XCIST GitHub organization
 
 ## XCIST repositories
 
