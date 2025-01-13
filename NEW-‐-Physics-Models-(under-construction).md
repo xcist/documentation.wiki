@@ -779,10 +779,10 @@ The <code>cfg</code> variables are:<br>
 
 ```
 % DEFINE PACK
-cfg.col_size = 1.0915;		                    % Detector column size or x-pitch (mm)
-cfg.row_size = 1.0915;			            % Detector row size or z-pitch (mm)
-cfg.col_cast = 0.120;			            % Reflector thickness at column direction (mm)
-cfg.row_cast = 0.120;			            % Reflector thickness at raw direction (mm)
+cfg.col_size = 1.0;		                    % Detector column size or x-pitch (mm)
+cfg.row_size = 1.0;			            % Detector row size or z-pitch (mm)
+cfg.col_cast = 0.1;			            % Reflector thickness at column direction (mm)
+cfg.row_cast = 0.1;			            % Reflector thickness at raw direction (mm)
 cfg.cols_per_pack = 8;			            % Number of detector columns per pack
 cfg.rows_per_pack = 16;			            % Number of detector rows per pack
 
