@@ -10,9 +10,9 @@ Note: If you are installing this while behind a company firewall, you might need
 # Option 2 (for developers): Get source code from GitHub.com
 _(Supported OS: Windows 7 and Windows 10 64-bit; Linux 64-bit, Mac OS 13.5)._
 
-# Structure of the XCIST GitHub organization
+## Structure of the XCIST GitHub organization
 
-## XCIST repositories
+### XCIST repositories
 
 The XCIST GitHub organization includes the following repositories:
 
