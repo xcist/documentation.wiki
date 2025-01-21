@@ -98,3 +98,8 @@ my_path = xc.pyfiles.CommonTools.my_path
 # add any additional search directories
 my_path.add_search_path("my-experiments")
 ```
+
+
+<br>
+
+[Back to Main menu](https://github.com/xcist/documentation/wiki)
