@@ -1,7 +1,7 @@
 There are two main choices for installing CatSim:
 
 1. [Python source code](https://github.com/xcist/documentation/wiki/Python-Source-Code-Installation): describes required software packages and the GitHub organization.
-1. [Windows stand-alone version](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Installation-Guide-%28under-construction%29/_edit#windows-stand-alone-version): describes how to download the zip file and launch the application.
+1. [Windows stand-alone version](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Installation-Guide-(under-construction)#windows-stand-alone-version): describes how to download the zip file and launch the application.
 
 
 ##  Windows stand-alone version
