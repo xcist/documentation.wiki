@@ -55,3 +55,7 @@ pip install . --user --use-feature=in-tree-build
 ```
 
 
+<br>
+
+[Back to Main menu](https://github.com/xcist/documentation/wiki)
+
