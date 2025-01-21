@@ -18,7 +18,7 @@ CatSim uses <b>Python3</b> syntax.
 
 # 2) Windows stand-alone version
 
-## Download Windows executable
+## Download and install the Windows executable
 _(Supported OS: Windows 7 and Windows 10 64-bit.)_ 
 
 * Download the software from GitHub as a [zip file](https://github.com/xcist/main/archive/master.zip), including an executable file and configuration files. 
