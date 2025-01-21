@@ -1,11 +1,24 @@
 There are two main choices for installing CatSim:
 
-1. [Python source code](https://github.com/xcist/documentation/wiki/Python-Source-Code-Installation): describes required software packages and the GitHub organization.
-1. [Windows stand-alone version](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Installation-Guide-(under-construction)#windows-stand-alone-version): describes how to download the zip file and launch the application.
+# 1) Python source code
+
+## CatSim installation options
+There are two options to install the CatSim Python package and several options for installing Python in order to develop your own code.
+
+## System requirements
+The pre-built libraries that are called from Python run on Windows 7, Windows 10 64-bit, Linux 64-bit, and Mac OS (x86-64).
+CatSim uses <b>Python3</b> syntax.
 
 
-##  Windows stand-alone version
-### Download Windows executable
+## How to install CatSim
+* [Setup Python environment](https://github.com/xcist/documentation/wiki/Python-environment-setup)
+* [Install CatSim Python package](https://github.com/xcist/documentation/wiki/How-to-install-CatSim-Python-package)
+* (Optional) [Setup Python IDE](https://github.com/xcist/documentation/wiki/CatSim-Python-IDE-setup)
+
+
+# 2) Windows stand-alone version
+
+## Download Windows executable
 _(Supported OS: Windows 7 and Windows 10 64-bit.)_ 
 
 * Download the software from GitHub as a [zip file](https://github.com/xcist/main/archive/master.zip), including an executable file and configuration files. 
