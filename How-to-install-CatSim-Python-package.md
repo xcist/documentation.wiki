@@ -43,7 +43,7 @@ Files associated with public applications, such as the AAPM Grand Challenge, are
 ```
 git clone https://github.com/xcist/main.git
 ```
-Or if you're unfamiliar with git, you might find the [GitHub Desktop](Installing-GitHub-Desktop-for-Windows) helpful.<br>
+Or if you're unfamiliar with git, you might find the [GitHub Desktop](https://github.com/apps/desktop) helpful.<br>
 ### 3. Install CatSim package. <br>
 In a Python command window, navigate to the CatSim main directory and type:
 ```
