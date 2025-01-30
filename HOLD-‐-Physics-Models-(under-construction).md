@@ -1,18 +1,24 @@
-* [Materials](https://github.com/xcist/documentation/wiki/Materials)
-* [Phantoms and projectors](https://github.com/xcist/documentation/wiki/Phantoms-and-projectors)
-* [X-ray source and focal spot](https://github.com/xcist/documentation/wiki/X-ray-source-and-focal-spot)
+#### Database
 * [Spectrum](https://github.com/xcist/documentation/wiki/Spectrum)
-* [Bowtie and flat filters](https://github.com/xcist/documentation/wiki/Bowtie-and-flat-filters)
-* [CatVoxel](https://github.com/xcist/documentation/wiki/CatVoxel) (future content)
-* [Detector and detector modules](https://github.com/xcist/documentation/wiki/Detector-and-detector-modules)
+* [Materials](https://github.com/xcist/documentation/wiki/Materials)
+#### X-ray Beam
+* [X-ray source and focal spot](https://github.com/xcist/documentation/wiki/X-ray-source-and-focal-spot)
 * [Sampling](https://github.com/xcist/documentation/wiki/Sampling)
+* [Bowtie and flat filters](https://github.com/xcist/documentation/wiki/Bowtie-and-flat-filters)
+#### X-ray Transportation
+* [Phantoms and projectors](https://github.com/xcist/documentation/wiki/Phantoms-and-projectors)
+* [CatVoxel](https://github.com/xcist/documentation/wiki/CatVoxel) (future content)
+* [Scatter](https://github.com/xcist/documentation/wiki/Scatter) (convolution model)
+#### Detector and Detection
+* [Detector and detector modules](https://github.com/xcist/documentation/wiki/Detector-and-detector-modules)
 * [Detection Process](https://github.com/xcist/documentation/wiki/Detection-Process)
-* [Reconstruction](https://github.com/xcist/documentation/wiki/Reconstruction)
+#### CT System
 * [Gantry geometry](https://github.com/xcist/documentation/wiki/Gantry-geometry)
 * [Scan protocol](https://github.com/xcist/documentation/wiki/Scan-protocol)
-* [Afterglow](https://github.com/xcist/documentation/wiki/Afterglow)
+#### Data Processing
 * [Prep](https://github.com/xcist/documentation/wiki/Prep)
-* [Scatter](https://github.com/xcist/documentation/wiki/Scatter) (convolution model)
+* [Reconstruction](https://github.com/xcist/documentation/wiki/Reconstruction)
+#### Dose Estimation
 * [Dose Reconstruction](https://github.com/xcist/documentation/wiki/Dose-Reconstruction)
 
 <br>
