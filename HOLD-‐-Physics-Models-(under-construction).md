@@ -1,5 +1,4 @@
 * [Materials](https://github.com/xcist/documentation/wiki/Materials)
-* [Phantoms](https://github.com/xcist/documentation/wiki/Phantoms)
 * [Phantoms and projectors](https://github.com/xcist/documentation/wiki/Phantoms-and-projectors)
 * [X-ray source and focal spot](https://github.com/xcist/documentation/wiki/X-ray-source-and-focal-spot)
 * [Spectrum](https://github.com/xcist/documentation/wiki/Spectrum)
