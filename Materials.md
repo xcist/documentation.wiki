@@ -1,5 +1,3 @@
-# Materials
-
 <b>[18JUL23 text]</b><br>
 Materials are fundamental to several aspects of X-ray/CT imaging systems, including source and detector filtration, the detector's X-ray conversion materials, and the patient (phantom).
 
