@@ -1,4 +1,3 @@
-# Spectrum
 *** Also refer to validation papers ***
 ```
 cfg.callback_spectrum = 'Spectrum';
