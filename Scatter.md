@@ -1,4 +1,4 @@
-# Scatter (convolution model)
+# Convolution Model
 
 The routine to add scatter to the simulation is defined by <br>
 ```
