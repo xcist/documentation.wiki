@@ -1,5 +1,3 @@
-# Detector and detector modules
-
 The detector is defined by a callback function. In principle, there can be multiple callback functions available, each with its own features and configuration variables. In practice, there is currently only one released callback function, which is specified by the following line in CatSim’s configuration file.<br>
 
 <code>cfg.callback_detector = 'Detector_ThirdgenCurved';</code><br>
