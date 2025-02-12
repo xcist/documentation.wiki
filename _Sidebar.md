@@ -16,5 +16,3 @@
 [NEW ‐ For Developers (under construction)](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-For-Developers-(under-construction))
 
 [NEW ‐ FAQ (under construction)](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-FAQ-(under-construction))
-
-[Home OLD](https://github.com/xcist/documentation/wiki/Home-OLD)
