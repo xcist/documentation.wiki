@@ -447,8 +447,8 @@ This assumes you are using the <code>.ppm</code> header specified in <code>examp
 ## How to add large phantom files to LFS
 
 If you have phantom files that are large, you will need to add it to the GitHub LFS (Large File System).
-First, install LFS on your computer by following these instructions:
-https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage?platform=windows
+First, install LFS on your computer by following [these instructions](
+https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage?platform=windows)
 After you've verified that LFS is installed correctly, run the following commands:
 ```
 git lfs track "*.nrb"
