@@ -42,8 +42,8 @@ Because voxelized phantoms are specified as images, they can be visualized using
 
 The latter three phantom types are specified in text files, each with their own unique format. For details about those formats, see
 * [Phantom files: Analytic format](https://github.com/xcist/documentation/wiki/Phantoms-and-projectors#analytic-file-format)
-* [Phantom files: Polygonal format](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Physics-Models-(under-construction)#polygonal-file-format)
-* [Phantom files: NURBS format](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Physics-Models-(under-construction)#nurb-file-format)
+* [Phantom files: Polygonal format](https://github.com/xcist/documentation/wiki/Phantoms-and-projectors#polygonal-file-format)
+* [Phantom files: NURBS format](https://github.com/xcist/documentation/wiki/Phantoms-and-projectors#nurbs-file-format)
 
 These phantom types are difficult to visualize, because it would be necessary to parse the file and render an image of what it describes. At this time, no such utilities are provided with XCIST.
 
