@@ -50,7 +50,7 @@ These phantom types are difficult to visualize, because it would be necessary to
 ## Voxelized File Format
 
 ### Projector<br>
-As explained in the Wiki manual page [Simulation Models and Software Archiecture](https://github.com/xcist/documentation/wiki/Simulation-Models-and-Software-Architecture), CatSim is in principle able to use different phantom types, provided a C library is provided to perform the corresponding projection operations. The projector is specified by the field<br>
+As explained in the Wiki manual page [Simulation Models and Software Architecture](https://github.com/xcist/documentation/wiki/Simulation-Models-and-Software-Architecture), CatSim is in principle able to use different phantom types, provided a C library is provided to perform the corresponding projection operations. The projector is specified by the field<br>
 
 <code>cfg.callback_projector = *'ProjectorCallbackFunctionName'*;</code><br>
 
