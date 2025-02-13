@@ -71,7 +71,7 @@ cfg.callback_setSource
 cfg.callback_setDetector
 cfg.callback_projector
 ```
-The type of phantom that is used determines the projector callback required, which in turn determines the callback that will be used for each of the others. This relationship is summarized in Table 1: Phantom types and associated callback functions. <br>
+The type of phantom that is used determines the projector callback required, which in turn determines the callback that will be used for each of the others. This relationship is summarized in <b>Table 1: Phantom types and associated callback functions</b>. <br>
 
 Some projectors also use the following fields:<br>
 
@@ -275,7 +275,7 @@ The polygonal mesh syntax is described as follows:
 * The file name starts with "tmod_" to indicate a mesh phantom
 * For each lesion model described in the file:
      * The first line describes the phantom object
-     * The second line denotes the material (see Table 2: NCAT Materials, below)
+     * The second line denotes the material (see <b>Table 2: NCAT Materials</b>, below)
      * The third line is an integer describing the total number of triangles that make up the phantom
      * Each line that follows consists of three sets of x,y,z coordinates that describe the three vertices of a triangle in three-dimensional space.
 
