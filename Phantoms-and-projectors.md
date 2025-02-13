@@ -275,7 +275,7 @@ The polygonal mesh syntax is described as follows:
 * The file name starts with "tmod_" to indicate a mesh phantom
 * For each lesion model described in the file:
      * The first line describes the phantom object
-     * The second line denotes the material (see [Table 2](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Physics-Models-(under-construction)#:~:text=Table%202%3A%20NCAT%20Materials) below)
+     * The second line denotes the material (see Table 2: NCAT Materials, below)
      * The third line is an integer describing the total number of triangles that make up the phantom
      * Each line that follows consists of three sets of x,y,z coordinates that describe the three vertices of a triangle in three-dimensional space.
 
