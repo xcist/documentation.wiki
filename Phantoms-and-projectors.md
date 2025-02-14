@@ -21,6 +21,8 @@ The latter three phantom types are specified in text files, each with their own 
 
 These phantom types are difficult to visualize, because it would be necessary to parse the file and render an image of what it describes. At this time, no such utilities are provided with XCIST.
 
+## [CatVoxel](https://github.com/xcist/documentation/wiki/CatVoxel) (future content)
+
 ## Voxelized File Format
 
 ### Projector<br>
