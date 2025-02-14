@@ -58,6 +58,7 @@ where 1 means that only v limits are computed for the detector bounding box, and
 **Table 1: Phantom types and associated callback functions** 
 ![](https://github.com/xcist/documentation/blob/master/images/CatSim_Manual_Figure_Table_1.png)
 
+More information on specific phantom types:
 * [Voxelized Phantoms](https://github.com/xcist/documentation/wiki/Voxelized-Phantoms)
 * [Analytical Phantoms](https://github.com/xcist/documentation/wiki/Analytical-Phantoms)
 * [Polygonal Phantoms](https://github.com/xcist/documentation/wiki/Polygonal-Phantoms)
@@ -70,7 +71,7 @@ where 1 means that only v limits are computed for the detector bounding box, and
 
 ## [CatVoxel](https://github.com/xcist/documentation/wiki/CatVoxel) (future content)
 
-
+<br>
 
 [Back to Main menu](https://github.com/xcist/documentation/wiki)
 
