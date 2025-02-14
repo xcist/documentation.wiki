@@ -21,7 +21,7 @@ where <i>FileName</i> is a file with extension <code>.pp</code> (FORBILD syntax)
 * [Analytic phantoms](https://github.com/xcist/main/tree/master/gecatsim/phantom)
 * [NCAT phantoms](https://github.com/xcist/phantoms-NURBS)
 * [Voxelized phantoms](https://github.com/xcist/phantoms-voxelized)
-https://github.com/xcist/phantoms-polygonal
+* [Polygonal phantoms](https://github.com/xcist/phantoms-polygonal)
 
 
 <code>cfg.phantom_scale = <i>ScaleFactor</i>;<br>
