@@ -11,8 +11,6 @@
 
 [User Manual](https://github.com/xcist/documentation/wiki/User-Manual)
 
-[Physics Models](https://github.com/xcist/documentation/wiki/Physics-Models)
-
 [For Developers](https://github.com/xcist/documentation/wiki/For-Developers)
 
 [FAQ](https://github.com/xcist/documentation/wiki/FAQ)
