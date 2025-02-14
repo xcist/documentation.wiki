@@ -58,6 +58,6 @@ View is the scan views, view_air and view_offset are 1 by default. <br> 
 </ul>
 
 
-
+* [Viewing XCIST image files using ImageJ](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ): describes how to use the ImageJ application to view simulation results.
 
 [Back to Main menu](https://github.com/xcist/documentation/wiki)
