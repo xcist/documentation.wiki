@@ -14,6 +14,9 @@ where:<br>
 * <i>&#963;<sub>electronic</i> is the standard deviation of the electronic noise.<br>
 
 The following describe the different subsystem models in more detail:
+#### Conventions and architecture
+* [Units and conventions](https://github.com/xcist/documentation/wiki/Units-and-Conventions): describes the simulator's coordinate system and how data is stored.
+* [Simulation Models and Software Architecture](https://github.com/xcist/documentation/wiki/Simulation-Models-and-Software-Architecture): defines the simulator model and software architecture.
 
 #### Databases
 * [Material files](https://github.com/xcist/documentation/wiki/Materials)
