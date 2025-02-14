@@ -7,6 +7,7 @@ where '<i>PhantomCallback</i>' is one of
 * Phantom_Analytic
 * Phantom_NCAT
 * Phantom_Voxelized
+* Phantom_Polygonal
 
 <br>
 This is set according to which type of phantom file is used, and which projector callback is specified. For details of these dependencies see Table 1: Phantom types and associated callback functions.<br>
@@ -20,6 +21,7 @@ where <i>FileName</i> is a file with extension <code>.pp</code> (FORBILD syntax)
 * [Analytic phantoms](https://github.com/xcist/main/tree/master/gecatsim/phantom)
 * [NCAT phantoms](https://github.com/xcist/phantoms-NURBS)
 * [Voxelized phantoms](https://github.com/xcist/phantoms-voxelized)
+https://github.com/xcist/phantoms-polygonal
 
 
 <code>cfg.phantom_scale = <i>ScaleFactor</i>;<br>
