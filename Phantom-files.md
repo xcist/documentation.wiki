@@ -6,7 +6,7 @@ The routine that reads and parses the phantom is specified using
 <code>cfg.callback_phantom = '<i>PhantomCallback</i>';</code><br>
 where '<i>PhantomCallback</i>' is one of
 ```
-['Phantom_Analytic'](https://github.com/xcist/main/tree/master/gecatsim/phantom)
+[Phantom_Analytic](https://github.com/xcist/main/tree/master/gecatsim/phantom)
 'Phantom_NCAT'
 'Phantom_Voxelized'
 ```
