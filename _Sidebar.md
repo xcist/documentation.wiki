@@ -1,18 +1,18 @@
 [Home](https://github.com/xcist/documentation/wiki)
 
 
-[NEW ‐ About XCIST (under construction)](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-XCIST-(under-construction))
+[About XCIST (under construction)](https://github.com/xcist/documentation/wiki/About-XCIST)
 
-[NEW ‐ Use Conditions (under construction)](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Use-Conditions-(under-construction))
+[Use Conditions (under construction)](https://github.com/xcist/documentation/wiki/Use-Conditions)
 
-[NEW ‐ Installation Guide (under construction)](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Installation-Guide-(under-construction))
+[Installation Guide (under construction)](https://github.com/xcist/documentation/wiki/Installation-Guide)
 
-[NEW ‐ Quick Start Guide (under construction)](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Quick-Start-Guide-(under-construction))
+[Quick Start Guide (under construction)](https://github.com/xcist/documentation/wiki/Quick-Start-Guide)
 
-[NEW ‐ User Manual (under construction)](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-User-Manual-(under-construction))
+[User Manual (under construction)](https://github.com/xcist/documentation/wiki/User-Manual)
 
-[NEW ‐ Physics Models (under construction)](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Physics-Models-(under-construction))
+[Physics Models (under construction)](https://github.com/xcist/documentation/wiki/Physics-Models)
 
-[NEW ‐ For Developers (under construction)](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-For-Developers-(under-construction))
+[For Developers (under construction)](https://github.com/xcist/documentation/wiki/For-Developers)
 
-[NEW ‐ FAQ (under construction)](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-FAQ-(under-construction))
+[FAQ (under construction)](https://github.com/xcist/documentation/wiki/FAQ)
