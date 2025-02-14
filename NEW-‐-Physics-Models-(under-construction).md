@@ -1,6 +1,6 @@
 #### Databases
 * [Material files](https://github.com/xcist/documentation/wiki/Materials)
-* [Phantom files](https://github.com/xcist/main/tree/master/gecatsim/phantom)
+* [Phantom files](https://github.com/xcist/documentation/wiki/Phantom-files)
 * [Spectrum files](https://github.com/xcist/main/tree/master/gecatsim/spectrum)
 
 #### X-ray source and filtration
