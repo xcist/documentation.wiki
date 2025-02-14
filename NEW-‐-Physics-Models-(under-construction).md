@@ -10,7 +10,6 @@
 #### X-ray Transportation
 * [Phantoms and projectors](https://github.com/xcist/documentation/wiki/Phantoms-and-projectors)
 * [Sampling](https://github.com/xcist/documentation/wiki/Sampling)
-* [CatVoxel](https://github.com/xcist/documentation/wiki/CatVoxel) (future content)
 * [Scatter](https://github.com/xcist/documentation/wiki/Scatter) (convolution model)
 #### Detector and Detection
 * [Detector and detector modules](https://github.com/xcist/documentation/wiki/Detector-and-detector-modules)
