@@ -1,28 +1,19 @@
-### There are two main choices for installing CatSim/XCIST:
+## There are two options:
 
-###  1) Python source code
+### 1) Install the Python source code
+* You will need the Python environment: [Setup Python environment](https://github.com/xcist/documentation/wiki/Python-environment-setup) <br>
+* For source code, there are two options "pip install" and "git clone" : [Install CatSim Python package](https://github.com/xcist/documentation/wiki/How-to-install-CatSim-Python-package)
+* (Optional) Python IDE setup, such as VSCode, Pycharm: [Setup Python IDE](https://github.com/xcist/documentation/wiki/CatSim-Python-IDE-setup)
+<br><br>
 
-#### System requirements
-The pre-built libraries that are called from Python run on Windows 7, Windows 10 64-bit, Linux 64-bit, and Mac OS (x86-64).
-CatSim uses <b>Python3</b> syntax.
+### 2) Don't like "installing"? How about Portable & Executable?
 
-#### CatSim installation options
-There are two options to install the CatSim Python package and several options for installing Python in order to develop your own code.
-
-#### How to install CatSim
-* [Setup Python environment](https://github.com/xcist/documentation/wiki/Python-environment-setup)
-* [Install CatSim Python package](https://github.com/xcist/documentation/wiki/How-to-install-CatSim-Python-package)
-* (Optional) [Setup Python IDE](https://github.com/xcist/documentation/wiki/CatSim-Python-IDE-setup)
-
-
-### 2) Windows stand-alone version
-
-#### Download and install the Windows executable
-_(Supported OS: Windows 7 and Windows 10 64-bit.)_ 
-
+_We have compiled the Python package into executable using Pyinstaller_ <br>
+_(Currently supported OS: Windows 7/10/11 64-bit, will supprot MacOS soon.)_ <br>
+_(Currently the executable file is on GitHub.com, it will be moved to GitLFS soon.)_ 
 * Download the software from GitHub as a [zip file](https://github.com/xcist/main/archive/master.zip), including an executable file and configuration files. 
-* After downloading, extract the Zip file to a location of your choice - directly under C:\ might be easiest. 
-* Please rename the top-level extracted folder to simply CatSim (it might be named main-master, or main-master (1), or the like). 
+* After downloading, extract the Zip file and find the folder main/EXE.
+* Tips for running the executable: https://github.com/xcist/documentation/wiki/Running-the-Executable
 
 
 <br>
