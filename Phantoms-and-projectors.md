@@ -281,6 +281,8 @@ tmod_lung_lesion_7mm
 
 
 
+* [NURB Phantoms](https://github.com/xcist/documentation/wiki/NURB-Phantoms)
+* [Hybrid Phantoms](https://github.com/xcist/documentation/wiki/Hybrid-Phantoms)
 * [Dynamic Phantoms](https://github.com/xcist/documentation/wiki/Dynamic-Phantoms)
 * [Large Phantoms on LSF](https://github.com/xcist/documentation/wiki/Large-Phantom-Files-on-LSF)
 
