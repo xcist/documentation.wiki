@@ -1,7 +1,7 @@
 #### Databases
 * [Material files](https://github.com/xcist/documentation/wiki/Materials)
-* [Phantom files]
-* [Spectrum files]
+* [Phantom files](https://github.com/xcist/main/tree/master/gecatsim/phantom)
+* [Spectrum files](https://github.com/xcist/main/tree/master/gecatsim/spectrum)
 
 #### X-ray source and filtration
 * [X-ray source and focal spot](https://github.com/xcist/documentation/wiki/X-ray-source-and-focal-spot)
