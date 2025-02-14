@@ -9,6 +9,7 @@
 * [Bowtie and flat filters](https://github.com/xcist/documentation/wiki/Bowtie-and-flat-filters)
 #### X-ray Transportation
 * [Phantoms and projectors](https://github.com/xcist/documentation/wiki/Phantoms-and-projectors)
+* [Sampling](https://github.com/xcist/documentation/wiki/Sampling)
 * [CatVoxel](https://github.com/xcist/documentation/wiki/CatVoxel) (future content)
 * [Scatter](https://github.com/xcist/documentation/wiki/Scatter) (convolution model)
 #### Detector and Detection
