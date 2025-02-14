@@ -1,7 +1,7 @@
 #### Database
 * [Spectrum](https://github.com/xcist/documentation/wiki/Spectrum)
 * [Materials](https://github.com/xcist/documentation/wiki/Materials)
-#### X-ray Beam
+#### X-ray Source and filtration
 * [X-ray source and focal spot](https://github.com/xcist/documentation/wiki/X-ray-source-and-focal-spot)
 * [Sampling](https://github.com/xcist/documentation/wiki/Sampling)
 * [Bowtie and flat filters](https://github.com/xcist/documentation/wiki/Bowtie-and-flat-filters)
