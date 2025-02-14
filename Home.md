@@ -1,5 +1,3 @@
-# <B> THIS IS THE NEW XCIST HOME PAGE </B>
-
 # Latest News
 "Feb 2025 - We refreshed the XCIST WIKI pages."
 
