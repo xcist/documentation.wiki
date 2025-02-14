@@ -3,7 +3,7 @@
 
 [About XCIST](https://github.com/xcist/documentation/wiki/About-XCIST)
 
-[Use Conditions](https://github.com/xcist/documentation/wiki/Use-Conditions)
+[Conditions for Use](https://github.com/xcist/documentation/wiki/Use-Conditions)
 
 [Installation Guide](https://github.com/xcist/documentation/wiki/Installation-Guide)
 
