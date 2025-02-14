@@ -1,5 +1,3 @@
-# Phantoms and projectors
-
 There are several different phantom types/formats, including
 * voxelized,
 * analytic,
