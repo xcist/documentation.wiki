@@ -7,7 +7,7 @@
 
 [Installation Guide](https://github.com/xcist/documentation/wiki/Installation-Guide)
 
-[Quick Start Guide](https://github.com/xcist/documentation/wiki/Quick-Start-Guide)
+[Running A Simulation](https://github.com/xcist/documentation/wiki/Running-A-Simulation)
 
 [User Manual](https://github.com/xcist/documentation/wiki/User-Manual)
 
