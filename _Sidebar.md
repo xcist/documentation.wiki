@@ -5,9 +5,9 @@
 
 [NEW ‐ Use Conditions (under construction)](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Use-Conditions-(under-construction))
 
-[NEW ‐ Quick Start Guide (under construction)](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Quick-Start-Guide-(under-construction))
-
 [NEW ‐ Installation Guide (under construction)](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Installation-Guide-(under-construction))
+
+[NEW ‐ Quick Start Guide (under construction)](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-Quick-Start-Guide-(under-construction))
 
 [NEW ‐ User Manual (under construction)](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-User-Manual-(under-construction))
 
