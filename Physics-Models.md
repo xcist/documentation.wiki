@@ -39,7 +39,6 @@ The following describe the different subsystem models in more detail:
 * [Reconstruction](https://github.com/xcist/documentation/wiki/Reconstruction)
 #### Dose Estimation
 * [Dose Reconstruction](https://github.com/xcist/documentation/wiki/Dose-Reconstruction)
-* [Viewing XCIST image files using ImageJ](https://github.com/xcist/documentation/wiki/Viewing-XCIST-image-files-using-ImageJ): describes how to use the ImageJ application to view simulation results.
 
 <br>
 
