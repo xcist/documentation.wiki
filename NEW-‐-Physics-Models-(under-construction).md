@@ -1,5 +1,8 @@
-#### Materials
-* [Materials](https://github.com/xcist/documentation/wiki/Materials)
+#### Databases
+* [Material files](https://github.com/xcist/documentation/wiki/Materials)
+* [Phantom files]
+* [Spectrum files]
+
 #### X-ray source and filtration
 * [X-ray source and focal spot](https://github.com/xcist/documentation/wiki/X-ray-source-and-focal-spot)
 * [Sampling](https://github.com/xcist/documentation/wiki/Sampling)
