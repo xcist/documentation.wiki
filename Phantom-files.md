@@ -1,5 +1,3 @@
-# Phantom
-
 Any of the phantoms can be converted to a voxelized phantom using the function <code>catvoxel.m</code>. This will produce output that can be used by <code>catdose.m</code> and <code>catscatter.m</code> as well as by <code>catsim.m</code>.<br>
 
 The routine that reads and parses the phantom is specified using
