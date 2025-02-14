@@ -382,8 +382,8 @@ An example of the corresponding configuration file <code>Phantom_Sample_Hybrid.c
 
 
 
-
-[Large Phantoms on LSF}(https://github.com/xcist/documentation/wiki/Large-Phantom-Files-on-LSF)
+* [Dynamic Phantoms](https://github.com/xcist/documentation/wiki/Dynamic-Phantoms)
+* [Large Phantoms on LSF}(https://github.com/xcist/documentation/wiki/Large-Phantom-Files-on-LSF)
 
 <br>
 
