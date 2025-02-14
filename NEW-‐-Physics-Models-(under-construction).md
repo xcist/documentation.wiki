@@ -5,7 +5,6 @@
 
 #### X-ray source and filtration
 * [X-ray source and focal spot](https://github.com/xcist/documentation/wiki/X-ray-source-and-focal-spot)
-* [Sampling](https://github.com/xcist/documentation/wiki/Sampling)
 * [Spectrum](https://github.com/xcist/documentation/wiki/Spectrum)
 * [Bowtie and flat filters](https://github.com/xcist/documentation/wiki/Bowtie-and-flat-filters)
 #### X-ray Transportation
