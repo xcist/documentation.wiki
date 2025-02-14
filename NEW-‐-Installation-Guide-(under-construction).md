@@ -1,4 +1,4 @@
-### There are two main choices for installing CatSim:
+### There are two main choices for installing CatSim/XCIST:
 
 ###  1) Python source code
 
