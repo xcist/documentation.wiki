@@ -5,11 +5,11 @@ Any of the phantoms can be converted to a voxelized phantom using the function <
 The routine that reads and parses the phantom is specified using
 <code>cfg.callback_phantom = '<i>PhantomCallback</i>';</code><br>
 where '<i>PhantomCallback</i>' is one of
-```
+
 [Phantom_Analytic](https://github.com/xcist/main/tree/master/gecatsim/phantom)
-'Phantom_NCAT'
-'Phantom_Voxelized'
-```
+['Phantom_NCAT']()
+['Phantom_Voxelized']()
+
 <br>
 This is set according to which type of phantom file is used, and which projector callback is specified. For details of these dependencies see Table 1: Phantom types and associated callback functions.<br>
 
