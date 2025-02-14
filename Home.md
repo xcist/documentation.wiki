@@ -1,7 +1,7 @@
-# <B> THIS IS THE NEW XCIST HOME PAGE (UNDER CONSTRUCTION) </B>
+# <B> THIS IS THE NEW XCIST HOME PAGE </B>
 
 # Latest News
-"We're currently refining the XCIST WIKI pages."
+"Feb 2025 - We refreshed the XCIST WIKI pages."
 
 # WIKI Content
 * [About XCIST](https://github.com/xcist/documentation/wiki/NEW-%E2%80%90-About-XCIST-(under-construction)): information about XCIST, its history, and references to publications using XCIST.
