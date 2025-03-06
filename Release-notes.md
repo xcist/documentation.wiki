@@ -13,10 +13,18 @@
 ## 1.3.3 (2024-06-28)
 
 * Minor fix because of a change in scipy interp2D function
+* Added helical example
 
 ## 1.3.2 (2024-06-19)
 
+* Added support for int16 format phantom
+* Fixed bug in NCAT on Mac OS
+* Added unit tests
+
 ## 1.2.2 (2024-03-18)
+
+* Added support for hybrid projector
+* Updated unit tests
 
 ## 1.1.2 (2024-02-09)
 
