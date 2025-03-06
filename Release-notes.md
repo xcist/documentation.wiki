@@ -8,13 +8,19 @@
 
 ## 1.4.3 (2024-10-04)
 
+* Added new unit tests
+
 ## 1.3.3 (2024-06-28)
+
+* Minor fix because of a change in scipy interp2D function
 
 ## 1.3.2 (2024-06-19)
 
 ## 1.2.2 (2024-03-18)
 
 ## 1.1.2 (2024-02-09)
+
+* Minor bug fixes
 
 ## 1.1.0 (2024-02-08)
 
