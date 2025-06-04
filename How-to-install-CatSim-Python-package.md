@@ -18,11 +18,11 @@ Or if you're unfamiliar with git, you might find the [GitHub Desktop](https://gi
 #### 3. Install CatSim package. <br>
 In a Python command window, navigate to the CatSim main directory and type:
 ```
-pip install . --use-feature=in-tree-build
+pip install .
 ```
 If you don't have administrator rights on the account, you can try:
 ```
-pip install . --user --use-feature=in-tree-build
+pip install . --user
 ```
 
 ## More information: Structure of the XCIST GitHub organization
