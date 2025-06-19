@@ -1,6 +1,15 @@
-## Next release
+## Next release placeholder
 
 *
+
+## 1.5.4 (2025-06-18)
+
+* Flat Panel Model
+    - Merged the revised flat panel code contributed by our external user Brandon J. Nelson. It fixed the compatibility issue.
+* Improved CFG initialization and feval function
+    - Solved the error with newer Python version; Improved the compatibility and robustness.
+* Helical Reconstruction Bug Fix
+    - Merged the bug fix for helical reconstruction contributed by our external user jameshopeakl.
 
 ## 1.4.4 (2024-10-11)
 
