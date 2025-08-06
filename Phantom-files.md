@@ -28,3 +28,4 @@ where <i>FileName</i> is a file with extension <code>.pp</code> (FORBILD syntax)
 
 is an optional scale factor to be applied to the phantom. Generally CatSim uses mm for all dimensions. 
 
+For analytical phantom, two formats are supported: `pp` and `ppm`. When a `pp` phantom is used, ` phantom.force_phantom_conversion = 1` should be set so that the phantom format can be converted to `ppm` and correctly read by XCIST.
