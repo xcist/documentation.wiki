@@ -1,6 +1,7 @@
 ## Next release placeholder
 
-*
+* MacOS pre-compiled library
+    - Uploaded a pre-compiled libcatsim_macos.so library file. This is for the Apple chip (M1, M2, M3, M4). Earlier this .so file for the Intel chip.
 
 ## 1.5.4 (2025-06-18)
 
