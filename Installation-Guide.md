@@ -9,7 +9,7 @@
 ### 2) Don't like "installing"? How about Portable & Executable?
 
 _We have compiled the Python package into executable using Pyinstaller_ <br>
-_(Currently supported OS: Windows 7/10/11 64-bit, will supprot MacOS soon.)_ <br>
+_(Currently supported OS: Windows 7/10/11 64-bit, will support MacOS soon.)_ <br>
 _(Currently the executable file is on GitHub.com, it will be moved to GitLFS soon.)_ 
 * Download the software from GitHub as a [zip file](https://github.com/xcist/main/archive/master.zip), including an executable file and configuration files. 
 * After downloading, extract the Zip file and find the folder main/EXE.
