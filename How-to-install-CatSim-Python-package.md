@@ -27,6 +27,8 @@ If you don't have administrator rights on the account, you can try:
 ```
 pip install . --user
 ```
+* For linux users, if you are having weird issues with the pre-built library, try to do a local compilation by running `pip install . --no-binary=:all:`
+
 
 ## More information: Structure of the XCIST GitHub organization
 
