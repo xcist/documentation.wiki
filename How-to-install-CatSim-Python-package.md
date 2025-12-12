@@ -4,8 +4,11 @@ _(Supported OS: Windows 7 and Windows 10 64-bit; Linux 64-bit, Mac OS 13.5)._
 `pip install gecatsim`
 
 This will install from the PyPI server - https://pypi.org/project/gecatsim/ <br>
-Note: If you are installing this while behind a company firewall, you might need to specify your company proxy information to the pip command using the "--proxy" option, e.g., pip --proxy <http://your-company-proxy-info> install gecatsim. Ask your IT for your proxy information.
+Note:
+* If you are installing this while behind a company firewall, you might need to specify your company proxy information to the pip command using the "--proxy" option, e.g., pip --proxy <http://your-company-proxy-info> install gecatsim. Ask your IT for your proxy information.
 <br><br>
+* For linux users, if you are having weird issues with the pre-built library, try to do a local compilation by running `pip install gecatsim --no-binary=:all:`
+`
 
 ## Option 2 (for developers): Get source code from GitHub.com
 ### Instructions for downloading source code from GitHub.com
