@@ -12,7 +12,7 @@ _We have compiled the Python package into executable using Pyinstaller_ <br>
 _Currently supported OS: Windows 7/10/11 64-bit, MacOS._ <br>
 * Download the software from GitHub as a [zip file](https://github.com/xcist/executable/archive/refs/heads/main.zip), including configuration files. 
 * After downloading, extract the Zip file.
-* Within the same folder, download the right executable for your OS from GitLFS. For example, for windows, download [gecatsim_Windows.exe](https://github.com/xcist/executable/raw/refs/heads/main/gecatsim_Windows.exe), for MacOS, download [gecatsim_MacOS.exe](https://github.com/xcist/executable/raw/refs/heads/main/gecatsim_MacOS.exe)
+* Within the same folder, download and replace executable file according to your OS. For example, for windows, download [gecatsim_Windows.exe](https://github.com/xcist/executable/raw/refs/heads/main/gecatsim_Windows.exe), for MacOS, download [gecatsim_MacOS.exe](https://github.com/xcist/executable/raw/refs/heads/main/gecatsim_MacOS.exe)
 * Tips for running the executable: https://github.com/xcist/documentation/wiki/Running-the-Executable
 
 
